@@ -1,6 +1,6 @@
 {
   "name": "@ailayoffs/ai-tools",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency OpenAI, Anthropic Claude, Vercel AI SDK, and LangChain tool definitions & executors for US WARN Act layoff notices (43 states + DC), AI layoffs register, and 50-state severance runway from ailayoffs.org.",
   "type": "module",
   "main": "./src/index.js",
