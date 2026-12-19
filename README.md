@@ -5,6 +5,8 @@
 Daily normalized **US WARN Act layoff and facility closure filings** across **43 states and Washington DC** (9,574+ notices covering 779,705+ workers and 5,942+ listed and private employers since January 2025), **7,100+ stock-ticker-keyed US WARN filings since 2019**, and the primary-source-cited **AI Layoffs Register**.
 
 - **Website & Live Q1 2027 Schedule:** https://ailayoffs.org/upcoming-layoffs
+- **Layoffs in January 2027 (every scheduled WARN notice, by day):** https://ailayoffs.org/layoffs/january-2027
+- **Free snapshot of the next 90 days (412 notices, CSV):** [Kaggle](https://www.kaggle.com/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices) | [Hugging Face](https://huggingface.co/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices)
 - **2027 WARN Data & API Comparison:** https://ailayoffs.org/data/compare
 - **January 2027 US WARN Layoff Wave Report:** https://ailayoffs.org/blog/january-2027-us-warn-layoff-wave-report
 - **OpenAPI 3.1 Spec:** https://ailayoffs.org/api/v1/openapi.json
@@ -12,6 +14,10 @@ Daily normalized **US WARN Act layoff and facility closure filings** across **43
 - **Live RSS 2.0 Feed (Slack / Teams / Feedly):** https://ailayoffs.org/warn-notices/feed.xml
 - **Self-Serve Data Plans ($99/mo Individual, $249/mo 5-Seat Team):** https://ailayoffs.org/pricing#pro-plans
 - **Affected Workers (Free 50-State Severance & WARN Rights Checker + $39 Audit):** https://ailayoffs.org/severance-check
+
+## Layoffs already scheduled for January 2027
+
+As of 19 December 2026, US employers had filed WARN notices for **160 layoffs and closures that take effect in January 2027: 14,902 jobs at 148 employers in 23 states** (the most in California, then New Jersey and New York). The largest: Boeing (835 jobs in Washington, January 22), Ojai Valley Inn (751, California, closure, January 4) and BEST Crowd Management (716, Alabama, closure, January 2). February 2027 had 74 notices (7,315 jobs) on file. The live list, updated the day after a state posts a new notice: https://ailayoffs.org/layoffs/january-2027
 
 ## Quickstart (Keyless, Zero Signup)
 
