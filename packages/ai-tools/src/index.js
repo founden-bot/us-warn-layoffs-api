@@ -11,7 +11,7 @@ async function callMcpTool(name, args = {}, opts = {}) {
     headers: {
       "Content-Type": "application/json",
       "Accept": "application/json, text/event-stream",
-      "User-Agent": "@ailayoffs/ai-tools/1.0.0",
+      "User-Agent": "@ailayoffs/ai-tools/1.0.1",
     },
     body: JSON.stringify({
       jsonrpc: "2.0",
@@ -51,6 +51,21 @@ export const TOOL_SCHEMAS = [
     description:
       "Published count of AI-attributed job losses this year: disclosed roles, employer-attributed roles, evidence-weighted headline total, and independent Challenger, Gray & Christmas US benchmark.",
     parameters: { type: "object", properties: {} },
+  },
+  {
+    name: "get_upcoming_layoffs",
+    description:
+      "Scheduled future US WARN Act layoffs and facility closures by effective month (e.g. '2027-01' for January 2027, '2027-02' for February 2027) or next 90 days across 43 states and Washington DC, with monthly/state totals and largest scheduled employers.",
+    parameters: {
+      type: "object",
+      properties: {
+        month: { type: "string", description: "Optional calendar month YYYY-MM (e.g. '2027-01', '2027-02'). Omit for full 90-day upcoming window." },
+        state: { type: "string", description: "Optional two-letter US state or DC code (e.g. 'CA', 'NY', 'TX')" },
+        closures_only: { type: "boolean", description: "Only permanent plant, warehouse, or office closures" },
+        limit: { type: "integer", minimum: 1, maximum: 50 },
+      },
+      additionalProperties: false,
+    },
   },
   {
     name: "search_warn_notices",
@@ -186,3 +201,4 @@ export const searchAiLayoffEvents = (args = {}, opts = {}) => callMcpTool("searc
 export const calculateSeveranceRunway = (args, opts = {}) => callMcpTool("calculate_severance_runway", args, opts);
 export const getLayoffRecoveryGuide = (args = {}, opts = {}) => callMcpTool("get_layoff_recovery_guide", args, opts);
 export const get2027WorkforceImpact = (args = {}, opts = {}) => callMcpTool("get_2027_workforce_impact", args, opts);
+export const getUpcomingLayoffs = (args = {}, opts = {}) => callMcpTool("get_upcoming_layoffs", args, opts);
