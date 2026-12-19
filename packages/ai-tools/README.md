@@ -45,3 +45,16 @@ For recruiting, outplacement, wealth-management (RIA), employment-law, and quant
 - **Terminal CLI:** `npx @ailayoffs/warn-cli`
 - **Live RSS 2.0 Feed (Slack / Teams):** https://ailayoffs.org/warn-notices/feed.xml
 - **Source & Python/R Quickstarts:** https://github.com/founden-bot/us-warn-layoffs-api
+
+## Scheduled January / February 2027 WARN Wave (`get_upcoming_layoffs`)
+
+```js
+import { getUpcomingLayoffs } from "@ailayoffs/ai-tools";
+
+const jan2027 = await getUpcomingLayoffs({ month: "2027-01", limit: 15 });
+console.log(jan2027.totals, jan2027.notices);
+```
+
+- **Interactive Hugging Face Space:** https://huggingface.co/spaces/ailayoffs/us-warn-layoffs-tracker
+- **Zenodo Q1 2027 Scheduled WARN Dataset (DOI):** https://doi.org/10.5281/zenodo.25416835
+- **B2B CSV & API Data Pass ($99/mo Individual, $249/mo 5-Seat Team):** https://ailayoffs.org/pricing#pro-plans
