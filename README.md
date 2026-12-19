@@ -1,5 +1,7 @@
 # US WARN Act Layoff Notices & AI Layoffs API (`ailayoffs.org`)
 
+[![AI Layoffs MCP connector](https://glama.ai/mcp/connectors/org.ailayoffs/ai-layoffs/badges/score.svg)](https://glama.ai/mcp/connectors/org.ailayoffs/ai-layoffs)
+
 Daily normalized **US WARN Act layoff and facility closure filings** across **43 states and Washington DC** (9,574+ notices covering 779,705+ workers and 5,942+ listed and private employers since January 2025), **7,100+ stock-ticker-keyed US WARN filings since 2019**, and the primary-source-cited **AI Layoffs Register**.
 
 - **Website & Live Q1 2027 Schedule:** https://ailayoffs.org/upcoming-layoffs
