@@ -112,3 +112,13 @@ claude mcp add --transport http ai-layoffs https://ailayoffs.org/mcp
 ## License
 
 Open register endpoints (`/api/index`, `/api/register.csv`) are licensed under **CC BY 4.0** (https://ailayoffs.org/license). Code examples in this repository are MIT licensed.
+
+## Live Interactive Explorer, Permanent DOIs & Official MCP Registry
+
+- **Interactive Hugging Face Space (No Key, Instant Search & CSV Export):** https://huggingface.co/spaces/ailayoffs/us-warn-layoffs-tracker
+- **Official MCP Registry (`org.ailayoffs/ai-layoffs` v1.2.0):** Remote Streamable HTTP (`https://ailayoffs.org/mcp`) + stdio npm package (`npx -y @ailayoffs/mcp-server`, v1.0.1 with 9 read-only tools including `get_upcoming_layoffs`)
+- **Zenodo Q1 2027 Scheduled US WARN Notices Dataset (Permanent CERN DOI, CC BY 4.0):** https://doi.org/10.5281/zenodo.25416835 (412 scheduled filings across 26 states, 38,895 stated workers, Dec 2026 to Mar 2027)
+- **Hugging Face Dataset:** https://huggingface.co/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices
+- **Kaggle Dataset & January 2027 Notebook:** https://www.kaggle.com/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices
+- **January 2027 US WARN Wave Report & Provider Comparison:** https://ailayoffs.org/blog/january-2027-us-warn-layoff-wave-report and https://ailayoffs.org/data/compare
+- **Displaced Workers (Free 50-State Severance & WARN Rights Checker + $39 Personalized Audit):** https://ailayoffs.org/severance-check
