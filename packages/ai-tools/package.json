@@ -1,0 +1,42 @@
+{
+  "name": "@ailayoffs/ai-tools",
+  "version": "1.0.0",
+  "description": "Zero-dependency OpenAI, Anthropic Claude, Vercel AI SDK, and LangChain tool definitions & executors for US WARN Act layoff notices (43 states + DC), AI layoffs register, and 50-state severance runway from ailayoffs.org.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "openai-tools",
+    "anthropic-tools",
+    "claude-tools",
+    "vercel-ai-sdk",
+    "langchain",
+    "ai-agents",
+    "warn-notices",
+    "warn-act",
+    "layoffs",
+    "workforce-analytics",
+    "alternative-data",
+    "hr-tech",
+    "recruiting"
+  ],
+  "homepage": "https://ailayoffs.org/data/compare",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/founden-bot/us-warn-layoffs-api.git",
+    "directory": "packages/ai-tools"
+  },
+  "bugs": {
+    "url": "https://github.com/founden-bot/us-warn-layoffs-api/issues"
+  },
+  "license": "MIT"
+}
