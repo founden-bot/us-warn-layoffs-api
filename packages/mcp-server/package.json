@@ -1,6 +1,6 @@
 {
   "name": "@ailayoffs/mcp-server",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency MCP server (stdio bridge to https://ailayoffs.org/mcp) for daily US WARN Act layoff notices across 43 states + DC, the source-cited AI Layoffs Register, and 50-state severance runway calculator.",
   "type": "module",
   "bin": {
@@ -35,5 +35,6 @@
   "bugs": {
     "url": "https://github.com/founden-bot/us-warn-layoffs-api/issues"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "mcpName": "org.ailayoffs/ai-layoffs"
 }
