@@ -1,0 +1,45 @@
+{
+  "name": "@ailayoffs/warn-cli",
+  "version": "1.0.2",
+  "description": "CLI and zero-dependency client for US WARN Act layoff notices (43 states + DC) and the AI Layoffs Register from ailayoffs.org.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "ailayoffs-warn": "bin/cli.js",
+    "warn-cli": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "warn-notices",
+    "warn-act",
+    "layoffs",
+    "layoffs-api",
+    "layoffs-csv",
+    "ai-layoffs",
+    "workforce-analytics",
+    "alternative-data",
+    "recruiting",
+    "outplacement",
+    "cli",
+    "mcp"
+  ],
+  "homepage": "https://ailayoffs.org/data/compare",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/founden-bot/us-warn-layoffs-api.git"
+  },
+  "bugs": {
+    "url": "https://github.com/founden-bot/us-warn-layoffs-api/issues"
+  }
+}
