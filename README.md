@@ -1,2 +1,104 @@
-# us-warn-layoffs-api
-US WARN Act layoff notices (43 states + DC, daily), 2019+ ticker-keyed WARN history, AI layoffs register, keyless MCP server, RSS feed, Python/R/Excel examples &amp; Node CLI (ailayoffs.org)
+# US WARN Act Layoff Notices & AI Layoffs API (`ailayoffs.org`)
+
+Daily normalized **US WARN Act layoff and facility closure filings** across **43 states and Washington DC** (9,574+ notices covering 779,705+ workers and 5,942+ listed and private employers since January 2025), **7,100+ stock-ticker-keyed US WARN filings since 2019**, and the primary-source-cited **AI Layoffs Register**.
+
+- **Website & Live Q1 2027 Schedule:** https://ailayoffs.org/upcoming-layoffs
+- **2027 WARN Data & API Comparison:** https://ailayoffs.org/data/compare
+- **January 2027 US WARN Layoff Wave Report:** https://ailayoffs.org/blog/january-2027-us-warn-layoff-wave-report
+- **OpenAPI 3.1 Spec:** https://ailayoffs.org/api/v1/openapi.json
+- **Streamable-HTTP MCP Server (Keyless):** https://ailayoffs.org/mcp
+- **Live RSS 2.0 Feed (Slack / Teams / Feedly):** https://ailayoffs.org/warn-notices/feed.xml
+- **Self-Serve Data Plans ($99/mo Individual, $249/mo 5-Seat Team):** https://ailayoffs.org/pricing#pro-plans
+- **Affected Workers (Free 50-State Severance & WARN Rights Checker + $39 Audit):** https://ailayoffs.org/severance-check
+
+## Quickstart (Keyless, Zero Signup)
+
+### Terminal / Node.js 18+ (`@ailayoffs/warn-cli`)
+
+```bash
+# Live 0-100 AI job-loss index (JSON)
+npx @ailayoffs/warn-cli index
+
+# Search US WARN notices by employer, state, or city (JSON)
+npx @ailayoffs/warn-cli search "california"
+
+# Download the source-cited AI Layoffs Register CSV (CC BY 4.0)
+npx @ailayoffs/warn-cli register > ai-layoffs-register.csv
+```
+
+### curl
+
+```bash
+# Live AI Layoffs Index & register JSON
+curl -s https://ailayoffs.org/api/index | jq .meta
+
+# Search US WARN filings by employer or state
+curl -s "https://ailayoffs.org/api/warn/search?q=california" | jq '.notices[:5]'
+
+# Latest 40 US WARN filings as RSS 2.0 XML
+curl -s https://ailayoffs.org/warn-notices/feed.xml | head -n 30
+```
+
+## Full US WARN CSV & REST API (Self-Serve Data Pass)
+
+Activate an instant Bearer API key and Stripe business invoice at https://ailayoffs.org/pricing#pro-plans:
+
+| Plan | Price | Included Access |
+| --- | --- | --- |
+| **One-Time 2025+ US WARN CSV** | **$49** once | All 9,574+ 2025+ filings across 43 states + DC (30-day download link) |
+| **Daily Pro Layoff Alerts** | **$29/mo** (14-day free trial) | Filtered daily email alerts by state, employer, or closure + automation triggers |
+| **CSV & API Data Pass** | **$99/mo** ($990/yr) | Full 2025+ all-employer filterable CSV (`/api/licensed/warn-notices.csv`), 2019+ stock-ticker WARN CSV (`/api/licensed/warn-notices-by-ticker.csv`), 1,000-row / 365-day REST API, and daily Pro alerts |
+| **5-Seat Team CSV & API Data Pass** | **$249/mo** ($2,490/yr) | Full Data Pass + self-serve Team Seat Manager for up to 5 teammates on one Stripe invoice |
+| **Academic Research Licence** | **$990/yr** | University replication package, ticker-keyed history, and 12-month research licence |
+
+### Filterable CSV Export Examples (Data Pass)
+
+```bash
+export AILAYOFFS_API_KEY="your_data_pass_key"
+
+# 1. All California & New York filings affecting 50+ workers
+curl -H "Authorization: Bearer $AILAYOFFS_API_KEY"   "https://ailayoffs.org/api/licensed/warn-notices.csv?state=CA,NY&min_jobs=50"   -o warn-ca-ny.csv
+
+# 2. Upcoming permanent facility closures only (Q1 2027 restructuring wave)
+curl -H "Authorization: Bearer $AILAYOFFS_API_KEY"   "https://ailayoffs.org/api/licensed/warn-notices.csv?closure=true&upcoming=true"   -o warn-upcoming-closures.csv
+
+# 3. Full 2019+ stock-ticker-keyed WARN file for quantitative event studies
+curl -H "Authorization: Bearer $AILAYOFFS_API_KEY"   "https://ailayoffs.org/api/licensed/warn-notices-by-ticker.csv"   -o warn-by-ticker-2019-2026.csv
+```
+
+## Connect to AI Assistants (MCP Server, Keyless)
+
+Registered in the Official MCP Registry as `org.ailayoffs/ai-layoffs` (v1.1.0), exposing 8 read-only tools (`get_ai_layoffs_index`, `count_ai_job_losses`, `search_ai_layoff_events`, `get_company_ai_layoffs`, `search_warn_notices`, `calculate_severance_runway`, `get_layoff_recovery_guide`, `get_2027_workforce_impact`).
+
+### Claude Code
+
+```bash
+claude mcp add --transport http ai-layoffs https://ailayoffs.org/mcp
+```
+
+### Claude Desktop / Cursor / Windsurf
+
+```json
+{
+  "mcpServers": {
+    "ai-layoffs": {
+      "type": "http",
+      "url": "https://ailayoffs.org/mcp"
+    }
+  }
+}
+```
+
+## Ecosystem & Connectors
+
+- **Node.js CLI & Client:** [`@ailayoffs/warn-cli`](https://www.npmjs.com/package/@ailayoffs/warn-cli)
+- **n8n Community Node:** [`n8n-nodes-ailayoffs`](https://www.npmjs.com/package/n8n-nodes-ailayoffs)
+- **Activepieces Piece:** [`@ailayoffs/piece-ai-layoffs`](https://www.npmjs.com/package/@ailayoffs/piece-ai-layoffs)
+- **Apify Store Actors:** [`ailayoffs/us-warn-layoff-notices`](https://apify.com/ailayoffs/us-warn-layoff-notices) and [`ailayoffs/company-layoff-signals`](https://apify.com/ailayoffs/company-layoff-signals)
+- **Hugging Face Datasets:** [`ailayoffs/us-warn-layoff-notices-sample`](https://huggingface.co/datasets/ailayoffs/us-warn-layoff-notices-sample), [`ailayoffs/warn-layoff-notices-by-stock-ticker-sample`](https://huggingface.co/datasets/ailayoffs/warn-layoff-notices-by-stock-ticker-sample), and [`ailayoffs/ai-layoffs-register`](https://huggingface.co/datasets/ailayoffs/ai-layoffs-register)
+- **Excel, Google Sheets, Python, R & Slack Examples:** see [`examples/`](./examples/)
+- **AI Agent Instructions & Skill:** see [`AGENTS.md`](./AGENTS.md) and [`SKILL.md`](./SKILL.md)
+
+## License
+
+Open register endpoints (`/api/index`, `/api/register.csv`) are licensed under **CC BY 4.0** (https://ailayoffs.org/license). Code examples in this repository are MIT licensed.
