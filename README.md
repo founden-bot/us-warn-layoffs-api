@@ -94,6 +94,7 @@ claude mcp add --transport http ai-layoffs https://ailayoffs.org/mcp
 ## Ecosystem & Connectors
 
 - **MCP Server (stdio via npx for Claude Desktop / Cursor / Cline):** [`@ailayoffs/mcp-server`](https://www.npmjs.com/package/@ailayoffs/mcp-server) (`npx -y @ailayoffs/mcp-server`)
+- **OpenAI / Claude / LangChain / Vercel AI SDK Tool Kit:** [`@ailayoffs/ai-tools`](https://www.npmjs.com/package/@ailayoffs/ai-tools) (`npm i @ailayoffs/ai-tools`)
 - **Node.js CLI & Client:** [`@ailayoffs/warn-cli`](https://www.npmjs.com/package/@ailayoffs/warn-cli)
 - **n8n Community Node:** [`n8n-nodes-ailayoffs`](https://www.npmjs.com/package/n8n-nodes-ailayoffs)
 - **Activepieces Piece:** [`@ailayoffs/piece-ai-layoffs`](https://www.npmjs.com/package/@ailayoffs/piece-ai-layoffs)
