@@ -130,3 +130,4 @@ Open register endpoints (`/api/index`, `/api/register.csv`) are licensed under *
 - **DEV Community Technical & Data Guides:** https://dev.to/ailayoffs
 - **Interactive Hugging Face Space:** https://huggingface.co/spaces/ailayoffs/us-warn-layoffs-tracker
 - **Live Bluesky Layoff Wire & 46 State Feeds:** https://bsky.app/profile/ailayoffs.org
+- **Weekly US WARN & AI Layoffs Newsletter (Substack):** https://ailayoffs.substack.com
