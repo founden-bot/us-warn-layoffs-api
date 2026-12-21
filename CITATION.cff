@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "AI Layoffs Index & US WARN Act Layoff Notices API"
+message: "If you use this dataset, API, CLI, or MCP server in research, journalism, or software, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "AI Layoffs Research Team"
+    website: "https://ailayoffs.org"
+doi: 10.5281/zenodo.25504014
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.22759361
+    description: "Concept DOI for all versions of the AI Layoffs Register"
+  - type: doi
+    value: 10.5281/zenodo.25416835
+    description: "Q1 2027 Upcoming US WARN Act Layoff Notices dataset"
+  - type: doi
+    value: 10.5281/zenodo.25153958
+    description: "Working paper: Do Mass-Layoff Notices Move Stock Prices?"
+repository-code: "https://github.com/founden-bot/us-warn-layoffs-api"
+url: "https://ailayoffs.org"
+abstract: "Daily normalized US WARN Act layoff filings across 44 states plus Washington, D.C. (17,007+ non-superseded notices) and the source-cited AI Layoffs Register (432 events across 349 employers, v1.37), accessible via CSV, JSON API, RSS 2.0, CLI, and Streamable HTTP MCP."
+keywords:
+  - warn-act
+  - layoffs
+  - ai-layoffs
+  - labor-market
+  - alternative-data
+  - mcp-server
+version: "1.37"
+date-released: "2026-12-21"
