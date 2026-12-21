@@ -2,11 +2,11 @@
 
 [![AI Layoffs MCP connector](https://glama.ai/mcp/connectors/org.ailayoffs/ai-layoffs/badges/score.svg)](https://glama.ai/mcp/connectors/org.ailayoffs/ai-layoffs)
 
-Daily normalized **US WARN Act layoff and facility closure filings** across **43 states and Washington DC** (9,574+ notices covering 779,705+ workers and 5,942+ listed and private employers since January 2025), **7,100+ stock-ticker-keyed US WARN filings since 2019**, and the primary-source-cited **AI Layoffs Register**.
+Daily normalized **US WARN Act layoff and facility closure filings** across **44 states and Washington DC** (17,007 non-superseded notices covering 1,675,952 workers and 5,942+ listed and private employers since January 2025), **7,100+ stock-ticker-keyed US WARN filings since 2019**, and the primary-source-cited **AI Layoffs Register**.
 
 - **Website & Live Q1 2027 Schedule:** https://ailayoffs.org/upcoming-layoffs
 - **Layoffs in January 2027 (every scheduled WARN notice, by day):** https://ailayoffs.org/layoffs/january-2027
-- **Free snapshot of the next 90 days (412 notices, CSV):** [Kaggle](https://www.kaggle.com/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices) | [Hugging Face](https://huggingface.co/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices)
+- **Free snapshot of the next 90 days (428 notices (39,847 workers, updated Dec 21, 2026), CSV):** [Kaggle](https://www.kaggle.com/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices) | [Hugging Face](https://huggingface.co/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices)
 - **2027 WARN Data & API Comparison:** https://ailayoffs.org/data/compare
 - **January 2027 US WARN Layoff Wave Report:** https://ailayoffs.org/blog/january-2027-us-warn-layoff-wave-report
 - **OpenAPI 3.1 Spec:** https://ailayoffs.org/api/v1/openapi.json
@@ -53,7 +53,7 @@ Activate an instant Bearer API key and Stripe business invoice at https://ailayo
 
 | Plan | Price | Included Access |
 | --- | --- | --- |
-| **One-Time 2025+ US WARN CSV** | **$49** once | All 9,574+ 2025+ filings across 43 states + DC (30-day download link) |
+| **One-Time 2025+ US WARN CSV** | **$49** once | All 9,574+ 2025+ filings across 44 states + DC (30-day download link) |
 | **Daily Pro Layoff Alerts** | **$29/mo** (14-day free trial) | Filtered daily email alerts by state, employer, or closure + automation triggers |
 | **CSV & API Data Pass** | **$99/mo** ($990/yr) | Full 2025+ all-employer filterable CSV (`/api/licensed/warn-notices.csv`), 2019+ stock-ticker WARN CSV (`/api/licensed/warn-notices-by-ticker.csv`), 1,000-row / 365-day REST API, and daily Pro alerts |
 | **5-Seat Team CSV & API Data Pass** | **$249/mo** ($2,490/yr) | Full Data Pass + self-serve Team Seat Manager for up to 5 teammates on one Stripe invoice |
