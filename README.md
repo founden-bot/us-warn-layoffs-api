@@ -122,3 +122,11 @@ Open register endpoints (`/api/index`, `/api/register.csv`) are licensed under *
 - **Kaggle Dataset & January 2027 Notebook:** https://www.kaggle.com/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices
 - **January 2027 US WARN Wave Report & Provider Comparison:** https://ailayoffs.org/blog/january-2027-us-warn-layoff-wave-report and https://ailayoffs.org/data/compare
 - **Displaced Workers (Free 50-State Severance & WARN Rights Checker + $39 Personalized Audit):** https://ailayoffs.org/severance-check
+
+## Permanent Research Archives & Developer Channels
+
+- **Zenodo CERN DOI (AI Layoffs Register v1.37, Dec 21, 2026):** https://doi.org/10.5281/zenodo.25504014 (concept DOI: https://doi.org/10.5281/zenodo.22759361)
+- **Zenodo CERN DOI (Q1 2027 US WARN Notices Dataset):** https://doi.org/10.5281/zenodo.25416835
+- **DEV Community Technical & Data Guides:** https://dev.to/ailayoffs
+- **Interactive Hugging Face Space:** https://huggingface.co/spaces/ailayoffs/us-warn-layoffs-tracker
+- **Live Bluesky Layoff Wire & 46 State Feeds:** https://bsky.app/profile/ailayoffs.org
