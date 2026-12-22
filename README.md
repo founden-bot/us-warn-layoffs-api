@@ -104,7 +104,6 @@ claude mcp add --transport http ai-layoffs https://ailayoffs.org/mcp
 - **Node.js CLI & Client:** [`@ailayoffs/warn-cli`](https://www.npmjs.com/package/@ailayoffs/warn-cli)
 - **n8n Community Node:** [`n8n-nodes-ailayoffs`](https://www.npmjs.com/package/n8n-nodes-ailayoffs)
 - **Activepieces Piece:** [`@ailayoffs/piece-ai-layoffs`](https://www.npmjs.com/package/@ailayoffs/piece-ai-layoffs)
-- **Apify Store Actors:** [`ailayoffs/us-warn-layoff-notices`](https://apify.com/ailayoffs/us-warn-layoff-notices) and [`ailayoffs/company-layoff-signals`](https://apify.com/ailayoffs/company-layoff-signals)
 - **Hugging Face Datasets:** [`ailayoffs/us-warn-layoff-notices-sample`](https://huggingface.co/datasets/ailayoffs/us-warn-layoff-notices-sample), [`ailayoffs/warn-layoff-notices-by-stock-ticker-sample`](https://huggingface.co/datasets/ailayoffs/warn-layoff-notices-by-stock-ticker-sample), and [`ailayoffs/ai-layoffs-register`](https://huggingface.co/datasets/ailayoffs/ai-layoffs-register)
 - **Excel, Google Sheets, Python, R & Slack Examples:** see [`examples/`](./examples/)
 - **AI Agent Instructions & Skill:** see [`AGENTS.md`](./AGENTS.md) and [`SKILL.md`](./SKILL.md)
