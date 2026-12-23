@@ -54,6 +54,7 @@ Activate an instant Bearer API key and Stripe business invoice at https://ailayo
 | Plan | Price | Included Access |
 | --- | --- | --- |
 | **One-Time 2025+ US WARN CSV** | **$49** once | Every filing since January 2025 (9,000+) across 44 states + DC (30-day download link) |
+| **One-Time Full History US WARN CSV** | **$149** once | Every filing on record since 1988 (74,000+), one row per notice; coverage starts in a different year per state (30-day download link, also included in the Data Pass). [Free counts by year and state](https://ailayoffs.org/warn-notices/by-year) |
 | **Daily Pro Layoff Alerts** | **$29/mo** (14-day free trial) | Filtered daily email alerts by state, employer, or closure + automation triggers |
 | **CSV & API Data Pass** | **$99/mo** ($990/yr) | Full 2025+ all-employer filterable CSV (`/api/licensed/warn-notices.csv`), 2019+ stock-ticker WARN CSV (`/api/licensed/warn-notices-by-ticker.csv`), 1,000-row / 365-day REST API, and daily Pro alerts |
 | **5-Seat Team CSV & API Data Pass** | **$249/mo** ($2,490/yr) | Full Data Pass + self-serve Team Seat Manager for up to 5 teammates on one Stripe invoice |
