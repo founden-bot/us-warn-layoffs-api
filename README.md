@@ -66,7 +66,7 @@ Each page shows the largest ones and sends the whole list as a spreadsheet to a 
 
 - **Website & Live Q1 2027 Schedule:** https://ailayoffs.org/upcoming-layoffs
 - **Layoffs in January 2027 (every scheduled WARN notice, by day):** https://ailayoffs.org/layoffs/january-2027
-- **Free snapshot of the next 90 days (428 notices, 39,847 workers, as of Dec 21, 2026, CSV):** [Kaggle](https://www.kaggle.com/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices) | [Hugging Face](https://huggingface.co/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices)
+- **Free snapshot of the next 90 days (451 notices, 42,106 people, as of December 24, 2026, CSV):** [Kaggle](https://www.kaggle.com/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices) | [Hugging Face](https://huggingface.co/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices)
 - **2027 WARN Data & API Comparison:** https://ailayoffs.org/data/compare
 - **January 2027 US WARN Layoff Wave Report:** https://ailayoffs.org/blog/january-2027-us-warn-layoff-wave-report
 - **OpenAPI 3.1 Spec:** https://ailayoffs.org/api/v1/openapi.json
