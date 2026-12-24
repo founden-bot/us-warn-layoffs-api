@@ -4,6 +4,33 @@
 
 Daily normalized **US WARN Act layoff and facility closure filings** across **44 states and Washington DC** (more than 9,000 notices covering 766,000 workers at 4,900+ listed and private employers since January 2025, each counted once however often its state lists it), **7,000+ stock-ticker-keyed US WARN filings since 2019**, and the primary-source-cited **AI Layoffs Register**.
 
+## Which source fits your need
+
+There are about a dozen places to get US WARN notices, and several are free. We make one of them, so where another is the better choice, this says so. Prices were read on each source's own pages on December 23, 2026. All ten side by side: https://ailayoffs.org/data/compare
+
+| You need | Use |
+| --- | --- |
+| The raw notices, free, by API or as one file | WARN Index (API and weekly full file) or Kadoa's tracker (CSV) |
+| A free email when anyone files in your state | [AI Layoffs](https://ailayoffs.org/warn-notices), once a week, or Layoff Watch US in 20 states |
+| Every layoff still ahead, as a list for recruiting or sales | [AI Layoffs](https://ailayoffs.org/layoff-lists/us): free by email for 30 days, then $99 a month |
+| Which jobs are being cut | [AI Layoffs](https://ailayoffs.org/layoffs-by-job-title) at $99 a month, or Layoff IQ at $199.99. Both read the employers' own letters |
+| Whom to call at the employer | [AI Layoffs](https://ailayoffs.org/data/outplacement-and-recruiting) opens the letter that names them, at $99 a month. Layoff IQ types the name out, at $199.99 |
+| Factories, warehouses, stores or offices that are closing | [AI Layoffs](https://ailayoffs.org/data/site-closures) at $99 a month after 30 free days. Plant Closing Report, at $500, names a person for each plant |
+| The whole history since 1988, each notice once | [AI Layoffs](https://ailayoffs.org/warn-notices/by-year), $149 once |
+| Notices beside visa petitions and bankruptcies | LaborCurrent, from $49 a month |
+
+## Ready-made lists of layoffs that have not started yet
+
+Each page shows the largest ones and sends the whole list as a spreadsheet to a work email, free for 30 days, no card.
+
+- **All US layoffs ahead:** https://ailayoffs.org/layoff-lists/us
+- **By state,** for example https://ailayoffs.org/layoff-lists/california or https://ailayoffs.org/layoff-lists/new-york
+- **By month:** https://ailayoffs.org/layoff-lists/january-2027
+- **By industry:** https://ailayoffs.org/layoff-lists/healthcare, https://ailayoffs.org/layoff-lists/manufacturing-and-energy and eight more
+- **Closing sites:** https://ailayoffs.org/layoff-lists/closing-factories, https://ailayoffs.org/layoff-lists/closing-warehouses, https://ailayoffs.org/layoff-lists/closing-stores-and-restaurants, https://ailayoffs.org/layoff-lists/closing-offices
+
+## Links
+
 - **Website & Live Q1 2027 Schedule:** https://ailayoffs.org/upcoming-layoffs
 - **Layoffs in January 2027 (every scheduled WARN notice, by day):** https://ailayoffs.org/layoffs/january-2027
 - **Free snapshot of the next 90 days (428 notices, 39,847 workers, as of Dec 21, 2026, CSV):** [Kaggle](https://www.kaggle.com/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices) | [Hugging Face](https://huggingface.co/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices)
