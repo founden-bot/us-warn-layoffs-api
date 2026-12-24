@@ -1,0 +1,17 @@
+{
+  "name": "warn-notices-api",
+  "version": "1.0.0",
+  "description": "WARN notices API client: new US WARN Act layoff and closing notices from 44 states and DC as typed objects. Zero dependencies.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "files": ["index.js", "index.d.ts", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "keywords": ["warn-notices", "warn-notices-api", "warn-act", "warn-api", "layoffs", "layoff-data", "layoffs-api", "plant-closures", "recruiting", "sales-triggers"],
+  "homepage": "https://ailayoffs.org/data/warn-notices-api",
+  "repository": { "type": "git", "url": "git+https://github.com/founden-bot/us-warn-layoffs-api.git", "directory": "packages/warn-notices-api" },
+  "bugs": { "email": "hello@ailayoffs.org" },
+  "author": "AI Layoffs <hello@ailayoffs.org> (https://ailayoffs.org)",
+  "license": "MIT"
+}
