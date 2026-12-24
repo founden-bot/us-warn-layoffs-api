@@ -1,4 +1,4 @@
-# US WARN Act Layoff Notices & AI Layoffs API (`ailayoffs.org`)
+# WARN notices API: US layoff notices, and the AI Layoffs Register
 
 [![AI Layoffs MCP connector](https://glama.ai/mcp/connectors/org.ailayoffs/ai-layoffs/badges/score.svg)](https://glama.ai/mcp/connectors/org.ailayoffs/ai-layoffs)
 
@@ -14,6 +14,7 @@ curl "https://ailayoffs.org/api/v1/warn-notices?state=CA,TX&min_jobs=50" \
 JSON or CSV, newest first, from 44 states and Washington DC. Each notice has a stable `id`, the employer as filed, the name people know it by, its website, its industry (NAICS), the notice date, the first day of the layoff, the number of jobs, whether the site closes, and the day we first saw it.
 
 - **Filter by** `state`, `since`, `upcoming`, `closure`, `min_jobs`, `company`, `industry`, or `domain` (up to 200 company websites a call, to check the accounts in a CRM).
+- **In JavaScript:** `npm install warn-notices-api` ([package](https://www.npmjs.com/package/warn-notices-api), [source](packages/warn-notices-api)).
 - **Price:** the key is free for 30 days, no card. After that the notices call costs $29 a month, and $99 a month adds a year of history, the job titles being cut and the official to contact.
 - **Get a key and read the fields:** https://ailayoffs.org/data/warn-notices-api
 - **How it compares** with WARN Index (free), LaborCurrent, API Ninjas, Quiver Quantitative and WARN Database, with a test on every notice dated December 2026: https://dev.to/ailayoffs/warn-notice-apis-compared-six-services-their-prices-and-a-december-2026-test-48je
