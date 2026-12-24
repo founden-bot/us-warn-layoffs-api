@@ -52,6 +52,16 @@ Paste it in the first cell of an empty sheet. The columns are the start date, em
 
 How to use it for recruiting, and who else has such a list: https://dev.to/ailayoffs/where-to-get-a-list-of-companies-about-to-lay-people-off-as-a-spreadsheet-january-2027-4mn1
 
+## US plants, warehouses and stores that are closing
+
+The sites whose WARN notice says they close for good, each marked as a factory, a warehouse, a store, an office or another kind of site. The file is renewed every week.
+
+```
+=IMPORTDATA("https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-closing-sites.csv")
+```
+
+As a page: https://ailayoffs-us-warn-layoffs-tracker.static.hf.space/closings.html. As a dataset: [Hugging Face](https://huggingface.co/datasets/ailayoffs/us-plant-and-store-closings-list) and [Kaggle](https://www.kaggle.com/datasets/ailayoffs/us-plant-and-store-closings-list). New closings by email, free for 30 days: https://ailayoffs.org/layoff-lists/closing-sites
+
 ## Ready-made lists of layoffs that have not started yet
 
 Each page shows the largest ones and sends the whole list as a spreadsheet to a work email, free for 30 days, no card.
