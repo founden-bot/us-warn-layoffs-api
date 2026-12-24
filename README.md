@@ -4,6 +4,20 @@
 
 Daily normalized **US WARN Act layoff and facility closure filings** across **44 states and Washington DC** (more than 9,000 notices covering 766,000 workers at 4,900+ listed and private employers since January 2025, each counted once however often its state lists it), **7,000+ stock-ticker-keyed US WARN filings since 2019**, and the primary-source-cited **AI Layoffs Register**.
 
+## WARN notices API: one call for the new layoff notices
+
+```bash
+curl "https://ailayoffs.org/api/v1/warn-notices?state=CA,TX&min_jobs=50" \
+  -H "Authorization: Bearer $AILAYOFFS_KEY"
+```
+
+JSON or CSV, newest first, from 44 states and Washington DC. Each notice has a stable `id`, the employer as filed, the name people know it by, its website, its industry (NAICS), the notice date, the first day of the layoff, the number of jobs, whether the site closes, and the day we first saw it.
+
+- **Filter by** `state`, `since`, `upcoming`, `closure`, `min_jobs`, `company`, `industry`, or `domain` (up to 200 company websites a call, to check the accounts in a CRM).
+- **Price:** the key is free for 30 days, no card. After that the notices call costs $29 a month, and $99 a month adds a year of history, the job titles being cut and the official to contact.
+- **Get a key and read the fields:** https://ailayoffs.org/data/warn-notices-api
+- **How it compares** with WARN Index (free), LaborCurrent, API Ninjas, Quiver Quantitative and WARN Database, with a test on every notice dated December 2026: https://dev.to/ailayoffs/warn-notice-apis-compared-six-services-their-prices-and-a-december-2026-test-48je
+
 ## Which source fits your need
 
 There are about a dozen places to get US WARN notices, and several are free. We make one of them, so where another is the better choice, this says so. Prices were read on each source's own pages on December 23, 2026. All ten side by side: https://ailayoffs.org/data/compare
@@ -11,6 +25,8 @@ There are about a dozen places to get US WARN notices, and several are free. We 
 | You need | Use |
 | --- | --- |
 | The raw notices, free, by API or as one file | WARN Index (API and weekly full file) or Kadoa's tracker (CSV) |
+| New notices by API, matched to company websites or a CRM | [AI Layoffs](https://ailayoffs.org/data/warn-notices-api): free for 30 days, then $29 a month |
+| Notices around a zip code, by API | API Ninjas, from $59 a month |
 | A free email when anyone files in your state | [AI Layoffs](https://ailayoffs.org/warn-notices), once a week, or Layoff Watch US in 20 states |
 | Every layoff still ahead, as a list for recruiting or sales | [AI Layoffs](https://ailayoffs.org/layoff-lists/us): free by email for 30 days, then $99 a month |
 | Which jobs are being cut | [AI Layoffs](https://ailayoffs.org/layoffs-by-job-title) at $99 a month, or Layoff IQ at $199.99. Both read the employers' own letters |
