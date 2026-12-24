@@ -36,6 +36,22 @@ There are about a dozen places to get US WARN notices, and several are free. We 
 | The whole history since 1988, each notice once | [AI Layoffs](https://ailayoffs.org/warn-notices/by-year), $149 once |
 | Notices beside visa petitions and bankruptcies | LaborCurrent, from $49 a month |
 
+## Every upcoming US layoff in Google Sheets, with one formula
+
+```
+=IMPORTDATA("https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/upcoming-us-layoffs.csv")
+```
+
+**451 layoffs for 42,106 people** start between December 24, 2026 and March 24, 2027.
+
+Paste it in the first cell of an empty sheet. The columns are the start date, employer, place, state, people, whether the site closes, and the notice date. The file is renewed every week. For one state only:
+
+```
+=QUERY(IMPORTDATA("https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/upcoming-us-layoffs.csv"), "select * where Col4 = 'Texas' order by Col5 desc", 1)
+```
+
+How to use it for recruiting, and who else has such a list: https://dev.to/ailayoffs/where-to-get-a-list-of-companies-about-to-lay-people-off-as-a-spreadsheet-january-2027-4mn1
+
 ## Ready-made lists of layoffs that have not started yet
 
 Each page shows the largest ones and sends the whole list as a spreadsheet to a work email, free for 30 days, no card.
