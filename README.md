@@ -36,6 +36,25 @@ curl -X POST https://ailayoffs.org/api/v1/watch \
   -d '{"email":"you@yourcompany.com","companies":["Boeing","Acme Supply, Toledo, Ohio"]}'
 ```
 
+## B2B Sales, RevOps & Outbound Signal Feed (Clay, HubSpot, Salesforce, n8n)
+
+Domain-keyed US WARN notices and verified AI-replacement corporate restructurings formatted for Clay HTTP API columns, CRM account scoring, and webhook triggers:
+
+```bash
+# Domain-matched restructuring & AI-replacement signals (JSON or ?format=csv)
+curl "https://ailayoffs.org/api/v1/revops-feed?window=recent-30d&has_domain=true&min_jobs=50" \
+  -H "Authorization: Bearer $AILAYOFFS_KEY"
+
+# Enrich any Clay table row by Company Domain
+curl "https://ailayoffs.org/api/v1/company?domain=salesforce.com" \
+  -H "Authorization: Bearer $AILAYOFFS_KEY"
+```
+
+- **Interactive explorer, target-account matcher & free 25-row Clay CSV sample:** https://ailayoffs.org/data/revops
+- **Clay, HubSpot & Salesforce GTM playbook:** [examples/clay-revops-signal-playbook.md](examples/clay-revops-signal-playbook.md)
+- **Ready-to-import n8n workflow (RevOps feed to Clay Webhook):** [examples/n8n-revops-layoff-signals.json](examples/n8n-revops-layoff-signals.json)
+- **Self-serve Stripe Data Pass:** $99/mo Individual or $249/mo 5-Seat Team (or free 30-day API key, no card).
+
 ## WARN notices API: one call for the new layoff notices
 
 ```bash
