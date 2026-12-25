@@ -69,3 +69,43 @@ export interface FeedNotice {
 }
 
 export function latestNotices(options?: { baseUrl?: string }): Promise<FeedNotice[]>;
+
+export interface CompanyLayoff {
+  kind: "US layoff notice (WARN)" | "announced job cut" | "smaller workforce through attrition, not layoffs";
+  employer: string;
+  announced: string | null;
+  /** The first day of the layoffs, where the notice gives one. */
+  starts: string | null;
+  workers: number | null;
+  place: string | null;
+  closing: boolean | null;
+  linked_to_ai: boolean | null;
+  source_url: string;
+}
+
+export interface CompanyLayoffs {
+  found: boolean;
+  asked: string;
+  company: string;
+  match: "exact" | "closest name" | null;
+  /** One or two sentences, ready to show. */
+  answer: string;
+  layoff_notices: number;
+  workers_on_notices: number;
+  newest_notice: string | null;
+  layoffs_still_ahead: number;
+  job_cuts_announced: number;
+  job_cuts_linked_to_ai: number;
+  newest_job_cut: string | null;
+  on_file_since: string;
+  /** The newest three. */
+  layoffs: CompanyLayoff[];
+  /** The page to link to as the source. */
+  page: string;
+  credit: string;
+  terms: string;
+  full_record: string;
+}
+
+/** One company's layoffs in short. No key. */
+export function layoffsOf(who: ({ company: string } | { domain: string } | { ticker: string }) & { baseUrl?: string }): Promise<CompanyLayoffs>;
