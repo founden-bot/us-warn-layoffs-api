@@ -19,6 +19,16 @@ JSON or CSV, newest first, from 44 states and Washington DC. Each notice has a s
 - **Get a key and read the fields:** https://ailayoffs.org/data/warn-notices-api
 - **How it compares** with WARN Index (free), LaborCurrent, API Ninjas, Quiver Quantitative and WARN Database, with a test on every notice dated December 2026: https://dev.to/ailayoffs/warn-notice-apis-compared-six-services-their-prices-and-a-december-2026-test-48je
 
+<!-- weekly series: written by integrations/huggingface/weekly.mjs -->
+## Weekly time series since 2016
+
+Employers in 21 US states have given notice of layoffs that reach **27,040 workers in the next eight weeks**, 14% fewer than the 31,541 on file on the same day a year ago (as of December 25, 2026).
+
+- [Total by week](https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-weekly-layoff-notices-total.csv) and [every state by week](https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-weekly-layoff-notices-by-state.csv): notices filed, workers in them, workers whose layoff starts, and workers scheduled for the next eight weeks
+- In Google Sheets: `=IMPORTDATA("https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-weekly-layoff-notices-total.csv")`
+- What the columns mean and how late the newest weeks are: [dataset card](https://huggingface.co/datasets/ailayoffs/us-weekly-layoff-notices)
+<!-- end of the weekly series -->
+
 ## Which source fits your need
 
 There are about a dozen places to get US WARN notices, and several are free. We make one of them, so where another is the better choice, this says so. Prices were read on each source's own pages on December 23, 2026. All ten side by side: https://ailayoffs.org/data/compare
