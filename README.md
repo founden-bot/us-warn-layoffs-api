@@ -4,6 +4,14 @@
 
 Daily normalized **US WARN Act layoff and facility closure filings** across **44 states and Washington DC** (more than 9,000 notices covering 766,000 workers at 4,900+ listed and private employers since January 2025, each counted once however often its state lists it), **7,000+ stock-ticker-keyed US WARN filings since 2019**, and the primary-source-cited **AI Layoffs Register**.
 
+## One company's layoffs, free and without a key
+
+```bash
+curl "https://ailayoffs.org/api/layoffs?company=Intel"
+```
+
+A sentence you can show, how many US layoff notices the company has on file and for how many workers, how many of those layoffs have yet to start, the newest three with their source, and the page to credit. Ask by `company`, `domain` or `ticker`. Free in a product too, with a visible link to that page: https://ailayoffs.org/data/warn-notices-api#one-company
+
 ## WARN notices API: one call for the new layoff notices
 
 ```bash
