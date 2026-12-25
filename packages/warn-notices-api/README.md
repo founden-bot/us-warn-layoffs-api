@@ -16,6 +16,17 @@ import { latestNotices } from "warn-notices-api";
 for (const n of await latestNotices()) console.log(n.state, n.title);
 ```
 
+## Without a key: one company
+
+```js
+import { layoffsOf } from "warn-notices-api";
+
+const intel = await layoffsOf({ company: "Intel" }); // or { domain: "intel.com" }, { ticker: "INTC" }
+console.log(intel.answer, intel.page);
+```
+
+The answer is a sentence you can show, the counts, the newest three layoffs with their source, and the page to credit. Free in a product too, with a visible link to that page.
+
 ## With a key: filters, dates and company websites
 
 A key is [free for 30 days](https://ailayoffs.org/data/warn-notices-api#key), no card.
