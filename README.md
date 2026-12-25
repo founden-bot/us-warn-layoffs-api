@@ -300,3 +300,23 @@ Track **1,157 live Q4 2026 & January 2027 restructuring records** (302 publicly 
 - **B2B RevOps & Recruiting Feeds:** https://ailayoffs.org/data/revops (`/api/v1/revops-feed`) and https://ailayoffs.org/data/recruiters (`/api/v1/recruiting-feed`)
 - **Open-Data Mirrors:** [Hugging Face (`ailayoffs/earnings-vendor-risk-layoffs-2026-2027`)](https://huggingface.co/datasets/ailayoffs/earnings-vendor-risk-layoffs-2026-2027) | [Zenodo Permanent DOI (`10.5281/zenodo.25640936`)](https://doi.org/10.5281/zenodo.25640936)
 - **Self-Serve Full Exports & Alerts (Stripe):** [CSV & API Data Pass ($99/mo Individual / $249/mo 5-seat Team)](https://ailayoffs.org/pricing#pro-plans) | [Company & Vendor Watch Alerts ($49/mo, 30d free)](https://ailayoffs.org/customer-watch)
+### AI-Assistant Plain-Text Markdown (`Accept: text/markdown`) & 16 Keyless MCP Tools
+
+AI assistants, research agents, and CLI scripts can fetch clean, table-formatted Markdown directly from any core tracker or dataset page by sending `Accept: text/markdown` (zero scraping required):
+
+```bash
+curl -H "Accept: text/markdown" https://ailayoffs.org/layoffs/2027
+curl -H "Accept: text/markdown" https://ailayoffs.org/data/weekly-layoff-notices
+curl -H "Accept: text/markdown" https://ailayoffs.org/data/earnings-watch
+curl -H "Accept: text/markdown" https://ailayoffs.org/data/recruiters
+curl -H "Accept: text/markdown" https://ailayoffs.org/data/revops
+curl -H "Accept: text/markdown" https://ailayoffs.org/layoff-news
+```
+
+Our keyless Streamable HTTP MCP server (`https://ailayoffs.org/mcp` / `https://ailayoffs.org/api/mcp`) now exposes **16 read-only tools**, including:
+- `query_earnings_watch`: S&P 500, public-ticker, and enterprise vendor-risk restructurings
+- `query_recruiting_feed`: upcoming US WARN notices and corporate cuts by role family, US metro, headcount, and HR contact
+- `query_revops_feed`: domain-keyed outbound and AI-replacement signals for Clay, CRM, and webhooks
+- `get_upcoming_layoffs`, `search_warn_notices`, `search_layoffs_by_job_title`, `check_company_list`, `match_hiring_map`, `get_ai_layoffs_index`, `search_ai_layoff_events`
+
+Direct self-serve Stripe subscriptions (no account required, instant Bearer API key, CSV links, and Stripe tax invoice) are available directly on every dataset and tracker page: `/layoffs/2027`, `/ai-layoffs/2026`, `/data/earnings-watch`, `/data/recruiters`, `/data/revops`, `/data/weekly-layoff-notices`, `/data/layoffs-before-bankruptcy`, `/data/site-closures`, `/data/warn-notices-api`, `/layoff-lists`, `/layoff-news`, `/customer-watch`, and `/pricing#pro-plans`.
