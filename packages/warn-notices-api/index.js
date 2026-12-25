@@ -93,6 +93,37 @@ export async function layoffsOf({ company, domain, ticker, baseUrl = BASE } = {}
   return body;
 }
 
+const post = async (baseUrl, path, body, wait) => {
+  const answer = await fetch(`${baseUrl.replace(/\/$/, "")}${path}`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Accept: "application/json", "User-Agent": "warn-notices-api" },
+    body: JSON.stringify(body),
+    signal: AbortSignal.timeout(wait),
+  });
+  const read = await answer.json().catch(() => null);
+  if (!answer.ok) throw new WarnNoticesError(answer.status, read?.error ?? `The API answered ${answer.status}.`);
+  return read;
+};
+
+/**
+ * Which companies of a list have layoffs on file: up to 100 names, web domains or stock tickers, mixed. For each its US
+ * layoff notices, the next layoff that has not started yet, its job cuts and the page to credit. No key; the list is not kept.
+ */
+export async function layoffsOfList(companies, { baseUrl = BASE } = {}) {
+  if (!Array.isArray(companies) || companies.length === 0) throw new TypeError("Give an array of companies: names, web domains or stock tickers.");
+  return post(baseUrl, "/api/layoffs", { companies, format: "json" }, 60_000);
+}
+
+/**
+ * Ask for an email when one of up to 200 companies files a layoff or closing notice. The address gets one email with a
+ * button, and the watch starts once it is pressed: free for 30 days, no card. Use the address of the person who wants it.
+ */
+export async function watchCompanies({ email, companies, baseUrl = BASE } = {}) {
+  if (!email) throw new TypeError("Say who wants the emails: email.");
+  if (!Array.isArray(companies) || companies.length === 0) throw new TypeError("Give an array of companies: names, web domains or stock tickers.");
+  return post(baseUrl, "/api/v1/watch", { email, companies }, 180_000);
+}
+
 const text = (xml, tag) => {
   const hit = xml.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`));
   return hit ? hit[1].replace(/^<!\[CDATA\[|\]\]>$/g, "").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&amp;/g, "&").trim() : null;

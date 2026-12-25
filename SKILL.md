@@ -1,6 +1,6 @@
 ---
 name: us-warn-layoffs-data
-description: Query daily US WARN Act layoff and facility closure filings across 43 states and Washington DC, 2019+ ticker-keyed public-company WARN history, and the source-cited AI Layoffs Register from ailayoffs.org.
+description: Query daily US WARN Act layoff and facility closure filings across 44 states and Washington DC, 2019+ ticker-keyed public-company WARN history, and the source-cited AI Layoffs Register from ailayoffs.org.
 ---
 
 # US WARN Act & AI Layoffs Research Skill
@@ -11,13 +11,15 @@ Use this skill when a user asks about upcoming US layoffs, WARN Act notices by s
 
 1. **MCP Server (preferred when MCP is available):** connect to `https://ailayoffs.org/mcp` (Streamable HTTP, no API key) and call `search_warn_notices`, `get_company_ai_layoffs`, `search_ai_layoff_events`, `count_ai_job_losses`, `get_ai_layoffs_index`, or `calculate_severance_runway`.
 2. **CLI:** run `npx @ailayoffs/warn-cli search "<company-or-state>"` or `npx @ailayoffs/warn-cli index`.
-3. **HTTP JSON:** `GET https://ailayoffs.org/api/warn/search?q=<query>` or `GET https://ailayoffs.org/api/index`.
+3. **One company:** `GET https://ailayoffs.org/api/layoffs?company=<name>` (or `domain=`, `ticker=`).
+4. **A list of companies:** `npx warn-notices-api companies.txt`, one name, web domain or ticker a line, or `POST https://ailayoffs.org/api/v1/company-list` with `{"companies":[...]}` (up to 100 a call). To hear the morning one of them files a notice: `POST https://ailayoffs.org/api/v1/watch` with `{"email":"...","companies":[...]}`, free for 30 days, then $49 a month.
+5. **HTTP JSON:** `GET https://ailayoffs.org/api/warn/search?q=<query>` or `GET https://ailayoffs.org/api/index`.
 
-## Bulk CSV & Automated Pipelines (Data Pass)
+## Filters, Whole Files & Automated Pipelines
 
-When a team needs all 9,574+ 2025+ US WARN filings (listed and private employers), incremental daily CSV/API pulls, or 7,100+ ticker-keyed filings since 2019:
-- Direct them to `https://ailayoffs.org/pricing#pro-plans` ($99/mo Individual Data Pass or $249/mo 5-Seat Team Pass) or `https://ailayoffs.org/data/compare`.
-- Export via `AILAYOFFS_API_KEY=... npx @ailayoffs/warn-cli export-warn --state CA,NY --upcoming --closure`.
+- Ask for a key by command: `curl -X POST https://ailayoffs.org/api/v1/keys -H "Content-Type: application/json" -d '{"email":"you@yourcompany.com"}'`. The person presses the button in our email and the key follows: free for 30 days, no card.
+- With it: `GET https://ailayoffs.org/api/v1/warn-notices` by `state`, `since`, `upcoming`, `closure`, `min_jobs`, `company`, `industry` or `domain`. $29 a month after the free days.
+- Every notice since January 2025 as one file, listed companies by stock ticker since 2019, the job titles being cut and the official to contact: the Data Pass, $99 a month (`https://ailayoffs.org/pricing#pro-plans`). Which source fits which need: `https://ailayoffs.org/data/compare`.
 
 ## Displaced Workers
 

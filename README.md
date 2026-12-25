@@ -12,6 +12,30 @@ curl "https://ailayoffs.org/api/layoffs?company=Intel"
 
 A sentence you can show, how many US layoff notices the company has on file and for how many workers, how many of those layoffs have yet to start, the newest three with their source, and the page to credit. Ask by `company`, `domain` or `ticker`. Free in a product too, with a visible link to that page: https://ailayoffs.org/data/warn-notices-api#one-company
 
+## A whole list of companies, free and without a key
+
+```bash
+npx warn-notices-api companies.txt
+```
+
+One company a line: a name, a web domain or a stock ticker, mixed as you have them. Or as one call, up to 100 at a time:
+
+```bash
+curl -X POST https://ailayoffs.org/api/v1/company-list \
+  -H "Content-Type: application/json" \
+  -d '{"companies":["Boeing","intel.com","NYSE:F","Tyson Foods"]}'
+```
+
+For each company: how many US layoff notices it has on file and for how many workers, the next layoff that has not started yet, its announced job cuts, and the page to credit. The list is not kept.
+
+**To hear the morning one of them files,** send the same list with your address. We email you a button, and the watch starts once you press it: free for 30 days, no card, then $49 a month. It also finds notices filed under the name of a subsidiary or a plant.
+
+```bash
+curl -X POST https://ailayoffs.org/api/v1/watch \
+  -H "Content-Type: application/json" \
+  -d '{"email":"you@yourcompany.com","companies":["Boeing","Acme Supply, Toledo, Ohio"]}'
+```
+
 ## WARN notices API: one call for the new layoff notices
 
 ```bash

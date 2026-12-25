@@ -27,6 +27,27 @@ console.log(intel.answer, intel.page);
 
 The answer is a sentence you can show, the counts, the newest three layoffs with their source, and the page to credit. Free in a product too, with a visible link to that page.
 
+## Without a key: a whole list of companies
+
+```bash
+npx warn-notices-api companies.txt
+```
+
+One company a line: a name, a web domain or a stock ticker, mixed as you have them. Or from code, up to 100 a call:
+
+```js
+import { layoffsOfList, watchCompanies } from "warn-notices-api";
+
+const mine = await layoffsOfList(["Boeing", "intel.com", "NYSE:F", "Tyson Foods"]);
+console.log(mine.answer);
+for (const c of mine.companies) console.log(c.company, c.layoff_notices, c.next_layoff_starts, c.page);
+
+// an email the morning after one of them files a layoff or closing notice: free for 30 days, no card, then $49 a month
+await watchCompanies({ email: "you@company.com", companies: ["Boeing", "Acme Supply, Toledo, Ohio"] });
+```
+
+The list is not kept when you check it. The watch starts once you press the button in our email, and also finds notices filed under the name of a subsidiary or a plant.
+
 ## With a key: filters, dates and company websites
 
 A key is free for 30 days, no card. Ask for it with your own address, on [the page](https://ailayoffs.org/data/key) or from code. We email you a button, and the key follows once you press it.
