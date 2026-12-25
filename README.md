@@ -290,3 +290,13 @@ Open register endpoints (`/api/index`, `/api/register.csv`) are licensed under *
 - **Interactive Hugging Face Space:** https://huggingface.co/spaces/ailayoffs/us-warn-layoffs-tracker
 - **Live Bluesky Layoff Wire & 46 State Feeds:** https://bsky.app/profile/ailayoffs.org
 - **Weekly US WARN & AI Layoffs Newsletter (Substack):** https://ailayoffs.substack.com
+
+## New (Dec 25, 2026): Q4 2026 & January 2027 Earnings, S&P 500 & Vendor-Risk Watch
+
+Track **1,157 live Q4 2026 & January 2027 restructuring records** (302 publicly listed tickers, **73 S&P 500 constituents**, 53 verified AI-attributed cuts, 296 permanent site closures, 252,324 stated workers) with subsidiary-to-parent ticker resolution:
+
+- **Interactive Watchlist Explorer (paste up to 200 tickers, domains, or company names):** https://ailayoffs.org/data/earnings-watch
+- **Free 25-row Live CSV Sample:** `https://ailayoffs.org/api/earnings-watch?format=csv` (also in [`dataset/earnings-watch-sp500-q4-jan-sample.csv`](dataset/earnings-watch-sp500-q4-jan-sample.csv) and [`examples/earnings_watch_quickstart.py`](examples/earnings_watch_quickstart.py))
+- **B2B RevOps & Recruiting Feeds:** https://ailayoffs.org/data/revops (`/api/v1/revops-feed`) and https://ailayoffs.org/data/recruiters (`/api/v1/recruiting-feed`)
+- **Open-Data Mirrors:** [Hugging Face (`ailayoffs/earnings-vendor-risk-layoffs-2026-2027`)](https://huggingface.co/datasets/ailayoffs/earnings-vendor-risk-layoffs-2026-2027) | [Zenodo Permanent DOI (`10.5281/zenodo.25640936`)](https://doi.org/10.5281/zenodo.25640936)
+- **Self-Serve Full Exports & Alerts (Stripe):** [CSV & API Data Pass ($99/mo Individual / $249/mo 5-seat Team)](https://ailayoffs.org/pricing#pro-plans) | [Company & Vendor Watch Alerts ($49/mo, 30d free)](https://ailayoffs.org/customer-watch)
