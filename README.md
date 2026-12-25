@@ -27,6 +27,25 @@ JSON or CSV, newest first, from 44 states and Washington DC. Each notice has a s
 - **Get a key and read the fields:** https://ailayoffs.org/data/warn-notices-api
 - **How it compares** with WARN Index (free), LaborCurrent, API Ninjas, Quiver Quantitative and WARN Database, with a test on every notice dated December 2026: https://dev.to/ailayoffs/warn-notice-apis-compared-six-services-their-prices-and-a-december-2026-test-48je
 
+## A key by one command
+
+```bash
+curl -X POST https://ailayoffs.org/api/v1/keys \
+  -H "Content-Type: application/json" \
+  -d '{"email":"you@yourcompany.com"}'
+```
+
+We email you a button. Press it and the key follows: free for 30 days, no card, nothing renews by itself. The same on a page: https://ailayoffs.org/data/key
+
+## A county's employers, and their layoffs in other states
+
+```bash
+curl "https://ailayoffs.org/api/v1/layoffs-elsewhere?county=26125" \
+  -H "Authorization: Bearer $AILAYOFFS_KEY"
+```
+
+Takes a county (its five-digit FIPS code, up to 18 at once) or a state. Returns the employers with a workplace there that filed a layoff notice somewhere else in the last 180 days, with the sites and staff they reported in the county you asked about, and the notice. For business retention teams, workforce boards and local newsrooms. A cut in one state says nothing certain about another site. Every county as a page, with a list by email: https://ailayoffs.org/data/local-employers
+
 <!-- weekly series: written by integrations/huggingface/weekly.mjs -->
 ## Weekly time series since 2016
 

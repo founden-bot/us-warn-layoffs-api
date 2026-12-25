@@ -29,7 +29,13 @@ The answer is a sentence you can show, the counts, the newest three layoffs with
 
 ## With a key: filters, dates and company websites
 
-A key is [free for 30 days](https://ailayoffs.org/data/warn-notices-api#key), no card.
+A key is free for 30 days, no card. Ask for it with your own address, on [the page](https://ailayoffs.org/data/key) or from code. We email you a button, and the key follows once you press it.
+
+```js
+import { requestKey } from "warn-notices-api";
+
+await requestKey({ email: "you@company.com" });
+```
 
 ```js
 import { WarnNotices } from "warn-notices-api";

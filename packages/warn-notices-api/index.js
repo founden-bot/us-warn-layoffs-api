@@ -36,7 +36,7 @@ export class WarnNotices {
   #base;
 
   constructor({ apiKey, baseUrl = BASE } = {}) {
-    if (!apiKey) throw new TypeError(`An API key is needed. A free 30-day key: ${BASE}/data/warn-notices-api`);
+    if (!apiKey) throw new TypeError(`An API key is needed. requestKey({ email }) asks for a free one, or ${BASE}/data/key`);
     this.#key = apiKey;
     this.#base = baseUrl.replace(/\/$/, "");
   }
@@ -61,6 +61,23 @@ export class WarnNotices {
     const q = new URLSearchParams(domain ? { domain } : ticker ? { ticker } : { name });
     return this.#get(`company?${q}`);
   }
+}
+
+/**
+ * Ask for a free 30-day key, no card. The address gets one email with a button, and the key arrives in the same inbox once
+ * it is pressed. Use the address of the person who will use the key, and only when they want one.
+ */
+export async function requestKey({ email, organisation, baseUrl = BASE } = {}) {
+  if (!email) throw new TypeError("Say where to send the key: email.");
+  const answer = await fetch(`${baseUrl.replace(/\/$/, "")}/api/v1/keys`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Accept: "application/json", "User-Agent": "warn-notices-api" },
+    body: JSON.stringify(organisation ? { email, organisation } : { email }),
+    signal: AbortSignal.timeout(30_000),
+  });
+  const body = await answer.json().catch(() => null);
+  if (!answer.ok) throw new WarnNoticesError(answer.status, body?.error ?? `The API answered ${answer.status}.`);
+  return body;
 }
 
 /**

@@ -107,5 +107,8 @@ export interface CompanyLayoffs {
   full_record: string;
 }
 
+/** Ask for a free 30-day key: the address gets one email with a button, and the key follows once it is pressed. */
+export function requestKey(who: { email: string; organisation?: string; baseUrl?: string }): Promise<{ status: "check_inbox"; message: string; free_for_days: number }>;
+
 /** One company's layoffs in short. No key. */
 export function layoffsOf(who: ({ company: string } | { domain: string } | { ticker: string }) & { baseUrl?: string }): Promise<CompanyLayoffs>;
