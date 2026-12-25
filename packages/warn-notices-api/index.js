@@ -63,6 +63,19 @@ export class WarnNotices {
   }
 }
 
+/**
+ * One company's layoffs in short: a sentence to show, how many US layoff notices are on file and for how many workers, the
+ * newest three with their source, and the page to credit. No key; free to show with a visible link to that page.
+ */
+export async function layoffsOf({ company, domain, ticker, baseUrl = BASE } = {}) {
+  const q = domain ? { domain } : ticker ? { ticker } : company ? { company } : null;
+  if (!q) throw new TypeError("Say which company: company, domain or ticker.");
+  const answer = await fetch(`${baseUrl.replace(/\/$/, "")}/api/layoffs?${new URLSearchParams(q)}`, { headers: { Accept: "application/json", "User-Agent": "warn-notices-api" }, signal: AbortSignal.timeout(30_000) });
+  const body = await answer.json().catch(() => null);
+  if (!answer.ok) throw new WarnNoticesError(answer.status, body?.error ?? `The API answered ${answer.status}.`);
+  return body;
+}
+
 const text = (xml, tag) => {
   const hit = xml.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`));
   return hit ? hit[1].replace(/^<!\[CDATA\[|\]\]>$/g, "").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&amp;/g, "&").trim() : null;
