@@ -146,6 +146,15 @@ Each page shows the largest ones and sends the whole list as a spreadsheet to a 
 - **Self-Serve Data Plans ($99/mo Individual, $249/mo 5-Seat Team):** https://ailayoffs.org/pricing#pro-plans
 - **Affected Workers (Free 50-State Severance & WARN Rights Checker + $39 Audit):** https://ailayoffs.org/severance-check
 
+## Live Recruiting & Outplacement Feed (Role Family, US Metro & Headcount)
+
+Built for recruiting agencies, executive search firms, and outplacement providers preparing for the January corporate restructuring wave:
+
+- **Interactive Explorer & Free 25-Row Sample CSV:** [ailayoffs.org/data/recruiters](https://ailayoffs.org/data/recruiters#structured-feed) and [ailayoffs.org/data/outplacement-and-recruiting](https://ailayoffs.org/data/outplacement-and-recruiting#structured-feed)
+- **Public preview & filtered sample CSV (no key):** `GET https://ailayoffs.org/api/recruiting-feed?window=jan-2027&role_family=software-it&metro=sf-bay-area&min_jobs=50&format=csv`
+- **Full keyed JSON & CSV API (up to 1,000 rows + signed employer HR letter links):** `GET https://ailayoffs.org/api/v1/recruiting-feed` (also supports `metro=` on `/api/v1/warn-notices` and `role_family=` / `min_jobs=` on `/api/v1/layoffs`)
+- **Self-serve Stripe Checkout ($99/mo individual or $249/mo 5-seat Team):** [ailayoffs.org/data/recruiters#pro-plans](https://ailayoffs.org/data/recruiters#pro-plans)
+
 ## Layoffs already scheduled for January 2027
 
 As of 22 December 2026, US employers had filed WARN notices for **170 layoffs and closures that take effect in January 2027: 16,659 jobs at 141 employers in 26 states** (the most in California, then Washington and Alabama). The largest: Boeing (835 jobs in Washington, January 22), Ojai Valley Inn (751, California, closure, January 4) and BEST Crowd Management (716, Alabama, closure, January 2). February 2027 had 89 notices (8,993 jobs) on file. The live list, updated the day after a state posts a new notice: https://ailayoffs.org/layoffs/january-2027
