@@ -1,6 +1,6 @@
 {
   "name": "@ailayoffs/mcp-server",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Zero-dependency MCP server (stdio bridge to https://ailayoffs.org/mcp) for live US WARN Act layoff notices across 45 states + DC, January 2027 wave, Recruiting/RevOps/S&P 500 feeds, AI Layoffs Register, and keyed Data Pass access via AILAYOFFS_API_KEY.",
   "type": "module",
   "bin": {
