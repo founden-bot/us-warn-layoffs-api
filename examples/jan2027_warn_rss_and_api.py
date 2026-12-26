@@ -3,7 +3,7 @@
 
 Zero external dependencies (Python 3 stdlib only). Works free without a key for public previews
 and RSS feeds, or pass AILAYOFFS_API_KEY (free 30-day key via POST https://ailayoffs.org/api/v1/keys
-or self-serve /mo CSV & API Data Pass at https://ailayoffs.org/pricing#pro-plans) for full
+or self-serve $99/mo CSV & API Data Pass at https://ailayoffs.org/pricing#pro-plans) for full
 keyed /api/v1/sector-explorer and /api/v1/recruiting-feed access (up to 1,000 rows/call).
 """
 
@@ -27,8 +27,7 @@ def main() -> None:
     # 1. Live 2026-2027 WARN wave brief (Markdown, free, CC BY 4.0)
     brief = fetch_text(f"{BASE}/api/briefs/2027-warn-wave")
     print("=== LIVE 2027 WARN WAVE BRIEF (TOP LINES) ===")
-    print("
-".join(brief.splitlines()[:12]))
+    print("\n".join(brief.splitlines()[:10]))
     print()
 
     # 2. Sector explorer (public 20-row preview or keyed 200-row feed)
