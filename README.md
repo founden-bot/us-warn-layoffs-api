@@ -6,10 +6,10 @@ Daily normalized **US WARN Act layoff and facility closure filings** across **44
 
 ## Newsrooms, HR, Recruiting & Analyst Quick Links (January 2027 Wave)
 
-- **Newsrooms, HR & Recruiting Guide:** [](./NEWSROOMS_HR_GUIDE.md) (free republication policy, 48-state RSS/Atom feeds, all-states OPML bundle at , zero-script embed at , and live wave brief at ).
-- **Stdlib Python Starter (RSS + Sector Explorer + Keyed API):** [](./examples/jan2027_warn_rss_and_api.py)
-- **Instant Free 30-Day API & Keyed MCP Key (no card):**  or https://ailayoffs.org/data/key
-- **Self-Serve Production Data Pass (/mo Individual · /mo 5-Seat Team on Stripe):** https://ailayoffs.org/pricing#pro-plans
+- **Newsrooms, HR & Recruiting Guide:** [`NEWSROOMS_HR_GUIDE.md`](./NEWSROOMS_HR_GUIDE.md) (free republication policy, 48-state RSS/Atom feeds, all-states OPML bundle at `https://ailayoffs.org/warn-notices/feeds.opml`, zero-script embed at `https://ailayoffs.org/embed/warn-2027`, and live wave brief at `https://ailayoffs.org/api/briefs/2027-warn-wave`).
+- **Stdlib Python Starter (RSS + Sector Explorer + Keyed API):** [`examples/jan2027_warn_rss_and_api.py`](./examples/jan2027_warn_rss_and_api.py)
+- **Instant Free 30-Day API & Keyed MCP Key (no card):** `POST https://ailayoffs.org/api/v1/keys` or https://ailayoffs.org/data/key
+- **Self-Serve Production Data Pass ($99/mo Individual · $249/mo 5-Seat Team on Stripe):** https://ailayoffs.org/pricing#pro-plans
 
 ## Keyed Tiered MCP Server (v1.5.0) & `@ailayoffs/mcp-server@1.2.0`
 
