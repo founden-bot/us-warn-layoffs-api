@@ -1,0 +1,193 @@
+{
+  "title": "2026-2027 US WARN Act & AI-Layoffs Sector Dataset (Sample & Wave Summary)",
+  "as_of": "2026-12-26",
+  "license": "CC BY 4.0 (https://ailayoffs.org/license)",
+  "source_url": "https://ailayoffs.org/data/sector-explorer",
+  "full_api_and_csv_pass": "https://ailayoffs.org/pricing?from=open-dataset#pro-plans",
+  "feeds_and_embeds_hub": "https://ailayoffs.org/data/feeds-and-embeds",
+  "all_states_opml": "https://ailayoffs.org/warn-notices/feeds.opml",
+  "live_wave_brief_md": "https://ailayoffs.org/api/briefs/2027-warn-wave",
+  "mcp_server": "https://ailayoffs.org/mcp",
+  "pool_stats": {
+    "pooled_warn_records_2026_2027": 1023,
+    "pooled_workers_stated": 85945,
+    "warn_with_naics_reading": 986,
+    "naics_coverage_pct": 96.4,
+    "january_2027_records": 185,
+    "january_2027_workers": 17713,
+    "q1_2027_records": 300,
+    "q1_2027_workers": 29726,
+    "sample_csv_rows": 150,
+    "states_in_2026_count": 48,
+    "marvell_rows_verified_zero": 0
+  },
+  "sectors": [
+    {
+      "sector": "manufacturing-auto",
+      "label": "Manufacturing, Aerospace & Auto",
+      "records": 277,
+      "workers": 23772,
+      "closures": 124,
+      "jan2027": 35,
+      "top_employer": "Tyson Foods"
+    },
+    {
+      "sector": "healthcare-pharma",
+      "label": "Healthcare, Pharma & Biotech",
+      "records": 199,
+      "workers": 11216,
+      "closures": 42,
+      "jan2027": 22,
+      "top_employer": "24Hr HomeCare"
+    },
+    {
+      "sector": "consulting-it-services",
+      "label": "Consulting, Legal & IT Services",
+      "records": 134,
+      "workers": 10988,
+      "closures": 32,
+      "jan2027": 17,
+      "top_employer": "Covenant Aviation Security, LLC"
+    },
+    {
+      "sector": "retail-consumer",
+      "label": "Retail, E-Commerce & Hospitality",
+      "records": 107,
+      "workers": 10924,
+      "closures": 60,
+      "jan2027": 35,
+      "top_employer": "Ojai Valley Inn"
+    },
+    {
+      "sector": "media-telecom-gaming",
+      "label": "Media, Telecom & Gaming",
+      "records": 29,
+      "workers": 4808,
+      "closures": 15,
+      "jan2027": 6,
+      "top_employer": "AEG Management Oakland LLC"
+    },
+    {
+      "sector": "tech",
+      "label": "Software, Cloud & AI",
+      "records": 65,
+      "workers": 4053,
+      "closures": 11,
+      "jan2027": 20,
+      "top_employer": "Qualcomm Incorporated"
+    },
+    {
+      "sector": "logistics-travel",
+      "label": "Logistics, Warehousing & Travel",
+      "records": 46,
+      "workers": 4021,
+      "closures": 23,
+      "jan2027": 15,
+      "top_employer": "Ardor Delivery Services"
+    },
+    {
+      "sector": "finance-banking",
+      "label": "Banking, Fintech & Insurance",
+      "records": 56,
+      "workers": 3488,
+      "closures": 8,
+      "jan2027": 15,
+      "top_employer": "Norvax, LLC/GoHealth, LLC"
+    },
+    {
+      "sector": "education-public",
+      "label": "Education & Public Sector",
+      "records": 16,
+      "workers": 246,
+      "closures": 1,
+      "jan2027": 7,
+      "top_employer": "iLEAD Lancaster"
+    },
+    {
+      "sector": "other-unclassified",
+      "label": "Other & Unclassified WARN",
+      "records": 94,
+      "workers": 12429,
+      "closures": 14,
+      "jan2027": 13,
+      "top_employer": "Gebbers Farms"
+    }
+  ],
+  "top_15_states_2026_plus": [
+    {
+      "state": "CA",
+      "notices_2026_plus": 1488,
+      "workers_2026_plus": 78157
+    },
+    {
+      "state": "WA",
+      "notices_2026_plus": 149,
+      "workers_2026_plus": 31380
+    },
+    {
+      "state": "IL",
+      "notices_2026_plus": 121,
+      "workers_2026_plus": 24498
+    },
+    {
+      "state": "TX",
+      "notices_2026_plus": 129,
+      "workers_2026_plus": 19667
+    },
+    {
+      "state": "NJ",
+      "notices_2026_plus": 139,
+      "workers_2026_plus": 18971
+    },
+    {
+      "state": "FL",
+      "notices_2026_plus": 228,
+      "workers_2026_plus": 17098
+    },
+    {
+      "state": "GA",
+      "notices_2026_plus": 79,
+      "workers_2026_plus": 11478
+    },
+    {
+      "state": "PA",
+      "notices_2026_plus": 74,
+      "workers_2026_plus": 11211
+    },
+    {
+      "state": "OH",
+      "notices_2026_plus": 87,
+      "workers_2026_plus": 10070
+    },
+    {
+      "state": "NY",
+      "notices_2026_plus": 119,
+      "workers_2026_plus": 9596
+    },
+    {
+      "state": "MD",
+      "notices_2026_plus": 127,
+      "workers_2026_plus": 9276
+    },
+    {
+      "state": "VA",
+      "notices_2026_plus": 76,
+      "workers_2026_plus": 9158
+    },
+    {
+      "state": "MI",
+      "notices_2026_plus": 54,
+      "workers_2026_plus": 8041
+    },
+    {
+      "state": "NC",
+      "notices_2026_plus": 76,
+      "workers_2026_plus": 7923
+    },
+    {
+      "state": "TN",
+      "notices_2026_plus": 58,
+      "workers_2026_plus": 7534
+    }
+  ]
+}
