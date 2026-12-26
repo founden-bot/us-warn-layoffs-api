@@ -1,5 +1,8 @@
 # WARN notices API: US layoff notices, and the AI Layoffs Register
 
+> **Live Dec 26 Q1 2027 Snapshot:** [`Q1_2027_WARN_BRIEF.md`](./Q1_2027_WARN_BRIEF.md) (365 Q1 2027 filings / 58,590 workers / 179 publicly listed ticker filings) & runnable CSV puller [`scripts/pull_q1_2027_warn_csv.py`](./scripts/pull_q1_2027_warn_csv.py) | Affected workers: [60-day WARN & Severance Checker](https://ailayoffs.org/severance-check) · [Paid Remote AI-Training Work](https://ailayoffs.org/laid-off/ai-training-work)
+
+
 [![AI Layoffs MCP connector](https://glama.ai/mcp/connectors/org.ailayoffs/ai-layoffs/badges/score.svg)](https://glama.ai/mcp/connectors/org.ailayoffs/ai-layoffs)
 
 Daily normalized **US WARN Act layoff and facility closure filings** across **44 states and Washington DC** (more than 9,000 notices covering 766,000 workers at 4,900+ listed and private employers since January 2025, each counted once however often its state lists it), **7,000+ stock-ticker-keyed US WARN filings since 2019**, and the primary-source-cited **AI Layoffs Register**.
