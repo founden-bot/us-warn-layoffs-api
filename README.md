@@ -9,7 +9,7 @@ Daily normalized **US WARN Act layoff and facility closure filings** across **44
 
 ## Python, R & Stata SDK (`pip install ailayoffs`)
 
-Load US WARN notices keyed to stock ticker and **10-digit SEC CIK** (Compustat / EDGAR format), weekly state layoff series since 2016, and the AI Layoffs Register straight into **pandas**, **R**, or **Stata (`.dta`)** — free without a key for the open tables and last 60 days of listed notices:
+Load US WARN notices keyed to stock ticker and **10-digit SEC CIK** (Compustat / EDGAR format), weekly state layoff series since 2016, and the AI Layoffs Register straight into **pandas**, **R**, or **Stata (`.dta`)** : free without a key for the open tables and last 60 days of listed notices:
 
 ```bash
 pip install ailayoffs
