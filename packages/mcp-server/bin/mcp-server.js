@@ -3,14 +3,16 @@
  * @ailayoffs/mcp-server: zero-dependency stdio bridge to AI Layoffs' hosted
  * Streamable-HTTP MCP server (https://ailayoffs.org/mcp).
  *
- * Exposes all 8 keyless read-only tools (US WARN notices across 43 states + DC,
- * AI Layoffs Register, live 0-100 index, 50-state severance runway calculator,
- * layoff recovery guides, and 2027 workforce impact hubs) to any stdio MCP client
- * (Claude Desktop, Cursor, Windsurf, Cline, Zed).
+ * Interactive use works with no API key (up to 40 tool calls/hour).
+ * Set AILAYOFFS_API_KEY (from a free 30-day evaluation key at POST /api/v1/keys
+ * or a self-serve CSV & API Data Pass at https://ailayoffs.org/pricing#pro-plans)
+ * to forward Authorization: Bearer <key> for unthrottled programmatic calls,
+ * up to 100 rows per call, 200-company watchlists, and unlocked WARN letter links.
  */
 import readline from "node:readline";
 
 const ENDPOINT = (process.env.AILAYOFFS_MCP_URL || "https://ailayoffs.org/mcp").trim();
+const API_KEY = (process.env.AILAYOFFS_API_KEY || "").trim();
 
 process.stdout.on("error", (err) => {
   if (err && err.code === "EPIPE") process.exit(0);
@@ -31,14 +33,18 @@ async function forward(rawLine) {
     return;
   }
   const hasId = Object.prototype.hasOwnProperty.call(msg, "id") && msg.id !== undefined && msg.id !== null;
+  const headers = {
+    "Content-Type": "application/json",
+    "Accept": "application/json, text/event-stream",
+    "User-Agent": "@ailayoffs/mcp-server/1.2.0",
+  };
+  if (API_KEY) {
+    headers["Authorization"] = `Bearer ${API_KEY}`;
+  }
   try {
     const res = await fetch(ENDPOINT, {
       method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        "Accept": "application/json, text/event-stream",
-        "User-Agent": "@ailayoffs/mcp-server/1.0.0",
-      },
+      headers,
       body: JSON.stringify(msg),
     });
     if (res.status === 202 || res.status === 204 || !hasId) return;
