@@ -1,0 +1,49 @@
+reported,company,cik,share_pct,jobs,bankrupt,days_between,url
+2025-12-02,Leslie's,1821806,,,2026-09-30,302,https://www.sec.gov/Archives/edgar/data/1821806/000119312525305339/lesl-20251125.htm
+2025-09-29,IO Biotech,1865494,50,,2026-03-31,183,https://www.sec.gov/Archives/edgar/data/1865494/000119312525221704/d940102d8k.htm
+2025-10-07,Zynex,846475,,,2025-12-15,69,https://www.sec.gov/Archives/edgar/data/846475/000110465925097588/zyxi-20251001x8k.htm
+2025-07-17,Clearside Biomedical,1539029,,,2025-11-23,129,https://www.sec.gov/Archives/edgar/data/1539029/000095017025096438/clsd-20250717.htm
+2024-11-06,Wolfspeed,895419,20,,2025-06-30,236,https://www.sec.gov/Archives/edgar/data/895419/000089541924000087/wolf-20241106.htm
+2025-06-05,Sunnova Energy International,1772695,55,718,2025-06-08,3,https://www.sec.gov/Archives/edgar/data/1772695/000177269525000102/nova-20250529.htm
+2024-05-03,Seelos Therapeutics,1017491,33,,2024-11-15,196,https://www.sec.gov/Archives/edgar/data/1017491/000110465924057058/tm2413461d1_8k.htm
+2024-01-22,Vroom,1580864,,800,2024-11-13,296,https://www.sec.gov/Archives/edgar/data/1580864/000119312524012173/d152784d8k.htm
+2024-09-19,Notable Labs,1603207,65,,2024-10-13,24,https://www.sec.gov/Archives/edgar/data/1603207/000149315224037122/form8-k.htm
+2024-02-29,Gritstone bio,1656634,40,,2024-10-10,224,https://www.sec.gov/Archives/edgar/data/1656634/000119312524053438/d742426d8k.htm
+2024-05-03,Meta Materials,1431959,80,,2024-08-09,98,https://www.sec.gov/Archives/edgar/data/1431959/000095017024052909/mmat-20240502.htm
+2023-12-20,Shapeways Holdings,1784851,15,33,2024-07-02,195,https://www.sec.gov/Archives/edgar/data/1784851/000162828023042225/shpw-20231215.htm
+2024-06-17,Delta Apparel,1101396,,2413,2024-06-30,13,https://www.sec.gov/Archives/edgar/data/1101396/000143774924020480/dla20240612_8k.htm
+2023-06-28,DermTech,1651944,15,40,2024-06-18,356,https://www.sec.gov/Archives/edgar/data/1651944/000165194423000065/dmtk-20230626.htm
+2023-08-17,Express,1483510,,150,2024-04-22,249,https://www.sec.gov/Archives/edgar/data/1483510/000119312523215072/d495053d8k.htm
+2023-01-06,Biocept,1044378,36,,2023-10-13,280,https://www.sec.gov/Archives/edgar/data/1044378/000119312523002951/d423520d8k.htm
+2023-09-20,Molekule Group,1872356,15,,2023-10-03,13,https://www.sec.gov/Archives/edgar/data/1872356/000110465923102052/tm2325347d5_8k.htm
+2023-02-23,Infinity Pharmaceuticals,1113148,13,4,2023-09-29,218,https://www.sec.gov/Archives/edgar/data/1113148/000114036123008332/brhc10048558_8k.htm
+2023-01-20,Proterra,1820630,25,300,2023-08-07,199,https://www.sec.gov/Archives/edgar/data/1820630/000162828023001334/ptra-20230113.htm
+2023-05-31,Novan,1467154,50,,2023-07-17,47,https://www.sec.gov/Archives/edgar/data/1467154/000146715423000051/novn-20230531.htm
+2022-11-09,Surgalign Holdings,1760173,,,2023-06-19,222,https://www.sec.gov/Archives/edgar/data/1760173/000119312522280763/d375805d8k.htm
+2022-10-04,Oncosec Medical,1444307,45,18,2023-06-14,253,https://www.sec.gov/Archives/edgar/data/1444307/000149315222027600/form8-k.htm
+2022-12-22,Allied Healthcare Products,874710,,,2023-05-08,137,https://www.sec.gov/Archives/edgar/data/874710/000110465922129471/tm2233368d1_8k.htm
+2022-07-25,Pear Therapeutics,1835567,9,25,2023-04-07,256,https://www.sec.gov/Archives/edgar/data/1835567/000183556722000059/pear-20220725.htm
+2023-03-30,Virgin Orbit Holdings,1843388,85,675,2023-04-04,5,https://www.sec.gov/Archives/edgar/data/1843388/000184338823000063/vorb-20230330.htm
+2022-08-30,Codiak BioSciences,1659352,37,,2023-03-27,209,https://www.sec.gov/Archives/edgar/data/1659352/000119312522233603/d401300d8k.htm
+2022-10-20,Starry Group Holdings,1884697,50,500,2023-02-20,123,https://www.sec.gov/Archives/edgar/data/1884697/000119312522265758/d392878d8k.htm
+2022-09-06,Avaya Holdings,1418100,,,2023-02-14,161,https://www.sec.gov/Archives/edgar/data/1418100/000141810022000087/avya-20220905.htm
+2022-12-08,Quotient,1596946,,100,2023-01-10,33,https://www.sec.gov/Archives/edgar/data/1596946/000119312522300271/d431926d8k.htm
+2022-10-05,Alfi,1833908,,15,2022-10-14,9,https://www.sec.gov/Archives/edgar/data/1833908/000110465922106357/tm2227441d1_8k.htm
+2022-08-18,Clarus Therapeutics Holdings,1817944,40,,2022-09-05,18,https://www.sec.gov/Archives/edgar/data/1817944/000119312522224175/d355404d8k.htm
+2022-03-04,Electric Last Mile Solutions,1784168,24,50,2022-06-14,102,https://www.sec.gov/Archives/edgar/data/1784168/000121390022010757/ea156449-8k_electric.htm
+2022-06-09,Simply,1274032,,,2022-06-14,5,https://www.sec.gov/Archives/edgar/data/1274032/000156459022022889/simp-8k_20220609.htm
+2021-09-16,Cypress Environmental Partners,1587246,,18,2022-05-08,234,https://www.sec.gov/Archives/edgar/data/1587246/000138713121009480/celp-8k_091021.htm
+2019-08-22,Tailored Brands,884217,,,2020-08-02,346,https://www.sec.gov/Archives/edgar/data/884217/000110465919046974/a19-17558_18k.htm
+2019-12-11,Denbury Resources,945764,12,100,2020-07-30,232,https://www.sec.gov/Archives/edgar/data/945764/000094576419000160/dnr-20191211x8kcorpora.htm
+2019-08-15,Briggs & Stratton,14195,,630,2020-07-20,340,https://www.sec.gov/Archives/edgar/data/14195/000001419519000021/form8-kxq4fy19.htm
+2019-12-09,Pyxus International,939930,,,2020-06-15,189,https://www.sec.gov/Archives/edgar/data/939930/000119312519309364/d774428d8k.htm
+2019-08-27,Libbey,902274,,,2020-06-01,279,https://www.sec.gov/Archives/edgar/data/902274/000090227419000114/form8-k.htm
+2020-04-20,Hertz Global Holdings,1657853,,10000,2020-05-22,32,https://www.sec.gov/Archives/edgar/data/1657853/000165785320000040/a8-kemployeeterminatio.htm
+2019-06-12,Quorum Health,1650445,,,2020-04-07,300,https://www.sec.gov/Archives/edgar/data/1650445/000119312519170722/d765859d8k.htm
+2019-02-05,REVA Medical,1496268,,15,2020-01-14,343,https://www.sec.gov/Archives/edgar/data/1496268/000156459019001865/rva-8k_20190204.htm
+2019-08-29,Nuvectra,1648893,20,,2019-11-12,75,https://www.sec.gov/Archives/edgar/data/1648893/000143774919017643/nvtr20190828_8k.htm
+2019-06-26,Destination Maternity,896985,,,2019-10-21,117,https://www.sec.gov/Archives/edgar/data/896985/000119312519182621/d568296d8k.htm
+2019-01-02,Sienna Biopharmaceuticals,1656328,34,20,2019-09-16,257,https://www.sec.gov/Archives/edgar/data/1656328/000119312519000585/d682987d8k.htm
+2019-04-11,Freds,724571,,,2019-09-09,151,https://www.sec.gov/Archives/edgar/data/724571/000161577419005625/s117373_8k.htm
+2019-05-03,Airxpanders,1387156,45,,2019-07-24,82,https://www.sec.gov/Archives/edgar/data/1387156/000143774919008718/axpd20190502_8k.htm
+2019-03-06,Achaogen,1301501,,,2019-04-15,40,https://www.sec.gov/Archives/edgar/data/1301501/000156459019006484/akao-8k_20190228.htm
