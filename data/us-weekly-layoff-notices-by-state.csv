@@ -1293,7 +1293,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2018-06-23,AZ,Arizona,3,170,,,complete
 2018-06-30,AZ,Arizona,1,162,,,complete
 2018-07-07,AZ,Arizona,1,51,,,complete
-2018-07-14,AZ,Arizona,2,51,,,complete
+2018-07-14,AZ,Arizona,1,49,,,complete
 2018-07-21,AZ,Arizona,0,0,,,complete
 2018-07-28,AZ,Arizona,0,0,,,complete
 2018-08-04,AZ,Arizona,0,0,,,complete
@@ -1742,13 +1742,13 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,AZ,Arizona,,,,,scheduled
 2027-02-06,AZ,Arizona,,,,,scheduled
 2027-02-13,AZ,Arizona,,,,,scheduled
-2016-01-02,CA,California,5,1207,1030,6994,complete
-2016-01-09,CA,California,8,506,994,9052,complete
-2016-01-16,CA,California,23,2809,669,9124,complete
-2016-01-23,CA,California,14,1023,861,9283,complete
-2016-01-30,CA,California,45,4042,242,10138,complete
-2016-02-06,CA,California,14,1003,1032,13819,complete
-2016-02-13,CA,California,15,1211,1615,13855,complete
+2016-01-02,CA,California,5,1207,1030,6981,complete
+2016-01-09,CA,California,8,506,994,9039,complete
+2016-01-16,CA,California,23,2809,669,9111,complete
+2016-01-23,CA,California,14,1023,861,9270,complete
+2016-01-30,CA,California,45,4042,242,10125,complete
+2016-02-06,CA,California,14,1003,1032,13806,complete
+2016-02-13,CA,California,15,1211,1602,13855,complete
 2016-02-20,CA,California,20,2423,441,16699,complete
 2016-02-27,CA,California,16,793,2983,15381,complete
 2016-03-05,CA,California,17,1468,3608,12924,complete
@@ -1786,16 +1786,16 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2016-10-15,CA,California,12,636,520,7199,complete
 2016-10-22,CA,California,12,1876,1023,7224,complete
 2016-10-29,CA,California,13,994,1710,6086,complete
-2016-11-05,CA,California,13,975,1304,5896,complete
-2016-11-12,CA,California,9,4421,425,10140,complete
-2016-11-19,CA,California,13,1071,749,11606,complete
-2016-11-26,CA,California,2,108,11,12136,complete
-2016-12-03,CA,California,12,1098,1596,11179,complete
-2016-12-10,CA,California,15,1424,1156,11535,complete
-2016-12-17,CA,California,4,143,794,10762,complete
-2016-12-24,CA,California,4,311,557,10606,complete
-2016-12-31,CA,California,7,170,1289,9635,complete
-2017-01-07,CA,California,10,1616,4758,6264,complete
+2016-11-05,CA,California,10,804,1304,5896,complete
+2016-11-12,CA,California,9,4421,425,9969,complete
+2016-11-19,CA,California,13,1071,749,11435,complete
+2016-11-26,CA,California,2,108,11,11965,complete
+2016-12-03,CA,California,12,1098,1596,11008,complete
+2016-12-10,CA,California,15,1424,1156,11364,complete
+2016-12-17,CA,California,4,143,794,10591,complete
+2016-12-24,CA,California,4,311,557,10435,complete
+2016-12-31,CA,California,7,170,1289,9464,complete
+2017-01-07,CA,California,10,1616,4587,6264,complete
 2017-01-14,CA,California,36,1217,2005,5080,complete
 2017-01-21,CA,California,7,733,566,5242,complete
 2017-01-28,CA,California,12,2357,1683,4457,complete
@@ -1803,66 +1803,66 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2017-02-11,CA,California,13,1429,528,6437,complete
 2017-02-18,CA,California,10,829,401,6420,complete
 2017-02-25,CA,California,8,461,418,6864,complete
-2017-03-04,CA,California,16,1545,773,6488,complete
-2017-03-11,CA,California,8,568,795,8626,complete
-2017-03-18,CA,California,15,1845,864,8351,complete
-2017-03-25,CA,California,45,1371,756,8677,complete
-2017-04-01,CA,California,22,900,2558,7260,complete
-2017-04-08,CA,California,5,403,618,7906,complete
-2017-04-15,CA,California,12,1856,441,7846,complete
-2017-04-22,CA,California,14,420,795,7717,complete
-2017-04-29,CA,California,16,1124,522,7862,complete
-2017-05-06,CA,California,9,470,2487,7503,complete
-2017-05-13,CA,California,8,1237,418,7832,complete
-2017-05-20,CA,California,13,598,1332,7790,complete
-2017-05-27,CA,California,16,1932,1144,7006,complete
-2017-06-03,CA,California,11,1065,1359,6878,complete
-2017-06-10,CA,California,10,1534,320,8277,complete
-2017-06-17,CA,California,8,984,666,8833,complete
-2017-06-24,CA,California,15,1317,625,9731,complete
-2017-07-01,CA,California,9,472,2384,8075,complete
-2017-07-08,CA,California,8,920,711,7970,complete
-2017-07-15,CA,California,6,540,955,8266,complete
-2017-07-22,CA,California,13,903,360,8201,complete
-2017-07-29,CA,California,18,944,1255,7840,complete
-2017-08-05,CA,California,8,743,1877,7089,complete
-2017-08-12,CA,California,14,1329,1222,6668,complete
-2017-08-19,CA,California,11,846,1260,6563,complete
-2017-08-26,CA,California,8,382,764,6530,complete
-2017-09-02,CA,California,19,2971,639,6987,complete
-2017-09-09,CA,California,5,486,1216,8066,complete
-2017-09-16,CA,California,30,990,295,8547,complete
-2017-09-23,CA,California,9,1217,699,9084,complete
-2017-09-30,CA,California,6,431,1495,8340,complete
-2017-10-07,CA,California,8,960,904,8326,complete
-2017-10-14,CA,California,14,1682,1155,7985,complete
-2017-10-21,CA,California,11,1035,709,9382,complete
-2017-10-28,CA,California,26,1954,992,9468,complete
-2017-11-04,CA,California,17,1193,3175,7051,complete
-2017-11-11,CA,California,9,794,790,11386,complete
-2017-11-18,CA,California,19,2092,1406,10898,complete
-2017-11-25,CA,California,6,1843,338,13871,complete
-2017-12-02,CA,California,14,1147,936,13116,complete
-2017-12-09,CA,California,5,759,1048,13243,complete
-2017-12-16,CA,California,5,107,2107,11862,complete
+2017-03-04,CA,California,14,1515,773,6488,complete
+2017-03-11,CA,California,8,568,795,8596,complete
+2017-03-18,CA,California,15,1845,864,8321,complete
+2017-03-25,CA,California,45,1371,756,8647,complete
+2017-04-01,CA,California,22,900,2558,7230,complete
+2017-04-08,CA,California,4,391,618,7876,complete
+2017-04-15,CA,California,12,1856,441,7804,complete
+2017-04-22,CA,California,13,419,795,7675,complete
+2017-04-29,CA,California,16,1124,522,7819,complete
+2017-05-06,CA,California,9,470,2457,7490,complete
+2017-05-13,CA,California,6,1228,418,7819,complete
+2017-05-20,CA,California,11,595,1332,7768,complete
+2017-05-27,CA,California,16,1932,1144,6981,complete
+2017-06-03,CA,California,11,1065,1359,6853,complete
+2017-06-10,CA,California,9,1530,308,8264,complete
+2017-06-17,CA,California,8,984,666,8816,complete
+2017-06-24,CA,California,15,1317,624,9715,complete
+2017-07-01,CA,California,9,472,2384,8059,complete
+2017-07-08,CA,California,8,920,711,7954,complete
+2017-07-15,CA,California,5,533,946,8259,complete
+2017-07-22,CA,California,13,903,357,8190,complete
+2017-07-29,CA,California,18,944,1255,7829,complete
+2017-08-05,CA,California,8,743,1877,7078,complete
+2017-08-12,CA,California,14,1329,1218,6661,complete
+2017-08-19,CA,California,11,846,1260,6556,complete
+2017-08-26,CA,California,8,382,764,6523,complete
+2017-09-02,CA,California,19,2971,639,6980,complete
+2017-09-09,CA,California,5,486,1216,8059,complete
+2017-09-16,CA,California,29,985,288,8542,complete
+2017-09-23,CA,California,8,1216,699,9079,complete
+2017-09-30,CA,California,5,427,1495,8335,complete
+2017-10-07,CA,California,8,960,904,8321,complete
+2017-10-14,CA,California,13,1677,1155,7975,complete
+2017-10-21,CA,California,11,1035,709,9367,complete
+2017-10-28,CA,California,26,1954,992,9453,complete
+2017-11-04,CA,California,17,1193,3175,7036,complete
+2017-11-11,CA,California,9,794,785,11376,complete
+2017-11-18,CA,California,19,2092,1406,10888,complete
+2017-11-25,CA,California,6,1843,338,13861,complete
+2017-12-02,CA,California,14,1147,936,13106,complete
+2017-12-09,CA,California,5,759,1043,13238,complete
+2017-12-16,CA,California,5,107,2102,11862,complete
 2017-12-23,CA,California,11,546,628,11389,complete
 2017-12-30,CA,California,4,221,548,11412,complete
 2018-01-06,CA,California,22,2490,6917,5633,complete
-2018-01-13,CA,California,21,3146,636,5424,complete
-2018-01-20,CA,California,14,963,2274,5607,complete
-2018-01-27,CA,California,17,556,148,6416,complete
-2018-02-03,CA,California,13,1043,1017,6629,complete
-2018-02-10,CA,California,15,2425,821,9189,complete
-2018-02-17,CA,California,10,538,96,9645,complete
-2018-02-24,CA,California,6,2179,599,10567,complete
-2018-03-03,CA,California,8,554,613,10223,complete
-2018-03-10,CA,California,7,338,471,10398,complete
-2018-03-17,CA,California,9,945,2316,8290,complete
-2018-03-24,CA,California,11,809,988,7878,complete
-2018-03-31,CA,California,17,1828,1303,7692,complete
-2018-04-07,CA,California,23,772,3225,6355,complete
-2018-04-14,CA,California,19,1456,591,6199,complete
-2018-04-21,CA,California,21,1845,1521,5316,complete
+2018-01-13,CA,California,20,3145,636,5424,complete
+2018-01-20,CA,California,14,963,2274,5606,complete
+2018-01-27,CA,California,17,556,148,6415,complete
+2018-02-03,CA,California,13,1043,1017,6628,complete
+2018-02-10,CA,California,15,2425,821,9188,complete
+2018-02-17,CA,California,8,526,96,9644,complete
+2018-02-24,CA,California,6,2179,599,10554,complete
+2018-03-03,CA,California,8,554,613,10210,complete
+2018-03-10,CA,California,7,338,471,10385,complete
+2018-03-17,CA,California,9,945,2315,8278,complete
+2018-03-24,CA,California,11,809,988,7866,complete
+2018-03-31,CA,California,17,1828,1303,7680,complete
+2018-04-07,CA,California,23,772,3225,6343,complete
+2018-04-14,CA,California,19,1456,591,6187,complete
+2018-04-21,CA,California,21,1845,1509,5316,complete
 2018-04-28,CA,California,12,956,379,7579,complete
 2018-05-05,CA,California,20,2488,675,7837,complete
 2018-05-12,CA,California,12,1410,95,10024,complete
@@ -1874,32 +1874,32 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2018-06-23,CA,California,8,863,2243,9768,complete
 2018-06-30,CA,California,23,1875,1552,9009,complete
 2018-07-07,CA,California,4,313,2627,8194,complete
-2018-07-14,CA,California,12,679,707,7855,complete
-2018-07-21,CA,California,8,1119,1480,7068,complete
-2018-07-28,CA,California,15,1748,495,8110,complete
-2018-08-04,CA,California,9,2259,1332,8997,complete
-2018-08-11,CA,California,5,281,1503,10732,complete
-2018-08-18,CA,California,12,493,1061,9873,complete
-2018-08-25,CA,California,25,2517,372,11962,complete
-2018-09-01,CA,California,6,647,1755,10846,complete
-2018-09-08,CA,California,14,758,516,11123,complete
-2018-09-15,CA,California,6,304,854,10823,complete
+2018-07-14,CA,California,10,634,707,7855,complete
+2018-07-21,CA,California,8,1119,1480,7023,complete
+2018-07-28,CA,California,15,1748,495,8065,complete
+2018-08-04,CA,California,9,2259,1332,8952,complete
+2018-08-11,CA,California,5,281,1503,10687,complete
+2018-08-18,CA,California,12,493,1061,9828,complete
+2018-08-25,CA,California,25,2517,372,11917,complete
+2018-09-01,CA,California,6,647,1755,10801,complete
+2018-09-08,CA,California,14,758,516,11078,complete
+2018-09-15,CA,California,6,304,809,10823,complete
 2018-09-22,CA,California,11,1303,1074,10054,complete
 2018-09-29,CA,California,9,652,2275,8443,complete
 2018-10-06,CA,California,15,2351,3252,7214,complete
 2018-10-13,CA,California,13,770,304,7914,complete
 2018-10-20,CA,California,35,2977,2633,6036,complete
 2018-10-27,CA,California,18,1738,1156,6955,complete
-2018-11-03,CA,California,30,2637,693,7591,complete
-2018-11-10,CA,California,21,1395,1133,10858,complete
-2018-11-17,CA,California,12,1513,527,10970,complete
-2018-11-24,CA,California,5,1248,581,11986,complete
-2018-12-01,CA,California,12,889,1913,11246,complete
-2018-12-08,CA,California,22,1111,1361,11413,complete
-2018-12-15,CA,California,10,1451,746,11572,complete
-2018-12-22,CA,California,5,602,1401,11468,complete
-2018-12-29,CA,California,13,2469,911,11259,complete
-2019-01-05,CA,California,2,133,4666,8653,complete
+2018-11-03,CA,California,29,2626,693,7591,complete
+2018-11-10,CA,California,21,1395,1133,10847,complete
+2018-11-17,CA,California,12,1513,527,10959,complete
+2018-11-24,CA,California,5,1248,581,11975,complete
+2018-12-01,CA,California,12,889,1913,11235,complete
+2018-12-08,CA,California,22,1111,1361,11402,complete
+2018-12-15,CA,California,10,1451,746,11561,complete
+2018-12-22,CA,California,5,602,1401,11457,complete
+2018-12-29,CA,California,13,2469,911,11248,complete
+2019-01-05,CA,California,2,133,4655,8653,complete
 2019-01-12,CA,California,11,2630,156,10395,complete
 2019-01-19,CA,California,21,1347,1952,10379,complete
 2019-01-26,CA,California,22,2151,1010,10181,complete
@@ -1908,65 +1908,65 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2019-02-16,CA,California,34,1391,1623,11244,complete
 2019-02-23,CA,California,7,298,520,11954,complete
 2019-03-02,CA,California,15,1076,2035,10280,complete
-2019-03-09,CA,California,17,1606,658,11731,complete
-2019-03-16,CA,California,18,1194,1632,11266,complete
-2019-03-23,CA,California,9,899,2295,9949,complete
-2019-03-30,CA,California,29,2297,1537,9228,complete
-2019-04-06,CA,California,9,562,2778,8265,complete
-2019-04-13,CA,California,24,1717,691,8509,complete
-2019-04-20,CA,California,28,2367,1527,8541,complete
-2019-04-27,CA,California,26,1377,191,9227,complete
-2019-05-04,CA,California,32,1888,2197,8286,complete
-2019-05-11,CA,California,28,1024,772,11454,complete
-2019-05-18,CA,California,10,995,1119,11325,complete
-2019-05-25,CA,California,15,1485,691,11419,complete
-2019-06-01,CA,California,14,999,2206,10605,complete
-2019-06-08,CA,California,7,413,581,11284,complete
-2019-06-15,CA,California,16,1721,1681,9841,complete
-2019-06-22,CA,California,10,642,1313,9937,complete
-2019-06-29,CA,California,22,2148,991,9427,complete
-2019-07-06,CA,California,5,673,4219,7097,complete
-2019-07-13,CA,California,7,558,781,7142,complete
-2019-07-20,CA,California,5,183,939,6990,complete
-2019-07-27,CA,California,12,983,1035,6676,complete
-2019-08-03,CA,California,10,1270,1855,6009,complete
-2019-08-10,CA,California,11,1107,151,7369,complete
-2019-08-17,CA,California,8,728,1075,7099,complete
-2019-08-24,CA,California,8,1515,184,8689,complete
-2019-08-31,CA,California,17,1021,1861,7197,complete
-2019-09-07,CA,California,6,298,898,7779,complete
-2019-09-14,CA,California,8,1187,906,7352,complete
-2019-09-21,CA,California,12,762,723,7567,complete
-2019-09-28,CA,California,11,2450,540,7532,complete
-2019-10-05,CA,California,13,1169,1643,7322,complete
-2019-10-12,CA,California,13,1287,867,8156,complete
-2019-10-19,CA,California,14,1194,1613,7027,complete
+2019-03-09,CA,California,15,1598,658,11731,complete
+2019-03-16,CA,California,18,1194,1632,11258,complete
+2019-03-23,CA,California,9,899,2295,9941,complete
+2019-03-30,CA,California,29,2297,1537,9220,complete
+2019-04-06,CA,California,7,555,2778,8257,complete
+2019-04-13,CA,California,24,1717,691,8495,complete
+2019-04-20,CA,California,28,2367,1527,8527,complete
+2019-04-27,CA,California,26,1377,191,9213,complete
+2019-05-04,CA,California,32,1888,2197,8272,complete
+2019-05-11,CA,California,28,1024,764,11448,complete
+2019-05-18,CA,California,10,995,1119,11319,complete
+2019-05-25,CA,California,15,1485,691,11413,complete
+2019-06-01,CA,California,14,999,2206,10599,complete
+2019-06-08,CA,California,7,413,575,11283,complete
+2019-06-15,CA,California,16,1721,1681,9840,complete
+2019-06-22,CA,California,10,642,1313,9936,complete
+2019-06-29,CA,California,20,2082,991,9426,complete
+2019-07-06,CA,California,5,673,4219,7096,complete
+2019-07-13,CA,California,7,558,781,7075,complete
+2019-07-20,CA,California,5,183,939,6923,complete
+2019-07-27,CA,California,12,983,1035,6609,complete
+2019-08-03,CA,California,9,1267,1854,5940,complete
+2019-08-10,CA,California,10,1102,148,7303,complete
+2019-08-17,CA,California,8,728,1075,7033,complete
+2019-08-24,CA,California,8,1515,184,8618,complete
+2019-08-31,CA,California,17,1021,1861,7126,complete
+2019-09-07,CA,California,6,298,832,7774,complete
+2019-09-14,CA,California,8,1187,906,7347,complete
+2019-09-21,CA,California,12,762,723,7562,complete
+2019-09-28,CA,California,11,2450,540,7527,complete
+2019-10-05,CA,California,13,1169,1643,7317,complete
+2019-10-12,CA,California,13,1287,867,8151,complete
+2019-10-19,CA,California,14,1194,1608,7027,complete
 2019-10-26,CA,California,8,656,339,7620,complete
 2019-11-02,CA,California,28,2459,1738,7104,complete
-2019-11-09,CA,California,12,605,351,9315,complete
-2019-11-16,CA,California,13,809,949,9123,complete
-2019-11-23,CA,California,9,1075,938,9745,complete
-2019-11-30,CA,California,5,387,1391,9340,complete
-2019-12-07,CA,California,9,1012,1636,8413,complete
-2019-12-14,CA,California,7,688,535,8867,complete
-2019-12-21,CA,California,5,86,780,8657,complete
-2019-12-28,CA,California,1,2,1057,7856,complete
-2020-01-04,CA,California,5,204,2752,5315,complete
-2020-01-11,CA,California,27,1787,564,5927,complete
+2019-11-09,CA,California,11,599,351,9315,complete
+2019-11-16,CA,California,13,809,949,9117,complete
+2019-11-23,CA,California,9,1075,938,9739,complete
+2019-11-30,CA,California,5,387,1391,9334,complete
+2019-12-07,CA,California,9,1012,1636,8407,complete
+2019-12-14,CA,California,7,688,535,8861,complete
+2019-12-21,CA,California,5,86,780,8651,complete
+2019-12-28,CA,California,1,2,1057,7850,complete
+2020-01-04,CA,California,5,204,2752,5309,complete
+2020-01-11,CA,California,27,1787,558,5927,complete
 2020-01-18,CA,California,13,1094,1981,5246,complete
 2020-01-25,CA,California,8,521,1811,4889,complete
 2020-02-01,CA,California,21,3736,960,4633,complete
 2020-02-08,CA,California,14,2227,974,7430,complete
-2020-02-15,CA,California,20,1727,600,8063,complete
-2020-02-22,CA,California,9,882,256,9542,complete
-2020-02-29,CA,California,13,1135,2524,9761,complete
-2020-03-07,CA,California,14,893,3458,10305,complete
-2020-03-14,CA,California,24,3204,29229,10628,complete
-2020-03-21,CA,California,537,67408,159026,21236,complete
-2020-03-28,CA,California,991,115866,83781,30354,complete
-2020-04-04,CA,California,852,91339,88422,23232,complete
-2020-04-11,CA,California,624,59502,38492,17863,complete
-2020-04-18,CA,California,388,36086,31721,12009,complete
+2020-02-15,CA,California,19,1633,600,8063,complete
+2020-02-22,CA,California,9,882,256,9448,complete
+2020-02-29,CA,California,13,1135,2524,9667,complete
+2020-03-07,CA,California,14,893,3458,10211,complete
+2020-03-14,CA,California,24,3204,29229,10534,complete
+2020-03-21,CA,California,537,67408,159026,21142,complete
+2020-03-28,CA,California,991,115866,83781,30260,complete
+2020-04-04,CA,California,852,91339,88422,23138,complete
+2020-04-11,CA,California,624,59502,38492,17769,complete
+2020-04-18,CA,California,388,36086,31627,12009,complete
 2020-04-25,CA,California,297,25933,17518,13310,complete
 2020-05-02,CA,California,191,25196,12465,10834,complete
 2020-05-09,CA,California,159,35706,12738,10769,complete
@@ -1981,30 +1981,30 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2020-07-11,CA,California,60,12596,5474,10084,complete
 2020-07-18,CA,California,63,8369,6206,9983,complete
 2020-07-25,CA,California,55,5226,1355,11968,complete
-2020-08-01,CA,California,99,10347,9309,10044,complete
+2020-08-01,CA,California,97,10281,9309,10044,complete
 2020-08-08,CA,California,46,3618,1925,26296,complete
 2020-08-15,CA,California,47,4800,1664,27022,complete
-2020-08-22,CA,California,39,2473,3523,27031,complete
-2020-08-29,CA,California,60,5030,1552,27937,complete
-2020-09-05,CA,California,48,5864,4131,30330,complete
-2020-09-12,CA,California,23,2817,3856,30747,complete
-2020-09-19,CA,California,35,2206,2180,31761,complete
-2020-09-26,CA,California,29,2646,1807,30956,complete
-2020-10-03,CA,California,57,4245,19900,13832,complete
-2020-10-10,CA,California,56,1481,1802,14312,complete
-2020-10-17,CA,California,22,1918,1511,13930,complete
+2020-08-22,CA,California,39,2473,3523,26965,complete
+2020-08-29,CA,California,60,5030,1552,27871,complete
+2020-09-05,CA,California,48,5864,4131,30264,complete
+2020-09-12,CA,California,23,2817,3856,30681,complete
+2020-09-19,CA,California,35,2206,2180,31695,complete
+2020-09-26,CA,California,29,2646,1807,30890,complete
+2020-10-03,CA,California,57,4245,19900,13766,complete
+2020-10-10,CA,California,56,1481,1802,14246,complete
+2020-10-17,CA,California,22,1918,1445,13930,complete
 2020-10-24,CA,California,16,1450,1394,14082,complete
 2020-10-31,CA,California,28,3905,5295,10252,complete
-2020-11-07,CA,California,29,1816,3075,10787,complete
-2020-11-14,CA,California,36,4015,3017,9732,complete
-2020-11-21,CA,California,31,2398,1252,12700,complete
-2020-11-28,CA,California,22,1428,4352,11270,complete
-2020-12-05,CA,California,65,7547,7475,9041,complete
-2020-12-12,CA,California,84,7219,8850,9133,complete
-2020-12-19,CA,California,63,5483,2740,8995,complete
-2020-12-26,CA,California,15,1370,630,8888,complete
-2021-01-02,CA,California,22,1043,4332,5701,complete
-2021-01-09,CA,California,25,2720,1028,5647,complete
+2020-11-07,CA,California,28,1696,3075,10787,complete
+2020-11-14,CA,California,36,4015,3017,9612,complete
+2020-11-21,CA,California,31,2398,1252,12580,complete
+2020-11-28,CA,California,22,1428,4352,11150,complete
+2020-12-05,CA,California,65,7547,7475,8921,complete
+2020-12-12,CA,California,84,7219,8850,9013,complete
+2020-12-19,CA,California,63,5483,2740,8875,complete
+2020-12-26,CA,California,15,1370,630,8768,complete
+2021-01-02,CA,California,22,1043,4332,5581,complete
+2021-01-09,CA,California,25,2720,908,5647,complete
 2021-01-16,CA,California,18,902,3329,3638,complete
 2021-01-23,CA,California,12,472,523,6162,complete
 2021-01-30,CA,California,37,7447,849,5602,complete
@@ -2119,16 +2119,16 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2023-03-04,CA,California,35,1367,1329,20431,complete
 2023-03-11,CA,California,23,1079,2080,20623,complete
 2023-03-18,CA,California,17,1557,2491,18881,complete
-2023-03-25,CA,California,18,1465,3350,16405,complete
-2023-04-01,CA,California,35,2992,4729,13684,complete
-2023-04-08,CA,California,39,2214,1906,14961,complete
-2023-04-15,CA,California,35,1816,2877,14320,complete
-2023-04-22,CA,California,29,763,1429,13684,complete
-2023-04-29,CA,California,119,6457,4023,14049,complete
-2023-05-06,CA,California,31,3717,2568,16035,complete
-2023-05-13,CA,California,23,1456,910,17173,complete
-2023-05-20,CA,California,32,982,581,17465,complete
-2023-05-27,CA,California,48,1541,1626,16859,complete
+2023-03-25,CA,California,15,1336,3350,16405,complete
+2023-04-01,CA,California,35,2992,4729,13555,complete
+2023-04-08,CA,California,39,2214,1906,14832,complete
+2023-04-15,CA,California,35,1816,2877,14191,complete
+2023-04-22,CA,California,29,763,1429,13555,complete
+2023-04-29,CA,California,119,6457,4023,13920,complete
+2023-05-06,CA,California,31,3717,2568,15906,complete
+2023-05-13,CA,California,23,1456,910,17044,complete
+2023-05-20,CA,California,32,982,581,17336,complete
+2023-05-27,CA,California,48,1541,1497,16859,complete
 2023-06-03,CA,California,47,1562,3499,15166,complete
 2023-06-10,CA,California,22,1176,2306,14638,complete
 2023-06-17,CA,California,17,758,723,14577,complete
@@ -2153,26 +2153,26 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2023-10-28,CA,California,15,1412,411,13398,complete
 2023-11-04,CA,California,63,3177,1882,13975,complete
 2023-11-11,CA,California,62,1600,1170,19455,complete
-2023-11-18,CA,California,29,1001,2044,18567,complete
-2023-11-25,CA,California,11,600,2216,17610,complete
-2023-12-02,CA,California,50,3453,1099,18060,complete
-2023-12-09,CA,California,29,1752,787,19094,complete
-2023-12-16,CA,California,156,2961,4789,17348,complete
-2023-12-23,CA,California,7,355,1249,17255,complete
-2023-12-30,CA,California,0,0,2163,15751,complete
-2024-01-06,CA,California,21,1801,6556,9732,complete
-2024-01-13,CA,California,101,3723,1169,10167,complete
-2024-01-20,CA,California,40,1808,1380,11589,complete
-2024-01-27,CA,California,50,3300,1888,11419,complete
-2024-02-03,CA,California,36,2295,2353,13154,complete
-2024-02-10,CA,California,16,1787,2145,13495,complete
-2024-02-17,CA,California,39,1991,1261,13987,complete
-2024-02-24,CA,California,21,982,794,15177,complete
-2024-03-02,CA,California,37,2436,495,17073,complete
-2024-03-09,CA,California,25,2834,1832,17626,complete
-2024-03-16,CA,California,13,1220,2608,15884,complete
-2024-03-23,CA,California,19,1198,993,15931,complete
-2024-03-30,CA,California,63,1588,3710,13182,complete
+2023-11-18,CA,California,27,936,2044,18567,complete
+2023-11-25,CA,California,11,600,2216,17545,complete
+2023-12-02,CA,California,50,3453,1099,17995,complete
+2023-12-09,CA,California,29,1752,787,19029,complete
+2023-12-16,CA,California,156,2961,4789,17283,complete
+2023-12-23,CA,California,7,355,1249,17190,complete
+2023-12-30,CA,California,0,0,2163,15686,complete
+2024-01-06,CA,California,21,1801,6556,9667,complete
+2024-01-13,CA,California,101,3723,1169,10102,complete
+2024-01-20,CA,California,40,1808,1315,11589,complete
+2024-01-27,CA,California,48,3234,1888,11419,complete
+2024-02-03,CA,California,36,2295,2353,13088,complete
+2024-02-10,CA,California,16,1787,2145,13429,complete
+2024-02-17,CA,California,39,1991,1261,13921,complete
+2024-02-24,CA,California,21,982,794,15111,complete
+2024-03-02,CA,California,37,2436,495,17007,complete
+2024-03-09,CA,California,25,2834,1832,17560,complete
+2024-03-16,CA,California,13,1220,2608,15818,complete
+2024-03-23,CA,California,19,1198,993,15865,complete
+2024-03-30,CA,California,63,1588,3644,13182,complete
 2024-04-06,CA,California,54,3132,2636,13042,complete
 2024-04-13,CA,California,31,1751,1834,13833,complete
 2024-04-20,CA,California,48,1744,1928,13879,complete
@@ -5175,15 +5175,15 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-01-24,FL,Florida,5,403,300,2955,complete
 2026-01-31,FL,Florida,1,235,448,2647,complete
 2026-02-07,FL,Florida,29,618,1433,1480,complete
-2026-02-14,FL,Florida,5,368,117,2069,complete
-2026-02-21,FL,Florida,5,500,307,2070,complete
-2026-02-28,FL,Florida,6,485,242,2029,complete
-2026-03-07,FL,Florida,19,79,386,2506,complete
-2026-03-14,FL,Florida,2,101,14,2492,complete
-2026-03-21,FL,Florida,1,80,59,2614,complete
-2026-03-28,FL,Florida,2,216,140,2474,complete
-2026-04-04,FL,Florida,2,167,492,2251,complete
-2026-04-11,FL,Florida,1,86,503,1948,complete
+2026-02-14,FL,Florida,5,368,117,2177,complete
+2026-02-21,FL,Florida,5,500,307,2178,complete
+2026-02-28,FL,Florida,6,485,242,2137,complete
+2026-03-07,FL,Florida,19,79,386,2614,complete
+2026-03-14,FL,Florida,2,101,14,2600,complete
+2026-03-21,FL,Florida,1,80,59,2722,complete
+2026-03-28,FL,Florida,2,216,140,2582,complete
+2026-04-04,FL,Florida,2,167,492,2359,complete
+2026-04-11,FL,Florida,1,86,611,1948,complete
 2026-04-18,FL,Florida,3,716,408,1640,complete
 2026-04-25,FL,Florida,4,1046,287,1353,complete
 2026-05-02,FL,Florida,5,730,5695,1867,complete
@@ -5218,15 +5218,15 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-11-21,FL,Florida,3,304,165,1357,recent
 2026-11-28,FL,Florida,0,0,0,1357,recent
 2026-12-05,FL,Florida,3,647,586,926,recent
-2026-12-12,FL,Florida,0,0,456,834,recent
-2026-12-19,FL,Florida,1,8,55,779,recent
+2026-12-12,FL,Florida,0,0,456,726,recent
+2026-12-19,FL,Florida,1,8,55,671,recent
 2026-12-26,FL,Florida,,,0,,scheduled
 2027-01-02,FL,Florida,,,300,,scheduled
 2027-01-09,FL,Florida,,,35,,scheduled
 2027-01-16,FL,Florida,,,0,,scheduled
 2027-01-23,FL,Florida,,,0,,scheduled
 2027-01-30,FL,Florida,,,80,,scheduled
-2027-02-06,FL,Florida,,,364,,scheduled
+2027-02-06,FL,Florida,,,256,,scheduled
 2027-02-13,FL,Florida,,,0,,scheduled
 2016-01-02,GA,Georgia,0,0,222,0,complete
 2016-01-09,GA,Georgia,0,0,124,0,complete
@@ -5795,9 +5795,9 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-10-24,GA,Georgia,1,89,653,213,complete
 2026-10-31,GA,Georgia,3,159,345,124,complete
 2026-11-07,GA,Georgia,1,57,0,283,recent
-2026-11-14,GA,Georgia,2,161,0,444,recent
-2026-11-21,GA,Georgia,2,222,0,444,recent
-2026-11-28,GA,Georgia,0,0,0,666,recent
+2026-11-14,GA,Georgia,1,66,0,349,recent
+2026-11-21,GA,Georgia,2,222,0,349,recent
+2026-11-28,GA,Georgia,0,0,0,571,recent
 2026-12-05,GA,Georgia,1,391,496,562,recent
 2026-12-12,GA,Georgia,0,0,115,504,recent
 2026-12-19,GA,Georgia,1,1,0,504,recent
@@ -6880,16 +6880,16 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2017-03-18,ID,Idaho,0,0,0,0,complete
 2017-03-25,ID,Idaho,0,0,0,0,complete
 2017-04-01,ID,Idaho,1,6,0,0,complete
-2017-04-08,ID,Idaho,2,87,64,0,complete
-2017-04-15,ID,Idaho,0,0,0,23,complete
-2017-04-22,ID,Idaho,0,0,0,23,complete
-2017-04-29,ID,Idaho,0,0,0,23,complete
-2017-05-06,ID,Idaho,0,0,0,29,complete
-2017-05-13,ID,Idaho,0,0,0,29,complete
-2017-05-20,ID,Idaho,0,0,0,29,complete
-2017-05-27,ID,Idaho,0,0,0,29,complete
-2017-06-03,ID,Idaho,0,0,0,29,complete
-2017-06-10,ID,Idaho,0,0,23,6,complete
+2017-04-08,ID,Idaho,1,64,64,0,complete
+2017-04-15,ID,Idaho,0,0,0,0,complete
+2017-04-22,ID,Idaho,0,0,0,0,complete
+2017-04-29,ID,Idaho,0,0,0,0,complete
+2017-05-06,ID,Idaho,0,0,0,6,complete
+2017-05-13,ID,Idaho,0,0,0,6,complete
+2017-05-20,ID,Idaho,0,0,0,6,complete
+2017-05-27,ID,Idaho,0,0,0,6,complete
+2017-06-03,ID,Idaho,0,0,0,6,complete
+2017-06-10,ID,Idaho,0,0,0,6,complete
 2017-06-17,ID,Idaho,0,0,0,6,complete
 2017-06-24,ID,Idaho,0,0,0,6,complete
 2017-07-01,ID,Idaho,0,0,6,0,complete
@@ -6946,16 +6946,16 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2018-06-23,ID,Idaho,0,0,0,103,complete
 2018-06-30,ID,Idaho,0,0,0,103,complete
 2018-07-07,ID,Idaho,1,640,103,640,complete
-2018-07-14,ID,Idaho,2,67,51,640,complete
-2018-07-21,ID,Idaho,0,0,0,656,complete
-2018-07-28,ID,Idaho,0,0,0,656,complete
-2018-08-04,ID,Idaho,0,0,0,656,complete
-2018-08-11,ID,Idaho,0,0,0,656,complete
-2018-08-18,ID,Idaho,0,0,0,656,complete
-2018-08-25,ID,Idaho,0,0,0,656,complete
-2018-09-01,ID,Idaho,0,0,640,16,complete
-2018-09-08,ID,Idaho,0,0,0,16,complete
-2018-09-15,ID,Idaho,0,0,16,0,complete
+2018-07-14,ID,Idaho,1,51,51,640,complete
+2018-07-21,ID,Idaho,0,0,0,640,complete
+2018-07-28,ID,Idaho,0,0,0,640,complete
+2018-08-04,ID,Idaho,0,0,0,640,complete
+2018-08-11,ID,Idaho,0,0,0,640,complete
+2018-08-18,ID,Idaho,0,0,0,640,complete
+2018-08-25,ID,Idaho,0,0,0,640,complete
+2018-09-01,ID,Idaho,0,0,640,0,complete
+2018-09-08,ID,Idaho,0,0,0,0,complete
+2018-09-15,ID,Idaho,0,0,0,0,complete
 2018-09-22,ID,Idaho,1,175,0,0,complete
 2018-09-29,ID,Idaho,0,0,0,0,complete
 2018-10-06,ID,Idaho,0,0,0,0,complete
@@ -9710,7 +9710,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-11-28,KY,Kentucky,0,0,0,1283,recent
 2026-12-05,KY,Kentucky,1,69,0,1283,recent
 2026-12-12,KY,Kentucky,0,0,7,1276,recent
-2026-12-19,KY,Kentucky,0,0,10,1266,recent
+2026-12-19,KY,Kentucky,1,84,10,1266,recent
 2026-12-26,KY,Kentucky,,,145,,scheduled
 2027-01-02,KY,Kentucky,,,573,,scheduled
 2027-01-09,KY,Kentucky,,,0,,scheduled
@@ -12363,6 +12363,117 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,MI,Michigan,,,0,,scheduled
 2027-02-06,MI,Michigan,,,71,,scheduled
 2027-02-13,MI,Michigan,,,0,,scheduled
+2025-01-04,MN,Minnesota,0,0,0,0,complete
+2025-01-11,MN,Minnesota,1,0,0,0,complete
+2025-01-18,MN,Minnesota,1,55,55,0,complete
+2025-01-25,MN,Minnesota,1,110,0,0,complete
+2025-02-01,MN,Minnesota,2,322,0,232,complete
+2025-02-08,MN,Minnesota,2,175,0,232,complete
+2025-02-15,MN,Minnesota,2,255,0,662,complete
+2025-02-22,MN,Minnesota,0,0,0,662,complete
+2025-03-01,MN,Minnesota,5,619,138,524,complete
+2025-03-08,MN,Minnesota,0,0,0,758,complete
+2025-03-15,MN,Minnesota,0,0,0,1143,complete
+2025-03-22,MN,Minnesota,2,597,0,1143,complete
+2025-03-29,MN,Minnesota,0,0,232,1508,complete
+2025-04-05,MN,Minnesota,1,57,0,1508,complete
+2025-04-12,MN,Minnesota,3,212,331,1288,complete
+2025-04-19,MN,Minnesota,0,0,0,1288,complete
+2025-04-26,MN,Minnesota,1,45,0,1488,complete
+2025-05-03,MN,Minnesota,2,1,306,1228,complete
+2025-05-10,MN,Minnesota,0,0,385,944,complete
+2025-05-17,MN,Minnesota,2,101,0,1039,complete
+2025-05-24,MN,Minnesota,2,120,597,565,complete
+2025-05-31,MN,Minnesota,0,0,0,565,complete
+2025-06-07,MN,Minnesota,3,100,100,565,complete
+2025-06-14,MN,Minnesota,0,0,0,565,complete
+2025-06-21,MN,Minnesota,0,0,200,365,complete
+2025-06-28,MN,Minnesota,0,0,46,322,complete
+2025-07-05,MN,Minnesota,0,0,101,221,complete
+2025-07-12,MN,Minnesota,0,0,95,126,complete
+2025-07-19,MN,Minnesota,1,0,123,3,complete
+2025-07-26,MN,Minnesota,1,96,0,3,complete
+2025-08-02,MN,Minnesota,1,176,0,99,complete
+2025-08-09,MN,Minnesota,0,0,0,99,complete
+2025-08-16,MN,Minnesota,2,17,0,99,complete
+2025-08-23,MN,Minnesota,2,244,3,96,complete
+2025-08-30,MN,Minnesota,2,0,0,340,complete
+2025-09-06,MN,Minnesota,1,311,0,516,complete
+2025-09-13,MN,Minnesota,0,0,0,827,complete
+2025-09-20,MN,Minnesota,2,132,0,844,complete
+2025-09-27,MN,Minnesota,1,111,96,748,complete
+2025-10-04,MN,Minnesota,1,159,0,748,complete
+2025-10-11,MN,Minnesota,0,0,0,991,complete
+2025-10-18,MN,Minnesota,0,0,0,991,complete
+2025-10-25,MN,Minnesota,2,298,244,1044,complete
+2025-11-01,MN,Minnesota,4,125,176,868,complete
+2025-11-08,MN,Minnesota,1,406,311,1247,complete
+2025-11-15,MN,Minnesota,0,0,17,1230,complete
+2025-11-22,MN,Minnesota,2,98,0,1231,complete
+2025-11-29,MN,Minnesota,0,0,0,1231,complete
+2025-12-06,MN,Minnesota,1,0,243,988,complete
+2025-12-13,MN,Minnesota,0,0,0,988,complete
+2025-12-20,MN,Minnesota,0,0,297,691,complete
+2025-12-27,MN,Minnesota,0,0,0,691,complete
+2026-01-03,MN,Minnesota,0,0,690,1,complete
+2026-01-10,MN,Minnesota,1,0,0,5,complete
+2026-01-17,MN,Minnesota,0,0,1,4,complete
+2026-01-24,MN,Minnesota,0,0,0,4,complete
+2026-01-31,MN,Minnesota,2,120,0,4,complete
+2026-02-07,MN,Minnesota,0,0,0,124,complete
+2026-02-14,MN,Minnesota,1,20,0,124,complete
+2026-02-21,MN,Minnesota,0,0,0,144,complete
+2026-02-28,MN,Minnesota,1,67,0,211,complete
+2026-03-07,MN,Minnesota,0,0,4,207,complete
+2026-03-14,MN,Minnesota,0,0,0,207,complete
+2026-03-21,MN,Minnesota,0,0,0,207,complete
+2026-03-28,MN,Minnesota,0,0,0,207,complete
+2026-04-04,MN,Minnesota,0,0,120,87,complete
+2026-04-11,MN,Minnesota,1,49,0,87,complete
+2026-04-18,MN,Minnesota,1,77,20,67,complete
+2026-04-25,MN,Minnesota,2,217,67,126,complete
+2026-05-02,MN,Minnesota,1,23,0,126,complete
+2026-05-09,MN,Minnesota,0,0,0,366,complete
+2026-05-16,MN,Minnesota,0,0,0,366,complete
+2026-05-23,MN,Minnesota,2,125,0,366,complete
+2026-05-30,MN,Minnesota,0,0,0,366,complete
+2026-06-06,MN,Minnesota,0,0,0,491,complete
+2026-06-13,MN,Minnesota,1,78,0,491,complete
+2026-06-20,MN,Minnesota,2,87,126,366,complete
+2026-06-27,MN,Minnesota,1,0,0,366,complete
+2026-07-04,MN,Minnesota,2,84,240,126,complete
+2026-07-11,MN,Minnesota,0,0,0,210,complete
+2026-07-18,MN,Minnesota,0,0,0,210,complete
+2026-07-25,MN,Minnesota,0,0,0,288,complete
+2026-08-01,MN,Minnesota,2,166,125,163,complete
+2026-08-08,MN,Minnesota,3,284,0,431,complete
+2026-08-15,MN,Minnesota,2,73,1,525,complete
+2026-08-22,MN,Minnesota,0,0,0,525,complete
+2026-08-29,MN,Minnesota,1,0,0,525,complete
+2026-09-05,MN,Minnesota,0,0,84,441,complete
+2026-09-12,MN,Minnesota,0,0,0,530,complete
+2026-09-19,MN,Minnesota,1,0,78,452,complete
+2026-09-26,MN,Minnesota,1,6,0,452,complete
+2026-10-03,MN,Minnesota,1,68,336,190,complete
+2026-10-10,MN,Minnesota,0,0,95,181,complete
+2026-10-17,MN,Minnesota,0,0,0,181,complete
+2026-10-24,MN,Minnesota,1,62,0,243,complete
+2026-10-31,MN,Minnesota,2,172,0,243,complete
+2026-11-07,MN,Minnesota,0,0,89,326,recent
+2026-11-14,MN,Minnesota,0,0,0,326,recent
+2026-11-21,MN,Minnesota,1,115,0,441,recent
+2026-11-28,MN,Minnesota,0,0,6,435,recent
+2026-12-05,MN,Minnesota,0,0,86,349,recent
+2026-12-12,MN,Minnesota,0,0,0,349,recent
+2026-12-19,MN,Minnesota,0,0,62,287,recent
+2026-12-26,MN,Minnesota,,,0,,scheduled
+2027-01-02,MN,Minnesota,,,287,,scheduled
+2027-01-09,MN,Minnesota,,,0,,scheduled
+2027-01-16,MN,Minnesota,,,0,,scheduled
+2027-01-23,MN,Minnesota,,,0,,scheduled
+2027-01-30,MN,Minnesota,,,0,,scheduled
+2027-02-06,MN,Minnesota,,,0,,scheduled
+2027-02-13,MN,Minnesota,,,0,,scheduled
 2016-01-02,MO,Missouri,0,0,225,904,complete
 2016-01-09,MO,Missouri,2,833,0,904,complete
 2016-01-16,MO,Missouri,2,762,710,904,complete
@@ -16332,6 +16443,117 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,NM,New Mexico,,,0,,scheduled
 2027-02-06,NM,New Mexico,,,0,,scheduled
 2027-02-13,NM,New Mexico,,,0,,scheduled
+2025-01-04,NV,Nevada,0,0,0,0,complete
+2025-01-11,NV,Nevada,0,0,0,0,complete
+2025-01-18,NV,Nevada,0,0,0,0,complete
+2025-01-25,NV,Nevada,0,0,0,0,complete
+2025-02-01,NV,Nevada,0,0,0,0,complete
+2025-02-08,NV,Nevada,0,0,0,0,complete
+2025-02-15,NV,Nevada,0,0,0,0,complete
+2025-02-22,NV,Nevada,1,1102,0,1102,complete
+2025-03-01,NV,Nevada,1,23,0,1102,complete
+2025-03-08,NV,Nevada,0,0,0,1102,complete
+2025-03-15,NV,Nevada,0,0,0,1102,complete
+2025-03-22,NV,Nevada,1,1,0,1102,complete
+2025-03-29,NV,Nevada,1,3,0,1105,complete
+2025-04-05,NV,Nevada,1,57,1102,60,complete
+2025-04-12,NV,Nevada,0,0,0,60,complete
+2025-04-19,NV,Nevada,0,0,0,60,complete
+2025-04-26,NV,Nevada,1,65,0,125,complete
+2025-05-03,NV,Nevada,0,0,0,125,complete
+2025-05-10,NV,Nevada,1,133,0,259,complete
+2025-05-17,NV,Nevada,1,86,86,259,complete
+2025-05-24,NV,Nevada,0,0,3,256,complete
+2025-05-31,NV,Nevada,1,24,190,66,complete
+2025-06-07,NV,Nevada,1,325,65,326,complete
+2025-06-14,NV,Nevada,0,0,0,326,complete
+2025-06-21,NV,Nevada,0,0,0,350,complete
+2025-06-28,NV,Nevada,1,149,0,350,complete
+2025-07-05,NV,Nevada,0,0,20,349,complete
+2025-07-12,NV,Nevada,1,19,0,498,complete
+2025-07-19,NV,Nevada,1,50,0,548,complete
+2025-07-26,NV,Nevada,0,0,0,548,complete
+2025-08-02,NV,Nevada,3,208,325,223,complete
+2025-08-09,NV,Nevada,2,207,0,484,complete
+2025-08-16,NV,Nevada,0,0,74,564,complete
+2025-08-23,NV,Nevada,2,28,0,564,complete
+2025-08-30,NV,Nevada,2,351,0,564,complete
+2025-09-06,NV,Nevada,0,0,149,416,complete
+2025-09-13,NV,Nevada,0,0,0,767,complete
+2025-09-20,NV,Nevada,0,0,0,794,complete
+2025-09-27,NV,Nevada,1,79,0,873,complete
+2025-10-04,NV,Nevada,1,393,261,612,complete
+2025-10-11,NV,Nevada,1,119,154,851,complete
+2025-10-18,NV,Nevada,0,0,0,970,complete
+2025-10-25,NV,Nevada,0,0,0,970,complete
+2025-11-01,NV,Nevada,1,32,1,969,complete
+2025-11-08,NV,Nevada,0,0,351,650,complete
+2025-11-15,NV,Nevada,0,0,27,623,complete
+2025-11-22,NV,Nevada,1,43,79,544,complete
+2025-11-29,NV,Nevada,1,79,0,544,complete
+2025-12-06,NV,Nevada,0,0,393,230,complete
+2025-12-13,NV,Nevada,0,0,119,111,complete
+2025-12-20,NV,Nevada,0,0,0,111,complete
+2025-12-27,NV,Nevada,0,0,0,154,complete
+2026-01-03,NV,Nevada,0,0,32,122,complete
+2026-01-10,NV,Nevada,0,0,0,122,complete
+2026-01-17,NV,Nevada,0,0,0,122,complete
+2026-01-24,NV,Nevada,1,1,0,123,complete
+2026-01-31,NV,Nevada,1,1,79,44,complete
+2026-02-07,NV,Nevada,1,22,0,45,complete
+2026-02-14,NV,Nevada,0,0,0,45,complete
+2026-02-21,NV,Nevada,0,0,43,2,complete
+2026-02-28,NV,Nevada,2,279,0,2,complete
+2026-03-07,NV,Nevada,3,184,1,394,complete
+2026-03-14,NV,Nevada,0,0,0,416,complete
+2026-03-21,NV,Nevada,0,0,1,415,complete
+2026-03-28,NV,Nevada,0,0,0,415,complete
+2026-04-04,NV,Nevada,0,0,1,414,complete
+2026-04-11,NV,Nevada,0,0,0,484,complete
+2026-04-18,NV,Nevada,0,0,0,484,complete
+2026-04-25,NV,Nevada,0,0,0,484,complete
+2026-05-02,NV,Nevada,1,999,1391,92,complete
+2026-05-09,NV,Nevada,1,344,22,414,complete
+2026-05-16,NV,Nevada,0,0,0,414,complete
+2026-05-23,NV,Nevada,1,162,0,414,complete
+2026-05-30,NV,Nevada,0,0,0,414,complete
+2026-06-06,NV,Nevada,0,0,70,506,complete
+2026-06-13,NV,Nevada,0,0,0,506,complete
+2026-06-20,NV,Nevada,0,0,0,506,complete
+2026-06-27,NV,Nevada,1,61,0,506,complete
+2026-07-04,NV,Nevada,1,5,344,228,complete
+2026-07-11,NV,Nevada,0,0,0,228,complete
+2026-07-18,NV,Nevada,0,0,0,228,complete
+2026-07-25,NV,Nevada,0,0,0,228,complete
+2026-08-01,NV,Nevada,0,0,162,66,complete
+2026-08-08,NV,Nevada,0,0,0,66,complete
+2026-08-15,NV,Nevada,1,93,0,66,complete
+2026-08-22,NV,Nevada,1,178,0,159,complete
+2026-08-29,NV,Nevada,0,0,66,271,complete
+2026-09-05,NV,Nevada,3,153,0,424,complete
+2026-09-12,NV,Nevada,0,0,0,424,complete
+2026-09-19,NV,Nevada,1,66,0,424,complete
+2026-09-26,NV,Nevada,1,99,0,490,complete
+2026-10-03,NV,Nevada,5,388,0,589,complete
+2026-10-10,NV,Nevada,0,0,0,977,complete
+2026-10-17,NV,Nevada,0,0,93,884,complete
+2026-10-24,NV,Nevada,0,0,178,706,complete
+2026-10-31,NV,Nevada,1,2,153,553,complete
+2026-11-07,NV,Nevada,0,0,0,555,recent
+2026-11-14,NV,Nevada,0,0,0,555,recent
+2026-11-21,NV,Nevada,0,0,66,489,recent
+2026-11-28,NV,Nevada,0,0,99,390,recent
+2026-12-05,NV,Nevada,0,0,388,2,recent
+2026-12-12,NV,Nevada,0,0,0,2,recent
+2026-12-19,NV,Nevada,0,0,0,2,recent
+2026-12-26,NV,Nevada,,,0,,scheduled
+2027-01-02,NV,Nevada,,,2,,scheduled
+2027-01-09,NV,Nevada,,,0,,scheduled
+2027-01-16,NV,Nevada,,,0,,scheduled
+2027-01-23,NV,Nevada,,,0,,scheduled
+2027-01-30,NV,Nevada,,,0,,scheduled
+2027-02-06,NV,Nevada,,,0,,scheduled
+2027-02-13,NV,Nevada,,,0,,scheduled
 2016-01-02,NY,New York,0,0,0,0,complete
 2016-01-09,NY,New York,10,915,39,0,complete
 2016-01-16,NY,New York,10,1370,56,11,complete
@@ -16533,16 +16755,16 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2019-10-19,NY,New York,10,1827,72,1822,complete
 2019-10-26,NY,New York,5,208,39,2094,complete
 2019-11-02,NY,New York,15,810,889,1713,complete
-2019-11-09,NY,New York,5,253,216,4569,complete
-2019-11-16,NY,New York,6,240,556,4678,complete
-2019-11-23,NY,New York,20,1407,78,4816,complete
-2019-11-30,NY,New York,7,662,393,4593,complete
-2019-12-07,NY,New York,14,661,302,5770,complete
-2019-12-14,NY,New York,6,273,88,6105,complete
-2019-12-21,NY,New York,3,66,245,6100,complete
-2019-12-28,NY,New York,3,452,285,7468,complete
-2020-01-04,NY,New York,19,386,3361,4238,complete
-2020-01-11,NY,New York,7,459,665,4198,complete
+2019-11-09,NY,New York,4,230,216,4569,complete
+2019-11-16,NY,New York,6,240,556,4655,complete
+2019-11-23,NY,New York,20,1407,78,4793,complete
+2019-11-30,NY,New York,7,662,393,4570,complete
+2019-12-07,NY,New York,14,661,302,5747,complete
+2019-12-14,NY,New York,6,273,88,6082,complete
+2019-12-21,NY,New York,3,66,245,6077,complete
+2019-12-28,NY,New York,3,452,285,7445,complete
+2020-01-04,NY,New York,19,386,3361,4215,complete
+2020-01-11,NY,New York,7,459,642,4198,complete
 2020-01-18,NY,New York,15,1205,507,3818,complete
 2020-01-25,NY,New York,24,2723,36,3863,complete
 2020-02-01,NY,New York,6,123,1575,2780,complete
@@ -16900,13 +17122,13 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-10-31,NY,New York,1,91,47,1431,complete
 2026-11-07,NY,New York,3,917,135,1670,recent
 2026-11-14,NY,New York,0,0,78,1630,recent
-2026-11-21,NY,New York,0,0,0,1630,recent
-2026-11-28,NY,New York,0,0,292,1553,recent
-2026-12-05,NY,New York,2,121,75,1569,recent
-2026-12-12,NY,New York,0,0,92,2365,recent
-2026-12-19,NY,New York,0,0,0,2365,recent
+2026-11-21,NY,New York,1,41,0,1671,recent
+2026-11-28,NY,New York,0,0,292,1594,recent
+2026-12-05,NY,New York,3,156,75,1610,recent
+2026-12-12,NY,New York,0,0,92,2406,recent
+2026-12-19,NY,New York,0,0,0,2406,recent
 2026-12-26,NY,New York,,,788,,scheduled
-2027-01-02,NY,New York,,,345,,scheduled
+2027-01-02,NY,New York,,,386,,scheduled
 2027-01-09,NY,New York,,,38,,scheduled
 2027-01-16,NY,New York,,,0,,scheduled
 2027-01-23,NY,New York,,,215,,scheduled
@@ -22918,19 +23140,19 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-09-12,VA,Virginia,1,96,2,766,complete
 2026-09-19,VA,Virginia,2,619,0,862,complete
 2026-09-26,VA,Virginia,0,0,0,1062,complete
-2026-10-03,VA,Virginia,6,423,139,1477,complete
-2026-10-10,VA,Virginia,1,118,73,1702,complete
-2026-10-17,VA,Virginia,0,0,9,1775,complete
-2026-10-24,VA,Virginia,1,65,0,1840,complete
-2026-10-31,VA,Virginia,5,595,596,1415,complete
-2026-11-07,VA,Virginia,0,0,0,1957,recent
-2026-11-14,VA,Virginia,2,146,96,2007,recent
-2026-11-21,VA,Virginia,0,0,200,1807,recent
-2026-11-28,VA,Virginia,1,419,591,1216,recent
-2026-12-05,VA,Virginia,3,102,299,1438,recent
-2026-12-12,VA,Virginia,3,305,82,1417,recent
-2026-12-19,VA,Virginia,2,82,65,1443,recent
-2026-12-26,VA,Virginia,,,167,,scheduled
+2026-10-03,VA,Virginia,6,423,139,974,complete
+2026-10-10,VA,Virginia,1,118,73,1199,complete
+2026-10-17,VA,Virginia,0,0,9,1272,complete
+2026-10-24,VA,Virginia,1,65,0,1337,complete
+2026-10-31,VA,Virginia,5,595,596,913,complete
+2026-11-07,VA,Virginia,0,0,0,1455,recent
+2026-11-14,VA,Virginia,2,146,96,1505,recent
+2026-11-21,VA,Virginia,0,0,200,1305,recent
+2026-11-28,VA,Virginia,0,0,88,1217,recent
+2026-12-05,VA,Virginia,3,102,299,1439,recent
+2026-12-12,VA,Virginia,3,305,82,1418,recent
+2026-12-19,VA,Virginia,2,82,65,1444,recent
+2026-12-26,VA,Virginia,,,168,,scheduled
 2027-01-02,VA,Virginia,,,603,,scheduled
 2027-01-09,VA,Virginia,,,146,,scheduled
 2027-01-16,VA,Virginia,,,0,,scheduled
@@ -23139,7 +23361,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2019-10-19,VT,Vermont,0,0,,,complete
 2019-10-26,VT,Vermont,0,0,,,complete
 2019-11-02,VT,Vermont,0,0,,,complete
-2019-11-09,VT,Vermont,1,78,,,complete
+2019-11-09,VT,Vermont,0,0,,,complete
 2019-11-16,VT,Vermont,0,0,,,complete
 2019-11-23,VT,Vermont,0,0,,,complete
 2019-11-30,VT,Vermont,0,0,,,complete
@@ -24681,3 +24903,114 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,WI,Wisconsin,,,0,,scheduled
 2027-02-06,WI,Wisconsin,,,0,,scheduled
 2027-02-13,WI,Wisconsin,,,196,,scheduled
+2025-01-04,WV,West Virginia,0,0,0,0,complete
+2025-01-11,WV,West Virginia,0,0,0,0,complete
+2025-01-18,WV,West Virginia,0,0,0,0,complete
+2025-01-25,WV,West Virginia,0,0,0,0,complete
+2025-02-01,WV,West Virginia,0,0,0,0,complete
+2025-02-08,WV,West Virginia,0,0,0,0,complete
+2025-02-15,WV,West Virginia,0,0,0,0,complete
+2025-02-22,WV,West Virginia,1,1,0,1,complete
+2025-03-01,WV,West Virginia,1,120,0,121,complete
+2025-03-08,WV,West Virginia,0,0,0,121,complete
+2025-03-15,WV,West Virginia,0,0,0,121,complete
+2025-03-22,WV,West Virginia,1,2,0,121,complete
+2025-03-29,WV,West Virginia,1,0,1,120,complete
+2025-04-05,WV,West Virginia,1,187,0,120,complete
+2025-04-12,WV,West Virginia,0,0,0,120,complete
+2025-04-19,WV,West Virginia,0,0,0,120,complete
+2025-04-26,WV,West Virginia,0,0,120,0,complete
+2025-05-03,WV,West Virginia,1,61,0,61,complete
+2025-05-10,WV,West Virginia,0,0,0,250,complete
+2025-05-17,WV,West Virginia,4,574,0,824,complete
+2025-05-24,WV,West Virginia,0,0,0,824,complete
+2025-05-31,WV,West Virginia,0,0,0,824,complete
+2025-06-07,WV,West Virginia,12,628,115,1103,complete
+2025-06-14,WV,West Virginia,0,0,0,1337,complete
+2025-06-21,WV,West Virginia,0,0,0,1337,complete
+2025-06-28,WV,West Virginia,1,68,61,1344,complete
+2025-07-05,WV,West Virginia,0,0,658,686,complete
+2025-07-12,WV,West Virginia,0,0,105,581,complete
+2025-07-19,WV,West Virginia,0,0,0,581,complete
+2025-07-26,WV,West Virginia,0,0,0,581,complete
+2025-08-02,WV,West Virginia,0,0,347,234,complete
+2025-08-09,WV,West Virginia,0,0,234,0,complete
+2025-08-16,WV,West Virginia,0,0,0,0,complete
+2025-08-23,WV,West Virginia,1,507,0,0,complete
+2025-08-30,WV,West Virginia,0,0,0,0,complete
+2025-09-06,WV,West Virginia,0,0,0,507,complete
+2025-09-13,WV,West Virginia,0,0,0,507,complete
+2025-09-20,WV,West Virginia,0,0,0,507,complete
+2025-09-27,WV,West Virginia,0,0,0,507,complete
+2025-10-04,WV,West Virginia,0,0,0,507,complete
+2025-10-11,WV,West Virginia,0,0,0,507,complete
+2025-10-18,WV,West Virginia,0,0,0,507,complete
+2025-10-25,WV,West Virginia,0,0,0,507,complete
+2025-11-01,WV,West Virginia,0,0,507,0,complete
+2025-11-08,WV,West Virginia,0,0,0,0,complete
+2025-11-15,WV,West Virginia,0,0,0,0,complete
+2025-11-22,WV,West Virginia,0,0,0,0,complete
+2025-11-29,WV,West Virginia,0,0,0,0,complete
+2025-12-06,WV,West Virginia,0,0,0,0,complete
+2025-12-13,WV,West Virginia,0,0,0,0,complete
+2025-12-20,WV,West Virginia,0,0,0,0,complete
+2025-12-27,WV,West Virginia,0,0,0,0,complete
+2026-01-03,WV,West Virginia,0,0,0,0,complete
+2026-01-10,WV,West Virginia,0,0,0,0,complete
+2026-01-17,WV,West Virginia,0,0,0,0,complete
+2026-01-24,WV,West Virginia,0,0,0,0,complete
+2026-01-31,WV,West Virginia,1,199,0,0,complete
+2026-02-07,WV,West Virginia,0,0,0,199,complete
+2026-02-14,WV,West Virginia,1,530,0,199,complete
+2026-02-21,WV,West Virginia,0,0,0,729,complete
+2026-02-28,WV,West Virginia,0,0,0,729,complete
+2026-03-07,WV,West Virginia,0,0,0,729,complete
+2026-03-14,WV,West Virginia,0,0,0,729,complete
+2026-03-21,WV,West Virginia,0,0,0,729,complete
+2026-03-28,WV,West Virginia,0,0,0,729,complete
+2026-04-04,WV,West Virginia,0,0,199,530,complete
+2026-04-11,WV,West Virginia,0,0,0,530,complete
+2026-04-18,WV,West Virginia,0,0,530,0,complete
+2026-04-25,WV,West Virginia,0,0,0,0,complete
+2026-05-02,WV,West Virginia,0,0,0,0,complete
+2026-05-09,WV,West Virginia,0,0,0,0,complete
+2026-05-16,WV,West Virginia,0,0,0,0,complete
+2026-05-23,WV,West Virginia,0,0,0,0,complete
+2026-05-30,WV,West Virginia,1,71,0,0,complete
+2026-06-06,WV,West Virginia,1,1,0,71,complete
+2026-06-13,WV,West Virginia,0,0,0,72,complete
+2026-06-20,WV,West Virginia,0,0,0,72,complete
+2026-06-27,WV,West Virginia,1,6,0,72,complete
+2026-07-04,WV,West Virginia,0,0,0,78,complete
+2026-07-11,WV,West Virginia,0,0,0,78,complete
+2026-07-18,WV,West Virginia,1,98,0,78,complete
+2026-07-25,WV,West Virginia,0,0,0,176,complete
+2026-08-01,WV,West Virginia,0,0,71,105,complete
+2026-08-08,WV,West Virginia,0,0,1,104,complete
+2026-08-15,WV,West Virginia,1,71,0,104,complete
+2026-08-22,WV,West Virginia,1,200,0,175,complete
+2026-08-29,WV,West Virginia,0,0,6,369,complete
+2026-09-05,WV,West Virginia,0,0,0,369,complete
+2026-09-12,WV,West Virginia,0,0,0,369,complete
+2026-09-19,WV,West Virginia,0,0,98,271,complete
+2026-09-26,WV,West Virginia,1,61,0,332,complete
+2026-10-03,WV,West Virginia,0,0,0,332,complete
+2026-10-10,WV,West Virginia,1,109,0,441,complete
+2026-10-17,WV,West Virginia,0,0,71,370,complete
+2026-10-24,WV,West Virginia,0,0,200,170,complete
+2026-10-31,WV,West Virginia,0,0,0,170,complete
+2026-11-07,WV,West Virginia,0,0,0,170,recent
+2026-11-14,WV,West Virginia,0,0,0,170,recent
+2026-11-21,WV,West Virginia,0,0,61,109,recent
+2026-11-28,WV,West Virginia,0,0,0,109,recent
+2026-12-05,WV,West Virginia,2,96,109,96,recent
+2026-12-12,WV,West Virginia,0,0,0,96,recent
+2026-12-19,WV,West Virginia,1,271,0,367,recent
+2026-12-26,WV,West Virginia,,,0,,scheduled
+2027-01-02,WV,West Virginia,,,0,,scheduled
+2027-01-09,WV,West Virginia,,,0,,scheduled
+2027-01-16,WV,West Virginia,,,0,,scheduled
+2027-01-23,WV,West Virginia,,,0,,scheduled
+2027-01-30,WV,West Virginia,,,96,,scheduled
+2027-02-06,WV,West Virginia,,,0,,scheduled
+2027-02-13,WV,West Virginia,,,271,,scheduled
