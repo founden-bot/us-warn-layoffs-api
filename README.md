@@ -4,6 +4,29 @@
 
 Daily normalized **US WARN Act layoff and facility closure filings** across **44 states and Washington DC** (more than 9,000 notices covering 766,000 workers at 4,900+ listed and private employers since January 2025, each counted once however often its state lists it), **7,000+ stock-ticker-keyed US WARN filings since 2019**, and the primary-source-cited **AI Layoffs Register**.
 
+## Keyed Tiered MCP Server (v1.5.0) & `@ailayoffs/mcp-server@1.2.0`
+
+Interactive AI assistant sessions work free without a key (up to 40 tool calls/hour, up to 50 WARN rows or 20 B2B feed rows per call). For automated agents, recruiting pipelines, or batch watchlists, pass your API key via `Authorization: Bearer YOUR_KEY` (or `AILAYOFFS_API_KEY` with the stdio npm bridge) to unlock unthrottled calls, up to 100 rows per tool call, 200-company watchlists, and employer WARN letter links & people-search queries on `query_recruiting_feed`:
+
+```json
+{
+  "mcpServers": {
+    "ai-layoffs": {
+      "command": "npx",
+      "args": ["-y", "@ailayoffs/mcp-server"],
+      "env": {
+        "AILAYOFFS_API_KEY": "optional-free-trial-or-data-pass-key"
+      }
+    }
+  }
+}
+```
+
+- **Python Streamable HTTP MCP starter:** [`examples/mcp_keyed_agent.py`](examples/mcp_keyed_agent.py)
+- **Free 30-day evaluation key (1 command):** `curl -X POST https://ailayoffs.org/api/v1/keys -H "Content-Type: application/json" -d '{"email":"you@company.com"}'`
+- **Self-serve CSV & API Data Pass ($99/mo individual, $249/mo 5-seat Team):** https://ailayoffs.org/pricing?from=github-mcp#pro-plans
+
+
 ## One company's layoffs, free and without a key
 
 ```bash
