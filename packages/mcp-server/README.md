@@ -73,6 +73,6 @@ Omit `"env"` entirely for free keyless interactive use.
 - **2026-2027 WARN & AI-Layoffs Sector Explorer:** https://ailayoffs.org/data/sector-explorer
 - **48-State WARN RSS/Atom Feeds, OPML & Embeds:** https://ailayoffs.org/data/feeds-and-embeds
 - **Self-Serve CSV & API Data Pass ($99/mo individual, $249/mo Team):** https://ailayoffs.org/pricing#pro-plans
-- **Free 30-Day Evaluation API & MCP Key:** https://ailayoffs.org/data/get-key
+- **Free 30-Day Evaluation API & MCP Key:** https://ailayoffs.org/data/key?from=npm-mcp
 - **OpenAPI 3.1 Spec:** https://ailayoffs.org/api/v1/openapi.json
 - **GitHub Starter Kit & Docs:** https://github.com/founden-bot/us-warn-layoffs-api
