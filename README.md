@@ -37,6 +37,15 @@ ailayoffs listed-notices notices.dta
 
 Full Python, R, and Stata guide: https://ailayoffs.org/data/python-r-stata · Package source: [`packages/python/`](./packages/python/) · SEC CIK + Compustat join example: [`examples/python_cik_compustat_join.py`](./examples/python_cik_compustat_join.py)
 
+<!-- SEC filings: written by integrations/huggingface/sec-layoffs.mjs -->
+## Layoffs companies report to the SEC
+
+US-listed companies filed **2,274 layoff and closing reports** with the SEC (Form 8-K, Item 2.05) from January 2019 to December 26, 2026. Of the 2,043 first reports old enough to judge, **76 in 100** have no layoff notice (WARN) of the same company on any US state's list near that day.
+
+- [Every filing since 2019](https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/sec-8k-layoff-filings-since-2019.csv) and [2024 with people, share of staff, cost and reason](https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/sec-8k-layoffs-with-figures-2024.csv), as CSV
+- What the columns mean and what the filings do not show: [dataset card](https://huggingface.co/datasets/ailayoffs/sec-8k-layoffs-item-2-05)
+<!-- end of the SEC filings -->
+
 ## Newsrooms, HR, Recruiting & Analyst Quick Links (January 2027 Wave)
 
 - **Newsrooms, HR & Recruiting Guide:** [`NEWSROOMS_HR_GUIDE.md`](./NEWSROOMS_HR_GUIDE.md) (free republication policy, 48-state RSS/Atom feeds, all-states OPML bundle at `https://ailayoffs.org/warn-notices/feeds.opml`, zero-script embed at `https://ailayoffs.org/embed/warn-2027`, and live wave brief at `https://ailayoffs.org/api/briefs/2027-warn-wave`).
