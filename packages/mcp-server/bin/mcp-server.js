@@ -36,7 +36,7 @@ async function forward(rawLine) {
   const headers = {
     "Content-Type": "application/json",
     "Accept": "application/json, text/event-stream",
-    "User-Agent": "@ailayoffs/mcp-server/1.2.0",
+    "User-Agent": "@ailayoffs/mcp-server/1.2.1",
   };
   if (API_KEY) {
     headers["Authorization"] = `Bearer ${API_KEY}`;
