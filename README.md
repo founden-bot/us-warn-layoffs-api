@@ -4,6 +4,13 @@
 
 Daily normalized **US WARN Act layoff and facility closure filings** across **44 states and Washington DC** (more than 9,000 notices covering 766,000 workers at 4,900+ listed and private employers since January 2025, each counted once however often its state lists it), **7,000+ stock-ticker-keyed US WARN filings since 2019**, and the primary-source-cited **AI Layoffs Register**.
 
+## Newsrooms, HR, Recruiting & Analyst Quick Links (January 2027 Wave)
+
+- **Newsrooms, HR & Recruiting Guide:** [](./NEWSROOMS_HR_GUIDE.md) (free republication policy, 48-state RSS/Atom feeds, all-states OPML bundle at , zero-script embed at , and live wave brief at ).
+- **Stdlib Python Starter (RSS + Sector Explorer + Keyed API):** [](./examples/jan2027_warn_rss_and_api.py)
+- **Instant Free 30-Day API & Keyed MCP Key (no card):**  or https://ailayoffs.org/data/key
+- **Self-Serve Production Data Pass (/mo Individual · /mo 5-Seat Team on Stripe):** https://ailayoffs.org/pricing#pro-plans
+
 ## Keyed Tiered MCP Server (v1.5.0) & `@ailayoffs/mcp-server@1.2.0`
 
 Interactive AI assistant sessions work free without a key (up to 40 tool calls/hour, up to 50 WARN rows or 20 B2B feed rows per call). For automated agents, recruiting pipelines, or batch watchlists, pass your API key via `Authorization: Bearer YOUR_KEY` (or `AILAYOFFS_API_KEY` with the stdio npm bridge) to unlock unthrottled calls, up to 100 rows per tool call, 200-company watchlists, and employer WARN letter links & people-search queries on `query_recruiting_feed`:
