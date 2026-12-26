@@ -41,7 +41,7 @@ def main() -> None:
     items = data.get("items", [])
     print(f"=== JANUARY 2027 SECTOR EXPLORER ({len(items)} shown / {data.get('totalMatching', len(items))} matching) ===")
     for row in items[:5]:
-        print(f"- {row.get('employer')} | {row.get('state') or row.get('country')} | workers={row.get('workers')} | date={row.get('effectiveDate') or row.get('date')}")
+        print(f"- {row.get('companyName')} | {row.get('state') or row.get('country')} | workers={row.get('workersAffected')} | date={row.get('effectiveDate') or row.get('filedDate') or row.get('recordedDate')}")
     print()
 
     # 3. Parse live California WARN RSS 2.0 feed (all 48 states available in /warn-notices/feeds.opml)
