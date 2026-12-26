@@ -364,3 +364,11 @@ Updated **2026-12-26** from live state WARN filings (1,023 active 2026-2027 WARN
 - **Open Sample Files in this Repo (CC BY 4.0):** [`data/warn-ai-layoffs-2026-2027-sector-sample.csv`](data/warn-ai-layoffs-2026-2027-sector-sample.csv), [`data/sector-summary-2026-2027.json`](data/sector-summary-2026-2027.json), [`data/2027-warn-wave-brief.md`](data/2027-warn-wave-brief.md)
 - **Archival Mirrors:** Zenodo DOI [`10.5281/zenodo.25645235`](https://doi.org/10.5281/zenodo.25645235) | Hugging Face [`ailayoffs/warn-ai-layoffs-sectors-2026-2027`](https://huggingface.co/datasets/ailayoffs/warn-ai-layoffs-sectors-2026-2027) | Kaggle [`ailayoffs/us-warn-ai-layoffs-sectors-2026-2027`](https://www.kaggle.com/datasets/ailayoffs/us-warn-ai-layoffs-sectors-2026-2027)
 - **Full Daily CSV & REST API Data Pass ($99/mo self-serve, instant Bearer key):** https://ailayoffs.org/pricing?from=github-sector#pro-plans
+
+## December 26, 2026 Distribution Mirrors & Automation
+
+- **Zenodo Q1 2027 WARN Dataset (CC BY 4.0):** [DOI 10.5281/zenodo.25651118](https://zenodo.org/records/25651118) (462 upcoming 90-day US WARN notices, 173 site closures, 25,015 weekly state rows)
+- **Official MCP Registry & npm:** `org.ailayoffs/ai-layoffs@1.5.1` (`https://ailayoffs.org/mcp`) and `npx -y @ailayoffs/mcp-server` (`@ailayoffs/mcp-server@1.2.1`)
+- **n8n RevOps Multi-Branch Workflow (Clay + HubSpot + Slack):** [`examples/n8n-revops-warn-workflow.json`](examples/n8n-revops-warn-workflow.json)
+- **Kaggle January 2027 Analysis Notebook (v3):** [Which US companies are laying off in January 2027?](https://www.kaggle.com/code/ailayoffs/which-us-companies-are-laying-off-in-january-2027)
+- **Free 30-Day Evaluation API & MCP Key:** https://ailayoffs.org/data/key?from=github
