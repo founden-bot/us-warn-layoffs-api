@@ -26,6 +26,7 @@ dependencies = ["pandas>=1.5"]
 
 [project.urls]
 Homepage = "https://ailayoffs.org/data/python-r-stata"
+Source = "https://github.com/founden-bot/us-warn-layoffs-api/tree/main/packages/python"
 "What every column means" = "https://ailayoffs.org/data/dictionary"
 "Research licence" = "https://ailayoffs.org/data/research-licence"
 
