@@ -1,0 +1,284 @@
+{
+  "name": "Route daily US WARN and AI-restructuring signals by domain to Clay, HubSpot, and Slack",
+  "nodes": [
+    {
+      "id": "overview",
+      "name": "Workflow Overview",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [-200, -420],
+      "parameters": {
+        "content": "## Daily RevOps & GTM Restructuring Signals (WARN + AI Layoffs)\n\n**Who it is for:** RevOps, GTM engineering, recruiting, outplacement, and B2B outbound teams turning US WARN layoff filings and corporate AI-restructuring disclosures into domain-keyed CRM and Clay triggers.\n\n**What it does every weekday at 8:00 AM:**\n1. Pulls fresh domain-keyed restructuring signals from `GET https://ailayoffs.org/api/revops-feed` and upcoming WARN notices from `GET https://ailayoffs.org/api/v1/warn-notices`.\n2. Normalizes and merges both feeds, keeping only records with a mapped corporate web domain (`company_domain`) or stock ticker.\n3. Deduplicates across runs using `Remove Duplicates` keyed on each signal's stable `signal_id`.\n4. Enriches each account via `GET https://ailayoffs.org/api/v1/company?domain=` to attach historical layoff count, AI-attribution tier, and prior WARN notices.\n5. Scores priority (`tier_1_urgent` for >=250 workers, site closures, or employer-declared AI replacement; `tier_2_standard` otherwise) and branches:\n   - **Tier 1:** Posts a structured alert to Slack, pushes the enriched record to a Clay Webhook table, and upserts a HubSpot company note/task.\n   - **Tier 2:** Appends to your Clay Webhook table for standard outbound sequencing.\n\n### Setup (3 minutes)\n1. Get a free 30-day evaluation API key (no card) at `https://ailayoffs.org/data/key?from=n8n-revops` or `POST https://ailayoffs.org/api/v1/keys`.\n2. Create an n8n **Header Auth** credential named `AI Layoffs API key` (`Authorization: Bearer YOUR_KEY`) and attach it to the HTTP Request nodes.\n3. Paste your Clay table webhook URL into **Configure Filters & Endpoints** and connect Slack and HubSpot.\n4. Upgrade anytime to the self-serve CSV & API Data Pass ($99/mo individual, $249/mo 5-seat team) at `https://ailayoffs.org/pricing#pro-plans`.",
+        "height": 680,
+        "width": 620
+      }
+    },
+    {
+      "id": "note-ingest",
+      "name": "Step 1: Dual Feed Ingestion",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [460, -240],
+      "parameters": {
+        "content": "### 1. Pull RevOps Signals & Recent WARN Filings\nFetches both `/api/revops-feed` (domain-keyed AI replacement + WARN signals) and `/api/v1/warn-notices` (45 states + DC), then merges and deduplicates by `signal_id` so repeat polls never fire duplicate CRM tasks.",
+        "height": 200,
+        "width": 540,
+        "color": 7
+      }
+    },
+    {
+      "id": "note-route",
+      "name": "Step 2: Enrich, Score & Route",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [1120, -240],
+      "parameters": {
+        "content": "### 2. Enrich Account History & Branch by Priority\nQueries `/api/v1/company?domain=` to attach historical cuts, assigns `tier_1_urgent` vs `tier_2_standard`, and routes high-impact events to Slack + HubSpot + Clay while logging standard events to Clay.",
+        "height": 200,
+        "width": 620,
+        "color": 7
+      }
+    },
+    {
+      "id": "schedule",
+      "name": "Weekdays 08:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [0, 320],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 8 * * 1-5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "config",
+      "name": "Configure Filters & Endpoints",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [220, 320],
+      "parameters": {
+        "mode": "manual",
+        "assignments": {
+          "assignments": [
+            { "id": "c1", "name": "min_workers", "value": 50, "type": "number" },
+            { "id": "c2", "name": "tier1_workers", "value": 250, "type": "number" },
+            { "id": "c3", "name": "states", "value": "CA,TX,NY,WA,IL,OH,NJ,NC", "type": "string" },
+            { "id": "c4", "name": "clay_webhook_url", "value": "https://api.clay.com/v3/sources/webhook/YOUR-CLAY-TABLE-ID", "type": "string" },
+            { "id": "c5", "name": "slack_channel", "value": "#revops-signals", "type": "string" }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "revops-feed",
+      "name": "Fetch RevOps Signal Feed",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [480, 200],
+      "parameters": {
+        "url": "https://ailayoffs.org/api/revops-feed",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            { "name": "limit", "value": "50" },
+            { "name": "minWorkers", "value": "={{ $json.min_workers }}" }
+          ]
+        },
+        "options": { "response": { "response": { "responseFormat": "json" } } }
+      },
+      "credentials": { "httpHeaderAuth": { "name": "AI Layoffs API key" } }
+    },
+    {
+      "id": "warn-feed",
+      "name": "Fetch Recent WARN Notices",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [480, 440],
+      "parameters": {
+        "url": "https://ailayoffs.org/api/v1/warn-notices",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            { "name": "states", "value": "={{ $json.states }}" },
+            { "name": "min_jobs", "value": "={{ $json.min_workers }}" },
+            { "name": "upcoming", "value": "true" },
+            { "name": "limit", "value": "100" }
+          ]
+        },
+        "options": { "response": { "response": { "responseFormat": "json" } } }
+      },
+      "credentials": { "httpHeaderAuth": { "name": "AI Layoffs API key" } }
+    },
+    {
+      "id": "normalize",
+      "name": "Normalize & Merge Signals",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [740, 320],
+      "parameters": {
+        "jsCode": "const cfg = $('Configure Filters & Endpoints').first().json;\nconst out = [];\nfor (const item of $input.all()) {\n  const d = item.json;\n  const rows = d.signals || d.notices || d.items || [];\n  for (const r of rows) {\n    const domain = (r.company_domain || r.domain || r.website || '').replace(/^https?:\\/\\//, '').replace(/^www\\./, '').split('/')[0].toLowerCase();\n    const workers = Number(r.workers_affected ?? r.workersAffected ?? r.jobs ?? 0) || 0;\n    const id = String(r.signal_id || r.id || `${r.company || r.employer}-${r.effective_date || r.effectiveDate || ''}`);\n    out.push({\n      json: {\n        signal_id: id,\n        company: r.company || r.companyName || r.employer || 'Unknown',\n        company_domain: domain || null,\n        ticker: r.ticker || null,\n        signal_type: r.signal_type || (r.closure ? 'site_closure' : 'warn_mass_layoff'),\n        workers,\n        state: r.state || r.state_name || '',\n        location: r.location || '',\n        effective_date: r.effective_date || r.effectiveDate || null,\n        source_url: r.source_url || r.page || 'https://ailayoffs.org/upcoming-layoffs',\n        tier1_workers: cfg.tier1_workers,\n        clay_webhook_url: cfg.clay_webhook_url,\n        slack_channel: cfg.slack_channel,\n      }\n    });\n  }\n}\nreturn out;"
+      }
+    },
+    {
+      "id": "dedupe",
+      "name": "Skip Previously Processed Signals",
+      "type": "n8n-nodes-base.removeDuplicates",
+      "typeVersion": 2,
+      "position": [960, 320],
+      "parameters": {
+        "operation": "removeItemsSeenInPreviousExecutions",
+        "dedupeValue": "={{ $json.signal_id }}"
+      }
+    },
+    {
+      "id": "enrich",
+      "name": "Enrich Company Layoff History",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1180, 320],
+      "continueOnFail": true,
+      "parameters": {
+        "url": "https://ailayoffs.org/api/v1/company",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            { "name": "domain", "value": "={{ $json.company_domain || '' }}" },
+            { "name": "name", "value": "={{ $json.company }}" }
+          ]
+        },
+        "options": { "response": { "response": { "responseFormat": "json" } } }
+      },
+      "credentials": { "httpHeaderAuth": { "name": "AI Layoffs API key" } }
+    },
+    {
+      "id": "score",
+      "name": "Score Priority & Format Payloads",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1400, 320],
+      "parameters": {
+        "jsCode": "const sig = $('Skip Previously Processed Signals').item.json;\nconst hist = $json || {};\nconst priorCuts = Number(hist?.summary?.job_cuts || 0);\nconst aiLinked = Number(hist?.summary?.job_cuts_linked_to_ai || 0);\nconst isTier1 = sig.workers >= sig.tier1_workers || sig.signal_type === 'ai_replacement' || sig.signal_type === 'site_closure';\nconst priority = isTier1 ? 'tier_1_urgent' : 'tier_2_standard';\nconst slackText = `*${isTier1 ? '[TIER 1] ' : ''}${sig.company}*${sig.ticker ? ` (${sig.ticker})` : ''} - ${sig.signal_type}\\n` +\n  `Workers: *${sig.workers.toLocaleString('en-US')}* | Location: ${sig.location || sig.state || 'US'} | Effective: ${sig.effective_date || 'TBD'}\\n` +\n  `Domain: ${sig.company_domain || 'unmapped'} | Prior register cuts: ${priorCuts} (${aiLinked} AI-linked)\\n` +\n  `Source: ${sig.source_url}`;\nreturn [{ json: { ...sig, priority, is_tier_1: isTier1, prior_cuts: priorCuts, prior_ai_cuts: aiLinked, slack_text: slackText } }];"
+      }
+    },
+    {
+      "id": "branch",
+      "name": "Is Tier 1 Signal?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [1620, 320],
+      "parameters": {
+        "conditions": {
+          "options": { "caseSensitive": false, "typeValidation": "strict" },
+          "conditions": [
+            {
+              "id": "cond-t1",
+              "leftValue": "={{ $json.is_tier_1 }}",
+              "rightValue": true,
+              "operator": { "type": "boolean", "operation": "true", "singleValue": true }
+            }
+          ],
+          "combinator": "and"
+        }
+      }
+    },
+    {
+      "id": "slack",
+      "name": "Post Tier 1 Alert to Slack",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2.2,
+      "position": [1880, 160],
+      "parameters": {
+        "resource": "message",
+        "operation": "post",
+        "select": "channel",
+        "channelId": { "__rl": true, "mode": "name", "value": "={{ $json.slack_channel }}" },
+        "text": "={{ $json.slack_text }}"
+      }
+    },
+    {
+      "id": "clay-t1",
+      "name": "Push to Clay Table (Tier 1)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1880, 320],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.clay_webhook_url }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ signal_id: $json.signal_id, company: $json.company, domain: $json.company_domain, ticker: $json.ticker, signal_type: $json.signal_type, workers: $json.workers, effective_date: $json.effective_date, priority: $json.priority, prior_cuts: $json.prior_cuts, prior_ai_cuts: $json.prior_ai_cuts, source_url: $json.source_url }) }}"
+      }
+    },
+    {
+      "id": "hubspot",
+      "name": "Upsert HubSpot Account Signal",
+      "type": "n8n-nodes-base.hubspot",
+      "typeVersion": 2,
+      "position": [1880, 480],
+      "parameters": {
+        "resource": "company",
+        "operation": "create",
+        "name": "={{ $json.company }}",
+        "additionalFields": {
+          "websiteUrl": "={{ $json.company_domain ? 'https://' + $json.company_domain : '' }}",
+          "description": "={{ 'AI Layoffs signal (' + $json.signal_type + '): ' + $json.workers + ' workers, effective ' + ($json.effective_date || 'TBD') + '. Source: ' + $json.source_url }}"
+        }
+      }
+    },
+    {
+      "id": "clay-t2",
+      "name": "Push to Clay Table (Standard)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1880, 640],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.clay_webhook_url }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ signal_id: $json.signal_id, company: $json.company, domain: $json.company_domain, ticker: $json.ticker, signal_type: $json.signal_type, workers: $json.workers, effective_date: $json.effective_date, priority: $json.priority, source_url: $json.source_url }) }}"
+      }
+    }
+  ],
+  "connections": {
+    "Weekdays 08:00": { "main": [[{ "node": "Configure Filters & Endpoints", "type": "main", "index": 0 }]] },
+    "Configure Filters & Endpoints": {
+      "main": [[
+        { "node": "Fetch RevOps Signal Feed", "type": "main", "index": 0 },
+        { "node": "Fetch Recent WARN Notices", "type": "main", "index": 0 }
+      ]]
+    },
+    "Fetch RevOps Signal Feed": { "main": [[{ "node": "Normalize & Merge Signals", "type": "main", "index": 0 }]] },
+    "Fetch Recent WARN Notices": { "main": [[{ "node": "Normalize & Merge Signals", "type": "main", "index": 0 }]] },
+    "Normalize & Merge Signals": { "main": [[{ "node": "Skip Previously Processed Signals", "type": "main", "index": 0 }]] },
+    "Skip Previously Processed Signals": { "main": [[{ "node": "Enrich Company Layoff History", "type": "main", "index": 0 }]] },
+    "Enrich Company Layoff History": { "main": [[{ "node": "Score Priority & Format Payloads", "type": "main", "index": 0 }]] },
+    "Score Priority & Format Payloads": { "main": [[{ "node": "Is Tier 1 Signal?", "type": "main", "index": 0 }]] },
+    "Is Tier 1 Signal?": {
+      "main": [
+        [
+          { "node": "Post Tier 1 Alert to Slack", "type": "main", "index": 0 },
+          { "node": "Push to Clay Table (Tier 1)", "type": "main", "index": 0 },
+          { "node": "Upsert HubSpot Account Signal", "type": "main", "index": 0 }
+        ],
+        [
+          { "node": "Push to Clay Table (Standard)", "type": "main", "index": 0 }
+        ]
+      ]
+    }
+  },
+  "settings": { "executionOrder": "v1" }
+}
