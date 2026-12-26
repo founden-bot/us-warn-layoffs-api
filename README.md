@@ -7,6 +7,36 @@
 
 Daily normalized **US WARN Act layoff and facility closure filings** across **44 states and Washington DC** (more than 9,000 notices covering 766,000 workers at 4,900+ listed and private employers since January 2025, each counted once however often its state lists it), **7,000+ stock-ticker-keyed US WARN filings since 2019**, and the primary-source-cited **AI Layoffs Register**.
 
+## Python, R & Stata SDK (`pip install ailayoffs`)
+
+Load US WARN notices keyed to stock ticker and **10-digit SEC CIK** (Compustat / EDGAR format), weekly state layoff series since 2016, and the AI Layoffs Register straight into **pandas**, **R**, or **Stata (`.dta`)** — free without a key for the open tables and last 60 days of listed notices:
+
+```bash
+pip install ailayoffs
+```
+
+```python
+import ailayoffs as al
+
+notices = al.listed_notices()                  # last 60 days, with ticker, exchange & 10-digit SEC cik
+weeks   = al.weekly("TOTAL")                   # US WARN layoffs week by week since 2016
+cuts    = al.register()                        # job cuts worldwide linked to AI
+matches = al.companies(["Boeing", "intel.com", "NYSE:F"])
+
+# Full panel since January 2019 (including delisted firms) with a free 30-day key or Data Pass / Research Licence:
+al.request_key("you@organization.com")
+panel = al.listed_notices(key="YOUR_KEY", delisted=True)
+```
+
+Save any table straight to a Stata 14+ `.dta` file from the command line:
+
+```bash
+ailayoffs weekly weekly.dta
+ailayoffs listed-notices notices.dta
+```
+
+Full Python, R, and Stata guide: https://ailayoffs.org/data/python-r-stata · Package source: [`packages/python/`](./packages/python/) · SEC CIK + Compustat join example: [`examples/python_cik_compustat_join.py`](./examples/python_cik_compustat_join.py)
+
 ## Newsrooms, HR, Recruiting & Analyst Quick Links (January 2027 Wave)
 
 - **Newsrooms, HR & Recruiting Guide:** [`NEWSROOMS_HR_GUIDE.md`](./NEWSROOMS_HR_GUIDE.md) (free republication policy, 48-state RSS/Atom feeds, all-states OPML bundle at `https://ailayoffs.org/warn-notices/feeds.opml`, zero-script embed at `https://ailayoffs.org/embed/warn-2027`, and live wave brief at `https://ailayoffs.org/api/briefs/2027-warn-wave`).

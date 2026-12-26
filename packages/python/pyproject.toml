@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ailayoffs"
+version = "1.0.0"
+description = "US layoff data for research: WARN notices by stock ticker and SEC number, layoffs week by week since 2016, and job cuts checked for AI, as pandas, CSV or Stata files."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "AI Layoffs", email = "hello@ailayoffs.org" }]
+keywords = ["layoffs", "warn-act", "warn-notices", "mass-layoffs", "labor-economics", "event-study", "alternative-data", "stata", "pandas", "cik"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: Office/Business :: Financial",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+  "Typing :: Typed",
+]
+dependencies = ["pandas>=1.5"]
+
+[project.urls]
+Homepage = "https://ailayoffs.org/data/python-r-stata"
+"What every column means" = "https://ailayoffs.org/data/dictionary"
+"Research licence" = "https://ailayoffs.org/data/research-licence"
+
+[project.scripts]
+ailayoffs = "ailayoffs.__main__:main"
+
+[tool.hatch.build]
+ignore-vcs = true
+
+[tool.hatch.build.targets.sdist]
+include = ["/src/ailayoffs/*.py", "/src/ailayoffs/py.typed", "/tests/*.py", "/README.md", "/LICENSE"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ailayoffs"]
+exclude = ["__pycache__"]
