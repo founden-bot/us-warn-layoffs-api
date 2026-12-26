@@ -115,7 +115,7 @@ Takes a county (its five-digit FIPS code, up to 18 at once) or a state. Returns 
 <!-- weekly series: written by integrations/huggingface/weekly.mjs -->
 ## Weekly time series since 2016
 
-Employers in 21 US states have given notice of layoffs that reach **27,040 workers in the next eight weeks**, 14% fewer than the 31,541 on file on the same day a year ago (as of December 25, 2026).
+Employers in 21 US states have given notice of layoffs that reach **26,954 workers in the next eight weeks**, 13% fewer than the 30,993 on file on the same day a year ago (as of December 26, 2026).
 
 - [Total by week](https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-weekly-layoff-notices-total.csv) and [every state by week](https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-weekly-layoff-notices-by-state.csv): notices filed, workers in them, workers whose layoff starts, and workers scheduled for the next eight weeks
 - In Google Sheets: `=IMPORTDATA("https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-weekly-layoff-notices-total.csv")`
