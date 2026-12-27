@@ -11,10 +11,13 @@ identifiers:
     value: 10.5281/zenodo.22759361
     description: "Concept DOI for all versions of the AI Layoffs Register"
   - type: doi
-    value: 10.5281/zenodo.25416835
-    description: "Q1 2027 Upcoming US WARN Act Layoff Notices dataset"
+    value: 10.5281/zenodo.25677671
+    description: "January 2027 US WARN notices by employer with weekly changes"
   - type: doi
-    value: 10.5281/zenodo.25153958
+    value: 10.5281/zenodo.25677672
+    description: "US WARN state, month and sector benchmark as of December 27, 2026"
+  - type: doi
+    value: 10.5281/zenodo.25612050
     description: "Working paper: Do Mass-Layoff Notices Move Stock Prices?"
 repository-code: "https://github.com/founden-bot/us-warn-layoffs-api"
 url: "https://ailayoffs.org"
