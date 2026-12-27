@@ -26,3 +26,5 @@ The [AI Layoffs CSV & API Data Pass](https://ailayoffs.org/pricing?from=gh-q1-20
 Run [pull_q1_2027_warn_csv.py](scripts/pull_q1_2027_warn_csv.py) for a [free 25-row sample](https://ailayoffs.org/api/sector-explorer?window=q1-2027&stream=warn&format=csv). Set the AILAYOFFS_API_KEY environment variable for the licensed endpoint. The script prints the number returned and the number available. The data can change as states amend notices.
 
 Cite AI Layoffs, US WARN notices for January and the first quarter of 2027, December 27, 2026. Data files under CC BY 4.0.
+
+Permanent editions for citation include [January notices and weekly changes](https://doi.org/10.5281/zenodo.25677671) and [state, month and sector totals](https://doi.org/10.5281/zenodo.25677672).
