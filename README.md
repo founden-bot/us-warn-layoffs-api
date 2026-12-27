@@ -1,6 +1,10 @@
 # WARN notices API: US layoff notices, and the AI Layoffs Register
 
-> **Live Dec 26 Q1 2027 Snapshot:** [`Q1_2027_WARN_BRIEF.md`](./Q1_2027_WARN_BRIEF.md) (365 Q1 2027 filings / 58,590 workers / 179 publicly listed ticker filings) & runnable CSV puller [`scripts/pull_q1_2027_warn_csv.py`](./scripts/pull_q1_2027_warn_csv.py) | Affected workers: [60-day WARN & Severance Checker](https://ailayoffs.org/severance-check) · [Paid Remote AI-Training Work](https://ailayoffs.org/laid-off/ai-training-work)
+**January 2027 US WARN notices** · [178 employer records](data/january_2027_employers.csv) with 17,183 stated jobs across 29 states as of December 26. [See the weekly changes](data/january_2027_by_state.csv) or [reproduce them](scripts/compare_january.py).
+
+**First quarter of 2027** · [307 notices, 29,925 stated jobs and 141 notices matched to tickers](Q1_2027_WARN_BRIEF.md) as of December 27. [Download a current Q1 CSV sample](scripts/pull_q1_2027_warn_csv.py) or [get the daily CSV & API Data Pass for $99 per month](https://ailayoffs.org/pricing?from=gh-jan27-revisions&utm_source=github&utm_medium=dataset&utm_campaign=jan27-revisions#pro-plans).
+
+For affected workers · [60-day WARN & Severance Checker](https://ailayoffs.org/severance-check) · [Paid Remote AI Training Work](https://ailayoffs.org/laid-off/ai-training-work)
 
 
 [![AI Layoffs MCP connector](https://glama.ai/mcp/connectors/org.ailayoffs/ai-layoffs/badges/score.svg)](https://glama.ai/mcp/connectors/org.ailayoffs/ai-layoffs)
@@ -349,7 +353,7 @@ Open register endpoints (`/api/index`, `/api/register.csv`) are licensed under *
 
 - **Interactive Hugging Face Space (No Key, Instant Search & CSV Export):** https://huggingface.co/spaces/ailayoffs/us-warn-layoffs-tracker
 - **Official MCP Registry (`org.ailayoffs/ai-layoffs` v1.2.0):** Remote Streamable HTTP (`https://ailayoffs.org/mcp`) + stdio npm package (`npx -y @ailayoffs/mcp-server`, v1.0.1 with 9 read-only tools including `get_upcoming_layoffs`)
-- **Zenodo Q1 2027 Scheduled US WARN Notices Dataset (Permanent CERN DOI, CC BY 4.0):** https://doi.org/10.5281/zenodo.25416835 (412 scheduled filings across 26 states, 38,895 stated workers, Dec 2026 to Mar 2027)
+- **Zenodo 90-day US WARN notices snapshot (Permanent CERN DOI, CC BY 4.0):** https://doi.org/10.5281/zenodo.25416835 (412 scheduled filings across 26 states, 38,895 stated workers, Dec 2026 to Mar 2027)
 - **Hugging Face Dataset:** https://huggingface.co/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices
 - **Kaggle Dataset & January 2027 Notebook:** https://www.kaggle.com/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices
 - **January 2027 US WARN Wave Report & Provider Comparison:** https://ailayoffs.org/blog/january-2027-us-warn-layoff-wave-report and https://ailayoffs.org/data/compare
@@ -358,7 +362,7 @@ Open register endpoints (`/api/index`, `/api/register.csv`) are licensed under *
 ## Permanent Research Archives & Developer Channels
 
 - **Zenodo CERN DOI (AI Layoffs Register v1.37, Dec 21, 2026):** https://doi.org/10.5281/zenodo.25504014 (concept DOI: https://doi.org/10.5281/zenodo.22759361)
-- **Zenodo CERN DOI (Q1 2027 US WARN Notices Dataset):** https://doi.org/10.5281/zenodo.25416835
+- **Zenodo 90-day US WARN notices snapshot:** https://doi.org/10.5281/zenodo.25416835
 - **DEV Community Technical & Data Guides:** https://dev.to/ailayoffs
 - **Interactive Hugging Face Space:** https://huggingface.co/spaces/ailayoffs/us-warn-layoffs-tracker
 - **Live Bluesky Layoff Wire & 46 State Feeds:** https://bsky.app/profile/ailayoffs.org
@@ -396,21 +400,21 @@ Direct self-serve Stripe subscriptions (no account required, instant Bearer API 
 
 ## 2026-2027 Sector Sample, State RSS/OPML Feeds & Zero-Script Embeds
 
-Updated **2026-12-26** from live state WARN filings (1,023 active 2026-2027 WARN filings, 185 scheduled in January 2027, 96.4% mapped to NAICS 2022):
+Corrected December 27, 2026. The [state and month file](data/us_warn_2027_by_state_and_month.csv) includes only notices with 2027 effective dates. The [sector summary](data/sector-summary-2026-2027.json) covers a larger pool of 1,758 recent and future US notices. Use the current sample for corrected dates.
 
 - **Interactive 2026-2027 Sector Explorer (CSV, JSON & curl preview):** https://ailayoffs.org/data/sector-explorer
 - **State-by-State RSS 2.0 / Atom 1.0 & All-States OPML Hub:** https://ailayoffs.org/data/feeds-and-embeds
 - **One-Click All-States OPML Bundle (Feedly, Inoreader, Slack):** https://ailayoffs.org/warn-notices/feeds.opml
 - **Per-State WARN Feeds (45+ states + DC):** `https://ailayoffs.org/warn-notices/<state-slug>/feed.xml` (append `?format=atom` for Atom 1.0 or `?closures=1` for facility closures)
-- **Zero-Script 2027 Embeddable Tracker Widget:** `<iframe src="https://ailayoffs.org/embed/warn-2027?window=jan-2027" title="2027 US WARN & AI Layoffs Tracker" width="100%" height="440" loading="lazy"></iframe>`
+- **Zero-Script 2027 Embeddable Tracker Widget:** `<iframe src="https://ailayoffs.org/embed/warn-2027?window=jan-2027&amp;stream=warn" title="2027 US WARN & AI Layoffs Tracker" width="100%" height="440" loading="lazy"></iframe>`
 - **Live AI-Assistant Markdown / JSON Wave Brief:** https://ailayoffs.org/api/briefs/2027-warn-wave
 - **Open Sample Files in this Repo (CC BY 4.0):** [`data/warn-ai-layoffs-2026-2027-sector-sample.csv`](data/warn-ai-layoffs-2026-2027-sector-sample.csv), [`data/sector-summary-2026-2027.json`](data/sector-summary-2026-2027.json), [`data/2027-warn-wave-brief.md`](data/2027-warn-wave-brief.md)
-- **Archival Mirrors:** Zenodo DOI [`10.5281/zenodo.25645235`](https://doi.org/10.5281/zenodo.25645235) | Hugging Face [`ailayoffs/warn-ai-layoffs-sectors-2026-2027`](https://huggingface.co/datasets/ailayoffs/warn-ai-layoffs-sectors-2026-2027) | Kaggle [`ailayoffs/us-warn-ai-layoffs-sectors-2026-2027`](https://www.kaggle.com/datasets/ailayoffs/us-warn-ai-layoffs-sectors-2026-2027)
+- **Corrected versions** · Hugging Face [`ailayoffs/warn-ai-layoffs-sectors-2026-2027`](https://huggingface.co/datasets/ailayoffs/warn-ai-layoffs-sectors-2026-2027) | Kaggle [`ailayoffs/us-warn-ai-layoffs-sectors-2026-2027`](https://www.kaggle.com/datasets/ailayoffs/us-warn-ai-layoffs-sectors-2026-2027)
 - **Full Daily CSV & REST API Data Pass ($99/mo self-serve, instant Bearer key):** https://ailayoffs.org/pricing?from=github-sector#pro-plans
 
 ## December 26, 2026 Distribution Mirrors & Automation
 
-- **Zenodo Q1 2027 WARN Dataset (CC BY 4.0):** [DOI 10.5281/zenodo.25651118](https://zenodo.org/records/25651118) (462 upcoming 90-day US WARN notices, 173 site closures, 25,015 weekly state rows)
+- **Zenodo 90-day US WARN notices snapshot (CC BY 4.0):** [DOI 10.5281/zenodo.25651118](https://zenodo.org/records/25651118) (462 upcoming 90-day US WARN notices, 173 site closures, 25,015 weekly state rows)
 - **Official MCP Registry & npm:** `org.ailayoffs/ai-layoffs@1.5.1` (`https://ailayoffs.org/mcp`) and `npx -y @ailayoffs/mcp-server` (`@ailayoffs/mcp-server@1.2.1`)
 - **n8n RevOps Multi-Branch Workflow (Clay + HubSpot + Slack):** [`examples/n8n-revops-warn-workflow.json`](examples/n8n-revops-warn-workflow.json)
 - **Kaggle January 2027 Analysis Notebook (v3):** [Which US companies are laying off in January 2027?](https://www.kaggle.com/code/ailayoffs/which-us-companies-are-laying-off-in-january-2027)

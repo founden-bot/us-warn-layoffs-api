@@ -24,27 +24,32 @@ def fetch_text(url: str, headers: dict | None = None) -> str:
 
 
 def main() -> None:
-    # 1. Live 2026-2027 WARN wave brief (Markdown, free, CC BY 4.0)
-    brief = fetch_text(f"{BASE}/api/briefs/2027-warn-wave")
-    print("=== LIVE 2027 WARN WAVE BRIEF (TOP LINES) ===")
-    print("\n".join(brief.splitlines()[:10]))
-    print()
+    # The structured brief has a state-month table in the current edition.
+    brief = json.loads(fetch_text(f"{BASE}/api/briefs/2027-warn-wave?format=json"))
+    for entry in brief.get("monthly_by_state", []):
+        if entry["month"] == "2027-01":
+            print(entry["state"], entry["warn_notices"], entry["workers_stated"])
 
-    # 2. Sector explorer (public 20-row preview or keyed 200-row feed)
+    # 2. Sector explorer (public 20-row preview or keyed feed, subject to plan limit)
     if API_KEY:
-        sec_url = f"{BASE}/api/v1/sector-explorer?window=jan-2027&limit=200"
+        sec_url = f"{BASE}/api/v1/sector-explorer?window=jan-2027&stream=warn&limit=1000"
         sec_headers = {"Authorization": f"Bearer {API_KEY}"}
     else:
-        sec_url = f"{BASE}/api/sector-explorer?window=jan-2027"
+        sec_url = f"{BASE}/api/sector-explorer?window=jan-2027&stream=warn"
         sec_headers = {}
     data = json.loads(fetch_text(sec_url, sec_headers))
-    items = data.get("items", [])
-    print(f"=== JANUARY 2027 SECTOR EXPLORER ({len(items)} shown / {data.get('totalMatching', len(items))} matching) ===")
+    items = data["records"] if API_KEY else data["items"]
+    total = data["total_matching"] if API_KEY else data["totalMatching"]
+    print(f"January 2027 US WARN notices ({len(items)} shown of {total})")
     for row in items[:5]:
-        print(f"- {row.get('companyName')} | {row.get('state') or row.get('country')} | workers={row.get('workersAffected')} | date={row.get('effectiveDate') or row.get('filedDate') or row.get('recordedDate')}")
+        if API_KEY:
+            fields = row["company"], row["state"], row["workers_affected"], row["effective_date"]
+        else:
+            fields = row["companyName"], row["state"], row["workersAffected"], row["effectiveDate"]
+        print(" | ".join("unknown" if x is None else str(x) for x in fields))
     print()
 
-    # 3. Parse live California WARN RSS 2.0 feed (all 48 states available in /warn-notices/feeds.opml)
+    # 3. Parse live California WARN RSS 2.0 feed (see the available states in /warn-notices/feeds.opml)
     rss_xml = fetch_text(f"{BASE}/warn-notices/california/feed.xml")
     root = ET.fromstring(rss_xml)
     print("=== LATEST CALIFORNIA WARN RSS ITEMS ===")

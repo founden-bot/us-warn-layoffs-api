@@ -1,66 +1,40 @@
-# 2026-2027 US WARN Act & AI-Layoffs Sector Dataset (Sample & January 2027 Wave Brief)
+# US WARN notices by sector, state and 2027 effective date
 
-Published 2026-12-26 by **AI Layoffs** (https://ailayoffs.org). Open CC BY 4.0 sample for recruiters, outplacement firms, journalists, workforce researchers, and equity/credit analysts.
+As of **December 27, 2026**, US employers had reported **17,183 jobs in 178 notices** with January 2027 effective dates. The full first quarter includes January and totals **29,925 jobs in 307 notices**. We matched 141 of those notices to stock tickers.
 
-## Live Verified Counts
+| 2027 effective dates | Notices | Jobs stated | Unknown headcounts | Notices with a ticker |
+| --- | ---: | ---: | ---: | ---: |
+| January 1 to 15 | 106 | 9,211 | 0 | 42 |
+| January | 178 | 17,183 | 1 | 71 |
+| January to March | 307 | 29,925 | 1 | 141 |
+| January to December | 322 | 31,509 | 1 | 152 |
 
-- **2026-2027 active WARN pool sampled:** 1,023 filings covering **85,945 stated workers** across 48 US states + DC (986 mapped to NAICS 2022, 96.4% coverage; full combined 2026-2027 Sector Explorer including AI-attributed and checked corporate cuts is live at https://ailayoffs.org/data/sector-explorer).
-- **January 2027 scheduled wave:** 185 WARN filings covering **17,713 workers**.
-- **Q1 2027 scheduled wave (Jan-Mar 2027):** 300 WARN filings covering **29,726 workers**.
-- **Sample file included:** `warn_ai_layoffs_2026_2027_sector_sample.csv` (150 curated rows: top 60 January 2027 wave notices, top 40 Feb-Mar 2027 notices, and top 50 largest 2026 notices with NAICS sector mapping and corporate domains).
+[January calendar](https://ailayoffs.org/layoffs/january-2027?utm_source=github&utm_medium=dataset&utm_campaign=jan27-revisions) · [January employer CSV with changes since December 19](https://huggingface.co/datasets/ailayoffs/january-2027-warn-revisions) · [Current first-quarter totals and sample](https://ailayoffs.org/api/sector-explorer?window=q1-2027&stream=warn)
 
-## Sector Breakdown (NAICS-Mapped WARN Pool)
+## How to get daily employer records with stock tickers
 
-| Sector | Records | Workers Stated | Site Closures | Jan 2027 | Largest Employer |
-| --- | ---: | ---: | ---: | ---: | --- |
-| Manufacturing, Aerospace & Auto | 277 | 23,772 | 124 | 35 | Tyson Foods |
-| Healthcare, Pharma & Biotech | 199 | 11,216 | 42 | 22 | 24Hr HomeCare |
-| Consulting, Legal & IT Services | 134 | 10,988 | 32 | 17 | Covenant Aviation Security, LLC |
-| Retail, E-Commerce & Hospitality | 107 | 10,924 | 60 | 35 | Ojai Valley Inn |
-| Media, Telecom & Gaming | 29 | 4,808 | 15 | 6 | AEG Management Oakland LLC |
-| Software, Cloud & AI | 65 | 4,053 | 11 | 20 | Qualcomm Incorporated |
-| Logistics, Warehousing & Travel | 46 | 4,021 | 23 | 15 | Ardor Delivery Services |
-| Banking, Fintech & Insurance | 56 | 3,488 | 8 | 15 | Norvax, LLC/GoHealth, LLC |
-| Education & Public Sector | 16 | 246 | 1 | 7 | iLEAD Lancaster |
-| Other & Unclassified WARN | 94 | 12,429 | 14 | 13 | Gebbers Farms |
+The [AI Layoffs CSV & API Data Pass](https://ailayoffs.org/pricing?from=gh-sector-27&utm_source=github&utm_medium=dataset&utm_campaign=jan27-revisions#pro-plans) costs **$99 per month for one person or $249 per month for five seats**. In the daily feed, use the state-listed effective date to select events and the employer name as filed to check parent company matches. One ticker can cover several subsidiaries or facilities. The free files here stay dated so you can reproduce a result.
 
-## Top 15 January 2027 Scheduled WARN Filings
+## What the files cover
 
-| Employer | Sector | State | Workers | Effective Date | Closure |
-| --- | --- | --- | ---: | --- | --- |
-| Boeing | Manufacturing, Aerospace & Auto | WA | 835 | 2027-01-21 | No |
-| Ojai Valley Inn | Retail, E-Commerce & Hospitality | CA | 751 | 2027-01-03 | Yes |
-| BEST Crowd Management Inc. | Consulting, Legal & IT Services | AL | 716 | 2027-01-01 | Yes |
-| The Children's Place | Retail, E-Commerce & Hospitality | AL | 593 | 2027-01-04 | Yes |
-| Wellpath | Healthcare, Pharma & Biotech | KY | 548 | 2027-01-12 | No |
-| Conagra Brands, Inc. | Manufacturing, Aerospace & Auto | MO | 442 | 2027-01-14 | Yes |
-| Qualcomm Incorporated | Software, Cloud & AI | CA | 442 | 2027-01-11 | No |
-| WHC Payroll Company, dba The Westin Seattle | Retail, E-Commerce & Hospitality | WA | 423 | 2027-01-25 | No |
-| Owens & Minor (Avid Medical LLC) | Retail, E-Commerce & Hospitality | VA | 419 | 2027-01-28 | Yes |
-| Dole Packaged Foods LLC | Manufacturing, Aerospace & Auto | CA | 404 | 2027-01-19 | Yes |
-| Catholic Charities of the Archdiocese of Galveston-Houston (Houston) | Healthcare, Pharma & Biotech | TX | 380 | 2027-01-11 | No |
-| Keystone RV Company | Manufacturing, Aerospace & Auto | OR | 353 | 2027-01-30 | Yes |
-| General Motors, LLC - Lansing Region | Manufacturing, Aerospace & Auto | MI | 350 | 2027-01-13 | No |
-| Straub Distributing Company | Retail, E-Commerce & Hospitality | CA | 329 | 2027-01-21 | No |
-| CANUS Services LLC | Other & Unclassified WARN | CA | 326 | 2027-01-24 | No |
+* The state and month CSV covers all 2027 effective dates we had on file on December 27. It includes 82 state-months. An absent row means we have no dated notice for that state and month. Add notice and job counts across months. A single employer may appear in several months or states.
+* The 150-row CSV is a sample by size. It contains the 60 largest January notices, the 40 largest February and March notices combined and the 50 largest dated 2026 notices in our current pool. Use the summary JSON or state-month file for totals.
+* The sector table and JSON use the full pool of 1,758 notices, covering 155,184 stated jobs. It combines recent filings from the past 180 days, upcoming notices and the 2027 file, with duplicates removed. Coverage for 2026 is partial. We assigned an industry code to 1,690 employers' notices using the North American Industry Classification System (NAICS). Industry classifications are our estimates.
+* Each WARN notice counts once. Jobs are summed where stated. A closure may be temporary. The filing or receipt date can precede the effective date by months. The state identifies the reporting jurisdiction. Notices cannot establish final job losses or an AI cause.
 
-## Live Feeds, Zero-Script Embeds & AI-Assistant Access
+| Sector | Pool notices | Pool jobs stated | Pool closures | January notices |
+| --- | ---: | ---: | ---: | ---: |
+| Manufacturing, Aerospace & Auto | 435 | 40,170 | 208 | 35 |
+| Retail, E-Commerce & Hospitality | 200 | 21,528 | 106 | 34 |
+| Healthcare, Pharma & Biotech | 311 | 19,698 | 60 | 22 |
+| Consulting, Legal & IT Services | 209 | 16,678 | 46 | 17 |
+| Software, Cloud & AI | 113 | 9,799 | 24 | 19 |
+| Logistics, Warehousing & Travel | 113 | 9,612 | 53 | 14 |
+| Banking, Fintech & Insurance | 112 | 8,671 | 19 | 15 |
+| Media, Telecom & Gaming | 54 | 7,145 | 19 | 4 |
+| Education & Public Sector | 34 | 529 | 1 | 6 |
+| Other & Unclassified WARN | 177 | 21,354 | 32 | 12 |
 
-- **Interactive 2026-2027 Sector Explorer (CSV, JSON & curl preview):** https://ailayoffs.org/data/sector-explorer
-- **State-by-State RSS 2.0 / Atom 1.0 & All-States OPML Hub:** https://ailayoffs.org/data/feeds-and-embeds
-- **One-Click All-States OPML Bundle (Feedly, Inoreader, Slack):** https://ailayoffs.org/warn-notices/feeds.opml
-- **Per-State WARN Feed Example (California RSS / Atom):** https://ailayoffs.org/warn-notices/california/feed.xml (add `?format=atom` for Atom 1.0)
-- **Zero-Script 2027 Embeddable Tracker Widget:** `<iframe src="https://ailayoffs.org/embed/warn-2027?window=jan-2027" title="2027 US WARN & AI Layoffs Tracker" width="100%" height="440" loading="lazy"></iframe>`
-- **Live AI-Assistant Markdown / JSON Wave Brief:** https://ailayoffs.org/api/briefs/2027-warn-wave
-- **Keyless Streamable-HTTP MCP Server (17 tools):** https://ailayoffs.org/mcp
+**Correction, December 27.** The previous sample shifted dates during export. For example, Boeing's Washington notice lists January 22. The old file showed January 21. We now use state calendar dates directly. The previous sector summary also used a different pool. The January and quarterly figures here include only US WARN notices with effective dates in those periods. The earlier web brief included 58 December company announcements.
 
-## Full Daily CSV & REST API Access ($99/mo Self-Serve)
-
-Need every US WARN filing across 44+ states + DC since 2025 (and back to 1988), 2019+ stock-ticker-matched WARN history, up to 1,000 rows per API call with `?since=YYYY-MM-DD`, and daily Pro email alerts?
-
-- **CSV & API Data Pass ($99/mo Individual or $249/mo 5-seat Team):** instant Bearer API key and Stripe tax invoice, no sales call: https://ailayoffs.org/pricing?from=open-dataset#pro-plans
-
-```bash
-curl -s "https://ailayoffs.org/api/v1/sector-explorer?window=jan-2027&format=csv" \
-  -H "Authorization: Bearer YOUR_DATA_PASS_KEY" -o jan-2027-warn-wave.csv
-```
+Source and citation. AI Layoffs, [US WARN notices by sector](https://ailayoffs.org/data/sector-explorer), December 27, 2026. CC BY 4.0.

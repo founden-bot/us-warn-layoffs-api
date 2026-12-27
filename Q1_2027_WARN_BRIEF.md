@@ -1,44 +1,28 @@
-# Q1 2027 US WARN Act & AI-Restructuring Wave Brief (Live Snapshot)
+# US WARN notices for January and the first quarter of 2027
 
-Updated **2026-12-26** from [AI Layoffs](https://ailayoffs.org/data/sector-explorer?from=gh-q1-2027-brief). Free to quote and cite under CC BY 4.0 with attribution to `ailayoffs.org`.
+**December 27, 2026 correction.** The previous summary mixed 58 December company announcements into the US notice totals, adding 28,665 jobs to each period. We now count only US WARN notices by the state-listed effective date. The December 26 sector sample also shifted calendar dates. Use the corrected files below.
 
-## Live Verified Counts (2026-12-26)
+| Effective dates | US notices | Jobs stated | States | Ticker matches |
+| --- | ---: | ---: | ---: | ---: |
+| January 1 to 15 | 106 | 9,211 | 22 | 42 |
+| January 1 to 31 | 178 | 17,183 | 29 | 71 |
+| January 1 to March 31 | 307 | 29,925 | 32 | 141 |
 
-| Metric | Live Count |
-| --- | ---: |
-| 2026-2027 combined records (US WARN + verified corporate restructurings) | **2,473** (665,488 workers) |
-| January 2027 scheduled & recent wave | **236 filings** (45,848 workers, 73 site closures) |
-| Full Q1 2027 scheduled pipeline | **365 filings** (58,590 workers, 179 publicly listed ticker filings) |
-| Upcoming 90-day US WARN notices | **462 notices** (42,915 workers, 173 permanent closures) |
-| Publicly listed stock-ticker records (2026-2027) | **1,131** (309 in earnings-season watch, 74 S&P 500) |
+One January notice omitted its headcount. Each period includes the preceding rows. These records do not establish how many people eventually lose work or why. A ticker match is a notice linked to a listed company, which may own the filing employer. Several notices may share a ticker.
 
-## Top 10 Sectors (2026-2027 NAICS-Mapped)
+## What changed between the December 19 and 26 files?
 
-| Sector | Records | Workers Stated | WARN | AI-Linked | Jan 2027 | Largest Employer |
-| --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Software, Cloud & AI | 243 | 119,879 | 113 | 89 | 22 | Oracle |
-| Banking, Fintech & Insurance | 196 | 86,844 | 112 | 46 | 18 | Intesa Sanpaolo |
-| Retail, E-Commerce & Hospitality | 270 | 82,633 | 200 | 15 | 40 | Procter & Gamble |
-| Manufacturing, Aerospace & Auto | 492 | 76,382 | 437 | 8 | 44 | Dow Inc. |
-| Education & Public Sector | 71 | 48,544 | 35 | 4 | 8 | Dutch central government |
-| Media, Telecom & Gaming | 149 | 37,208 | 54 | 29 | 11 | Virgin Media O2 |
-| Consulting, Legal & IT Services | 245 | 35,943 | 219 | 11 | 21 | Teleperformance |
-| Healthcare, Pharma & Biotech | 355 | 27,156 | 311 | 4 | 30 | BioNTech |
-| Logistics, Warehousing & Travel | 138 | 23,874 | 115 | 6 | 16 | Whitbread |
-| Other & Unclassified WARN | 314 | 127,025 | 177 | 5 | 26 | UPS |
+For January, **19 additions** with 2,322 stated jobs and **one duplicate removed** with 41 jobs took the public file from 160 notices and 14,902 jobs to 178 notices and 17,183 jobs. Some additions were filed earlier. For example, two Groveport, Ohio notices appeared in the second file with November notice dates and a combined 299 jobs.
 
-## Direct Live Endpoints & Self-Serve B2B Access
+* [All 178 January notices with employer, state, location, dates and changes](data/january_2027_employers.csv)
+* [Changes by state](data/january_2027_by_state.csv) and [totals with exact source URLs and file hashes](data/january_2027.json)
+* [2027 notices by state and month](data/us_warn_2027_by_state_and_month.csv) and [sector breakdown and sample methodology](data/2027-warn-wave-brief.md)
+* [Reproduce the two snapshots](scripts/compare_january.py) with Python 3 and no API key. Both inputs are pinned to their original versions. Match on notice ID, keep the same Michigan GM notice across a source change, and remove a duplicate in Pueblo, Colorado. The employer file retains both old IDs for that merge.
 
-- **Live Markdown Wave Brief:** `https://ailayoffs.org/api/briefs/2027-warn-wave`
-- **Recruiting & Outplacement Feed (role family, 28 US metros, headcount):** `https://ailayoffs.org/data/recruiters` (free 25-row CSV: `https://ailayoffs.org/api/recruiting-feed?format=csv`)
-- **S&P 500 & Equity Earnings Watch:** `https://ailayoffs.org/data/earnings-watch`
-- **RevOps & Clay Domain-Keyed Signals:** `https://ailayoffs.org/data/revops`
-- **All-States OPML 2.0 Feed Bundle (48 state RSS feeds):** `https://ailayoffs.org/warn-notices/feeds.opml`
-- **Free 30-Day API & Hosted MCP Key (no card required):** `https://ailayoffs.org/data/key`
-- **Self-Serve CSV & API Data Pass ($99/mo Individual / $249/mo 5-Seat Team, instant Stripe checkout):** `https://ailayoffs.org/pricing?from=gh-q1-2027-brief#pro-plans`
+## Which API includes stock tickers and dates?
 
-## Resources for Affected Workers
+The [AI Layoffs CSV & API Data Pass](https://ailayoffs.org/pricing?from=gh-q1-2027-brief&utm_source=github&utm_medium=dataset&utm_campaign=jan27-revisions#pro-plans) costs **$99 per month for one person or $249 per month for five seats**. It includes a daily employer feed, state notice and effective dates where supplied, and ticker matches where available. The [AWS Marketplace listing](https://aws.amazon.com/marketplace/pp/prodview-tpfl6fnfgjgkq) sold by O-mega Enterprise, Inc. identifies the individual Data Pass.
 
-- **Check 60/90-day WARN rights & severance benchmarks:** `https://ailayoffs.org/severance-check`
-- **Match to live $40-$150/hr remote AI-training projects & open roles:** `https://ailayoffs.org/laid-off/ai-training-work`
-- **Free company & state layoff alerts:** `https://ailayoffs.org/upcoming-layoffs`
+Run [pull_q1_2027_warn_csv.py](scripts/pull_q1_2027_warn_csv.py) for a [free 25-row sample](https://ailayoffs.org/api/sector-explorer?window=q1-2027&stream=warn&format=csv). Set the AILAYOFFS_API_KEY environment variable for the licensed endpoint. The script prints the number returned and the number available. The data can change as states amend notices.
+
+Cite AI Layoffs, US WARN notices for January and the first quarter of 2027, December 27, 2026. Data files under CC BY 4.0.

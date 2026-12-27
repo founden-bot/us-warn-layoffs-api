@@ -1,14 +1,8 @@
 #!/usr/bin/env python3
-"""
-Pull scheduled Q1 2027 US WARN Act layoff notices (zero API key required) or
-the full 43-state + DC daily CSV with an AI Layoffs Data Pass Bearer key.
-
-Resources:
-  - Live January 2027 schedule: https://ailayoffs.org/layoffs/january-2027
-  - Live February 2027 schedule: https://ailayoffs.org/layoffs/february-2027
-  - Interactive Hugging Face Space: https://huggingface.co/spaces/ailayoffs/us-warn-layoffs-tracker
-  - Permanent Zenodo Archive (DOI): https://doi.org/10.5281/zenodo.25416835
-  - B2B CSV & API Data Pass ($99/mo Individual, $249/mo 5-Seat Team): https://ailayoffs.org/pricing#pro-plans
+"""Count January US WARN notices in the December 26 snapshot or in a paid live feed.
+For a first quarter export see scripts/pull_q1_2027_warn_csv.py.
+https://ailayoffs.org/layoffs/january-2027
+https://ailayoffs.org/pricing?from=github-jan27#pro-plans
 """
 import csv
 import io
@@ -19,15 +13,14 @@ from collections import Counter
 API_KEY = os.environ.get("AILAYOFFS_API_KEY", "").strip()
 
 if API_KEY:
-    # Full live 43-state + DC feed with upcoming=true filter (CSV & API Data Pass)
+    # Full upcoming file includes future dates only.
     url = "https://ailayoffs.org/api/licensed/warn-notices.csv?upcoming=true"
     req = urllib.request.Request(url, headers={"Authorization": f"Bearer {API_KEY}"})
-    source_label = "AI Layoffs Licensed API (live 43 states + DC)"
+    source_label = "AI Layoffs licensed feed (remaining upcoming notices)"
 else:
-    # Open CC BY 4.0 Q1 2027 snapshot (412 scheduled filings, Dec 2026 to Mar 2027)
-    url = "https://huggingface.co/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices/resolve/main/upcoming_us_layoffs_warn_notices_2026-12-19_to_2027-03-19.csv"
+    url = "https://huggingface.co/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices/resolve/9943a532b305b3c07a391b5d8e9cd0fc2c6197f7/upcoming_us_layoffs_warn_notices_2026-12-26_to_2027-03-26.csv"
     req = urllib.request.Request(url)
-    source_label = "CC BY 4.0 Q1 2027 Snapshot (Hugging Face / Zenodo DOI 10.5281/zenodo.25416835)"
+    source_label = "AI Layoffs December 26, 2026 snapshot (CC BY 4.0)"
 
 with urllib.request.urlopen(req, timeout=20) as r:
     rows = list(csv.DictReader(io.StringIO(r.read().decode("utf-8"))))
@@ -38,5 +31,5 @@ states = Counter(row.get("state") or "?" for row in jan)
 
 print(f"Source: {source_label}")
 print(f"Total scheduled notices loaded: {len(rows):,}")
-print(f"January 2027 wave: {len(jan):,} notices covering {jan_workers:,} stated workers")
+print(f"January 2027 effective dates: {len(jan):,} notices covering {jan_workers:,} stated workers")
 print("Top 5 states in January 2027:", states.most_common(5))

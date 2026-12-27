@@ -1,0 +1,74 @@
+{
+  "title": "US WARN notices with January 2027 effective dates, December 19 and 26 files compared",
+  "publisher": "AI Layoffs",
+  "license": "CC-BY-4.0",
+  "inputs": [
+    {
+      "as_of": "2026-12-19",
+      "url": "https://huggingface.co/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices/resolve/2896f3c8d9d626597a2a95aa59795c4f35a9d369/upcoming_us_layoffs_warn_notices_2026-12-19_to_2027-03-19.csv",
+      "sha256": "12a1c18f2ce2f9352fcf8555810e7cb10c034bf799c1d7e293a1f58ead5a1e4d"
+    },
+    {
+      "as_of": "2026-12-26",
+      "url": "https://huggingface.co/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices/resolve/9943a532b305b3c07a391b5d8e9cd0fc2c6197f7/upcoming_us_layoffs_warn_notices_2026-12-26_to_2027-03-26.csv",
+      "sha256": "815e1fb083462e9c5acd1f28992e7cabe7da8c8dec5147e7c1109f535171ddc3"
+    }
+  ],
+  "scope": "State-listed effective dates, not filing dates or confirmed job losses. Additions include coverage changes. Blanks are unknown. Neither file assigns a cause.",
+  "january_1_to_15": {
+    "dec19": {
+      "notices": 99,
+      "jobs_stated": 8026,
+      "missing_headcounts": 0,
+      "states": 19
+    },
+    "dec26": {
+      "notices": 106,
+      "jobs_stated": 9211,
+      "missing_headcounts": 0,
+      "states": 22
+    },
+    "added_to_file": {
+      "notices": 8,
+      "jobs_stated": 1226,
+      "missing_headcounts": 0,
+      "states": 5
+    },
+    "duplicate_removed": {
+      "notices": 1,
+      "jobs_stated": 41,
+      "missing_headcounts": 0,
+      "states": 1
+    },
+    "net_jobs_stated": 1185
+  },
+  "january": {
+    "dec19": {
+      "notices": 160,
+      "jobs_stated": 14902,
+      "missing_headcounts": 0,
+      "states": 23
+    },
+    "dec26": {
+      "notices": 178,
+      "jobs_stated": 17183,
+      "missing_headcounts": 1,
+      "states": 29
+    },
+    "added_to_file": {
+      "notices": 19,
+      "jobs_stated": 2322,
+      "missing_headcounts": 1,
+      "states": 10
+    },
+    "duplicate_removed": {
+      "notices": 1,
+      "jobs_stated": 41,
+      "missing_headcounts": 0,
+      "states": 1
+    },
+    "net_jobs_stated": 2281
+  },
+  "current_month": "https://ailayoffs.org/layoffs/january-2027",
+  "daily_employer_csv_and_api": "https://ailayoffs.org/pricing?from=jan27-json#pro-plans"
+}
