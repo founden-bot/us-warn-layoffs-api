@@ -1,6 +1,6 @@
 # WARN notices API: US layoff notices, and the AI Layoffs Register
 
-**January 2027 US WARN notices** · [178 employer records](data/january_2027_employers.csv) with 17,183 stated jobs across 29 states as of December 26. [See the weekly changes](data/january_2027_by_state.csv) or [reproduce them](scripts/compare_january.py).
+**January 2027 US WARN notices** · [178 US WARN notices](data/january_2027_employers.csv) with 17,183 stated jobs across 29 states as of December 26. [See the weekly changes](data/january_2027_by_state.csv) or [reproduce them](scripts/compare_january.py).
 
 **First quarter of 2027** · [307 notices, 29,925 stated jobs and 141 notices matched to tickers](Q1_2027_WARN_BRIEF.md) as of December 27. [Download a current Q1 CSV sample](scripts/pull_q1_2027_warn_csv.py) or [get the daily CSV & API Data Pass for $99 per month](https://ailayoffs.org/pricing?from=gh-jan27-revisions&utm_source=github&utm_medium=dataset&utm_campaign=jan27-revisions#pro-plans).
 
@@ -353,7 +353,7 @@ Open register endpoints (`/api/index`, `/api/register.csv`) are licensed under *
 
 - **Interactive Hugging Face Space (No Key, Instant Search & CSV Export):** https://huggingface.co/spaces/ailayoffs/us-warn-layoffs-tracker
 - **Official MCP Registry (`org.ailayoffs/ai-layoffs` v1.2.0):** Remote Streamable HTTP (`https://ailayoffs.org/mcp`) + stdio npm package (`npx -y @ailayoffs/mcp-server`, v1.0.1 with 9 read-only tools including `get_upcoming_layoffs`)
-- **Zenodo 90-day US WARN notices snapshot (Permanent CERN DOI, CC BY 4.0):** https://doi.org/10.5281/zenodo.25416835 (412 scheduled filings across 26 states, 38,895 stated workers, Dec 2026 to Mar 2027)
+- **December 27 corrected Zenodo editions (CC BY 4.0)** · [January notices and weekly changes](https://doi.org/10.5281/zenodo.25677671) and [state, month and sector totals](https://doi.org/10.5281/zenodo.25677672).
 - **Hugging Face Dataset:** https://huggingface.co/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices
 - **Kaggle Dataset & January 2027 Notebook:** https://www.kaggle.com/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices
 - **January 2027 US WARN Wave Report & Provider Comparison:** https://ailayoffs.org/blog/january-2027-us-warn-layoff-wave-report and https://ailayoffs.org/data/compare
@@ -362,7 +362,7 @@ Open register endpoints (`/api/index`, `/api/register.csv`) are licensed under *
 ## Permanent Research Archives & Developer Channels
 
 - **Zenodo CERN DOI (AI Layoffs Register v1.37, Dec 21, 2026):** https://doi.org/10.5281/zenodo.25504014 (concept DOI: https://doi.org/10.5281/zenodo.22759361)
-- **Zenodo 90-day US WARN notices snapshot:** https://doi.org/10.5281/zenodo.25416835
+- **December 27 corrected Zenodo editions (CC BY 4.0)** · [January notices and weekly changes](https://doi.org/10.5281/zenodo.25677671) and [state, month and sector totals](https://doi.org/10.5281/zenodo.25677672).
 - **DEV Community Technical & Data Guides:** https://dev.to/ailayoffs
 - **Interactive Hugging Face Space:** https://huggingface.co/spaces/ailayoffs/us-warn-layoffs-tracker
 - **Live Bluesky Layoff Wire & 46 State Feeds:** https://bsky.app/profile/ailayoffs.org
@@ -414,8 +414,8 @@ Corrected December 27, 2026. The [state and month file](data/us_warn_2027_by_sta
 
 ## December 26, 2026 Distribution Mirrors & Automation
 
-- **Zenodo 90-day US WARN notices snapshot (CC BY 4.0):** [DOI 10.5281/zenodo.25651118](https://zenodo.org/records/25651118) (462 upcoming 90-day US WARN notices, 173 site closures, 25,015 weekly state rows)
+- **December 27 corrected Zenodo editions (CC BY 4.0)** · [January notices and weekly changes](https://doi.org/10.5281/zenodo.25677671) and [state, month and sector totals](https://doi.org/10.5281/zenodo.25677672).
 - **Official MCP Registry & npm:** `org.ailayoffs/ai-layoffs@1.5.1` (`https://ailayoffs.org/mcp`) and `npx -y @ailayoffs/mcp-server` (`@ailayoffs/mcp-server@1.2.1`)
 - **n8n RevOps Multi-Branch Workflow (Clay + HubSpot + Slack):** [`examples/n8n-revops-warn-workflow.json`](examples/n8n-revops-warn-workflow.json)
-- **Kaggle January 2027 Analysis Notebook (v3):** [Which US companies are laying off in January 2027?](https://www.kaggle.com/code/ailayoffs/which-us-companies-are-laying-off-in-january-2027)
+- **Kaggle January 2027 Analysis Notebook (v4):** [Which US companies are laying off in January 2027?](https://www.kaggle.com/code/ailayoffs/which-us-companies-are-laying-off-in-january-2027)
 - **Free 30-Day Evaluation API & MCP Key:** https://ailayoffs.org/data/key?from=github
