@@ -200,7 +200,7 @@ There are about a dozen places to get US WARN notices, and several are free. We 
 =IMPORTDATA("https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/upcoming-us-layoffs.csv")
 ```
 
-**462 layoffs for 42,978 people** start between December 28, 2026 and March 28, 2027.
+**462 US WARN notices covering 42,978 stated jobs** have effective dates between December 28, 2026 and March 28, 2027.
 
 Paste it in the first cell of an empty sheet. The columns are the start date, employer, place, state, people, whether the site closes, and the notice date. The file is renewed every week. For one state only:
 
@@ -234,7 +234,7 @@ Each page shows the largest ones and sends the whole list as a spreadsheet to a 
 
 - **Rolling US layoff schedule:** https://ailayoffs.org/upcoming-layoffs
 - **Layoffs in January 2027 (every scheduled WARN notice, by day):** https://ailayoffs.org/layoffs/january-2027
-- **Free snapshot of the next 90 days (462 notices, 42,978 people, as of December 28, 2026, CSV):** [Kaggle](https://www.kaggle.com/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices) | [Hugging Face](https://huggingface.co/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices)
+- **Free snapshot of the next 90 days (462 notices, 42,978 stated jobs, as of December 28, 2026, CSV):** [Kaggle](https://www.kaggle.com/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices) | [Hugging Face](https://huggingface.co/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices)
 - **2027 WARN Data & API Comparison:** https://ailayoffs.org/data/compare
 - **January 2027 US WARN Layoff Wave Report:** https://ailayoffs.org/blog/january-2027-us-warn-layoff-wave-report
 - **OpenAPI 3.1 Spec:** https://ailayoffs.org/api/v1/openapi.json
