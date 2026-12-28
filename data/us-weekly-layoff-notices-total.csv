@@ -572,7 +572,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,TOTAL,21 states with both dates every year since 2016,62,5064,7097,28953,recent
 2026-12-12,TOTAL,21 states with both dates every year since 2016,32,4045,2978,32195,recent
 2026-12-19,TOTAL,21 states with both dates every year since 2016,14,651,4309,29279,recent
-2026-12-26,TOTAL,21 states with both dates every year since 2016,,,2946,,scheduled
+2026-12-26,TOTAL,21 states with both dates every year since 2016,4,299,2946,27005,recent
 2027-01-02,TOTAL,21 states with both dates every year since 2016,,,9533,,scheduled
 2027-01-09,TOTAL,21 states with both dates every year since 2016,,,3982,,scheduled
 2027-01-16,TOTAL,21 states with both dates every year since 2016,,,3208,,scheduled
@@ -580,3 +580,4 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,TOTAL,21 states with both dates every year since 2016,,,2415,,scheduled
 2027-02-06,TOTAL,21 states with both dates every year since 2016,,,3710,,scheduled
 2027-02-13,TOTAL,21 states with both dates every year since 2016,,,1062,,scheduled
+2027-02-20,TOTAL,21 states with both dates every year since 2016,,,522,,scheduled
