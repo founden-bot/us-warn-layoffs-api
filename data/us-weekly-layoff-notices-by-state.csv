@@ -572,7 +572,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,AK,Alaska,0,0,0,0,recent
 2026-12-12,AK,Alaska,0,0,0,0,recent
 2026-12-19,AK,Alaska,0,0,0,0,recent
-2026-12-26,AK,Alaska,,,0,,scheduled
+2026-12-26,AK,Alaska,0,0,0,0,recent
 2027-01-02,AK,Alaska,,,0,,scheduled
 2027-01-09,AK,Alaska,,,0,,scheduled
 2027-01-16,AK,Alaska,,,0,,scheduled
@@ -580,6 +580,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,AK,Alaska,,,0,,scheduled
 2027-02-06,AK,Alaska,,,0,,scheduled
 2027-02-13,AK,Alaska,,,0,,scheduled
+2027-02-20,AK,Alaska,,,0,,scheduled
 2016-01-02,AL,Alabama,1,90,193,569,complete
 2016-01-09,AL,Alabama,1,170,170,569,complete
 2016-01-16,AL,Alabama,1,63,0,632,complete
@@ -1153,7 +1154,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,AL,Alabama,0,0,116,1737,recent
 2026-12-12,AL,Alabama,1,716,797,1656,recent
 2026-12-19,AL,Alabama,0,0,88,1568,recent
-2026-12-26,AL,Alabama,,,0,,scheduled
+2026-12-26,AL,Alabama,0,0,0,1568,recent
 2027-01-02,AL,Alabama,,,975,,scheduled
 2027-01-09,AL,Alabama,,,593,,scheduled
 2027-01-16,AL,Alabama,,,0,,scheduled
@@ -1161,6 +1162,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,AL,Alabama,,,0,,scheduled
 2027-02-06,AL,Alabama,,,0,,scheduled
 2027-02-13,AL,Alabama,,,0,,scheduled
+2027-02-20,AL,Alabama,,,0,,scheduled
 2016-01-02,AZ,Arizona,0,0,,,complete
 2016-01-09,AZ,Arizona,2,351,,,complete
 2016-01-16,AZ,Arizona,6,424,,,complete
@@ -1734,7 +1736,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,AZ,Arizona,2,76,,,recent
 2026-12-12,AZ,Arizona,0,0,,,recent
 2026-12-19,AZ,Arizona,1,106,,,recent
-2026-12-26,AZ,Arizona,,,,,scheduled
+2026-12-26,AZ,Arizona,0,0,,,recent
 2027-01-02,AZ,Arizona,,,,,scheduled
 2027-01-09,AZ,Arizona,,,,,scheduled
 2027-01-16,AZ,Arizona,,,,,scheduled
@@ -1742,6 +1744,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,AZ,Arizona,,,,,scheduled
 2027-02-06,AZ,Arizona,,,,,scheduled
 2027-02-13,AZ,Arizona,,,,,scheduled
+2027-02-20,AZ,Arizona,,,,,scheduled
 2016-01-02,CA,California,5,1207,1030,6981,complete
 2016-01-09,CA,California,8,506,994,9039,complete
 2016-01-16,CA,California,23,2809,669,9111,complete
@@ -2315,7 +2318,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,CA,California,38,2979,2842,13996,recent
 2026-12-12,CA,California,8,485,372,15325,recent
 2026-12-19,CA,California,6,144,3262,12457,recent
-2026-12-26,CA,California,,,524,,scheduled
+2026-12-26,CA,California,0,0,524,11993,recent
 2027-01-02,CA,California,,,3738,,scheduled
 2027-01-09,CA,California,,,2224,,scheduled
 2027-01-16,CA,California,,,1406,,scheduled
@@ -2323,6 +2326,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,CA,California,,,1104,,scheduled
 2027-02-06,CA,California,,,1545,,scheduled
 2027-02-13,CA,California,,,325,,scheduled
+2027-02-20,CA,California,,,60,,scheduled
 2016-01-02,CO,Colorado,0,0,0,0,complete
 2016-01-09,CO,Colorado,1,98,0,0,complete
 2016-01-16,CO,Colorado,2,143,0,0,complete
@@ -2896,7 +2900,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,CO,Colorado,2,4,3,317,recent
 2026-12-12,CO,Colorado,1,85,121,197,recent
 2026-12-19,CO,Colorado,0,0,0,282,recent
-2026-12-26,CO,Colorado,,,0,,scheduled
+2026-12-26,CO,Colorado,0,0,0,282,recent
 2027-01-02,CO,Colorado,,,181,,scheduled
 2027-01-09,CO,Colorado,,,0,,scheduled
 2027-01-16,CO,Colorado,,,15,,scheduled
@@ -2904,6 +2908,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,CO,Colorado,,,0,,scheduled
 2027-02-06,CO,Colorado,,,1,,scheduled
 2027-02-13,CO,Colorado,,,85,,scheduled
+2027-02-20,CO,Colorado,,,0,,scheduled
 2016-01-02,CT,Connecticut,2,316,169,47,complete
 2016-01-09,CT,Connecticut,1,104,0,47,complete
 2016-01-16,CT,Connecticut,2,198,0,47,complete
@@ -3477,7 +3482,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,CT,Connecticut,1,1,1,278,recent
 2026-12-12,CT,Connecticut,1,7,0,285,recent
 2026-12-19,CT,Connecticut,0,0,0,285,recent
-2026-12-26,CT,Connecticut,,,143,,scheduled
+2026-12-26,CT,Connecticut,0,0,143,142,recent
 2027-01-02,CT,Connecticut,,,66,,scheduled
 2027-01-09,CT,Connecticut,,,0,,scheduled
 2027-01-16,CT,Connecticut,,,0,,scheduled
@@ -3485,6 +3490,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,CT,Connecticut,,,69,,scheduled
 2027-02-06,CT,Connecticut,,,0,,scheduled
 2027-02-13,CT,Connecticut,,,0,,scheduled
+2027-02-20,CT,Connecticut,,,0,,scheduled
 2016-01-02,DC,Washington DC,0,0,0,0,complete
 2016-01-09,DC,Washington DC,0,0,0,0,complete
 2016-01-16,DC,Washington DC,1,67,0,0,complete
@@ -4058,7 +4064,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,DC,Washington DC,0,0,0,0,recent
 2026-12-12,DC,Washington DC,0,0,0,107,recent
 2026-12-19,DC,Washington DC,0,0,0,107,recent
-2026-12-26,DC,Washington DC,,,0,,scheduled
+2026-12-26,DC,Washington DC,0,0,0,107,recent
 2027-01-02,DC,Washington DC,,,0,,scheduled
 2027-01-09,DC,Washington DC,,,0,,scheduled
 2027-01-16,DC,Washington DC,,,0,,scheduled
@@ -4066,6 +4072,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,DC,Washington DC,,,0,,scheduled
 2027-02-06,DC,Washington DC,,,107,,scheduled
 2027-02-13,DC,Washington DC,,,0,,scheduled
+2027-02-20,DC,Washington DC,,,0,,scheduled
 2016-01-02,DE,Delaware,1,1700,,,complete
 2016-01-09,DE,Delaware,0,0,,,complete
 2016-01-16,DE,Delaware,0,0,,,complete
@@ -4639,7 +4646,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,DE,Delaware,0,0,,,recent
 2026-12-12,DE,Delaware,0,0,,,recent
 2026-12-19,DE,Delaware,0,0,,,recent
-2026-12-26,DE,Delaware,,,,,scheduled
+2026-12-26,DE,Delaware,0,0,,,recent
 2027-01-02,DE,Delaware,,,,,scheduled
 2027-01-09,DE,Delaware,,,,,scheduled
 2027-01-16,DE,Delaware,,,,,scheduled
@@ -4647,6 +4654,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,DE,Delaware,,,,,scheduled
 2027-02-06,DE,Delaware,,,,,scheduled
 2027-02-13,DE,Delaware,,,,,scheduled
+2027-02-20,DE,Delaware,,,,,scheduled
 2016-01-02,FL,Florida,0,0,437,1770,complete
 2016-01-09,FL,Florida,0,0,468,1302,complete
 2016-01-16,FL,Florida,7,679,0,1333,complete
@@ -5220,7 +5228,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,FL,Florida,3,647,586,926,recent
 2026-12-12,FL,Florida,0,0,456,726,recent
 2026-12-19,FL,Florida,1,8,55,671,recent
-2026-12-26,FL,Florida,,,0,,scheduled
+2026-12-26,FL,Florida,1,68,0,747,recent
 2027-01-02,FL,Florida,,,300,,scheduled
 2027-01-09,FL,Florida,,,35,,scheduled
 2027-01-16,FL,Florida,,,0,,scheduled
@@ -5228,6 +5236,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,FL,Florida,,,80,,scheduled
 2027-02-06,FL,Florida,,,256,,scheduled
 2027-02-13,FL,Florida,,,0,,scheduled
+2027-02-20,FL,Florida,,,76,,scheduled
 2016-01-02,GA,Georgia,0,0,222,0,complete
 2016-01-09,GA,Georgia,0,0,124,0,complete
 2016-01-16,GA,Georgia,0,0,0,0,complete
@@ -5801,7 +5810,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,GA,Georgia,1,391,496,562,recent
 2026-12-12,GA,Georgia,0,0,115,504,recent
 2026-12-19,GA,Georgia,1,1,0,504,recent
-2026-12-26,GA,Georgia,,,0,,scheduled
+2026-12-26,GA,Georgia,0,0,0,504,recent
 2027-01-02,GA,Georgia,,,159,,scheduled
 2027-01-09,GA,Georgia,,,66,,scheduled
 2027-01-16,GA,Georgia,,,0,,scheduled
@@ -5809,6 +5818,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,GA,Georgia,,,0,,scheduled
 2027-02-06,GA,Georgia,,,57,,scheduled
 2027-02-13,GA,Georgia,,,0,,scheduled
+2027-02-20,GA,Georgia,,,0,,scheduled
 2019-01-05,HI,Hawaii,0,0,,,complete
 2019-01-12,HI,Hawaii,0,0,,,complete
 2019-01-19,HI,Hawaii,1,0,,,complete
@@ -6225,7 +6235,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,HI,Hawaii,1,0,,,recent
 2026-12-12,HI,Hawaii,1,0,,,recent
 2026-12-19,HI,Hawaii,0,0,,,recent
-2026-12-26,HI,Hawaii,,,,,scheduled
+2026-12-26,HI,Hawaii,0,0,,,recent
 2027-01-02,HI,Hawaii,,,,,scheduled
 2027-01-09,HI,Hawaii,,,,,scheduled
 2027-01-16,HI,Hawaii,,,,,scheduled
@@ -6233,6 +6243,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,HI,Hawaii,,,,,scheduled
 2027-02-06,HI,Hawaii,,,,,scheduled
 2027-02-13,HI,Hawaii,,,,,scheduled
+2027-02-20,HI,Hawaii,,,,,scheduled
 2016-01-02,IA,Iowa,0,0,0,296,complete
 2016-01-09,IA,Iowa,1,58,0,354,complete
 2016-01-16,IA,Iowa,1,34,0,388,complete
@@ -6806,7 +6817,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,IA,Iowa,4,128,171,338,recent
 2026-12-12,IA,Iowa,0,0,2,336,recent
 2026-12-19,IA,Iowa,0,0,119,217,recent
-2026-12-26,IA,Iowa,,,86,,scheduled
+2026-12-26,IA,Iowa,0,0,86,131,recent
 2027-01-02,IA,Iowa,,,54,,scheduled
 2027-01-09,IA,Iowa,,,24,,scheduled
 2027-01-16,IA,Iowa,,,0,,scheduled
@@ -6814,6 +6825,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,IA,Iowa,,,53,,scheduled
 2027-02-06,IA,Iowa,,,0,,scheduled
 2027-02-13,IA,Iowa,,,0,,scheduled
+2027-02-20,IA,Iowa,,,0,,scheduled
 2016-01-02,ID,Idaho,0,0,148,67,complete
 2016-01-09,ID,Idaho,1,89,67,0,complete
 2016-01-16,ID,Idaho,0,0,0,89,complete
@@ -7387,7 +7399,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,ID,Idaho,0,0,0,49,recent
 2026-12-12,ID,Idaho,1,31,0,80,recent
 2026-12-19,ID,Idaho,0,0,49,31,recent
-2026-12-26,ID,Idaho,,,0,,scheduled
+2026-12-26,ID,Idaho,0,0,0,31,recent
 2027-01-02,ID,Idaho,,,0,,scheduled
 2027-01-09,ID,Idaho,,,0,,scheduled
 2027-01-16,ID,Idaho,,,0,,scheduled
@@ -7395,6 +7407,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,ID,Idaho,,,0,,scheduled
 2027-02-06,ID,Idaho,,,31,,scheduled
 2027-02-13,ID,Idaho,,,0,,scheduled
+2027-02-20,ID,Idaho,,,0,,scheduled
 2016-01-02,IL,Illinois,1,25,0,186,complete
 2016-01-09,IL,Illinois,3,267,186,0,complete
 2016-01-16,IL,Illinois,6,896,0,0,complete
@@ -7968,7 +7981,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,IL,Illinois,1,40,540,1703,recent
 2026-12-12,IL,Illinois,5,752,320,1489,recent
 2026-12-19,IL,Illinois,3,622,0,1847,recent
-2026-12-26,IL,Illinois,,,0,,scheduled
+2026-12-26,IL,Illinois,1,83,0,2194,recent
 2027-01-02,IL,Illinois,,,1235,,scheduled
 2027-01-09,IL,Illinois,,,0,,scheduled
 2027-01-16,IL,Illinois,,,65,,scheduled
@@ -7976,6 +7989,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,IL,Illinois,,,200,,scheduled
 2027-02-06,IL,Illinois,,,430,,scheduled
 2027-02-13,IL,Illinois,,,0,,scheduled
+2027-02-20,IL,Illinois,,,264,,scheduled
 2016-01-02,IN,Indiana,0,0,489,130,complete
 2016-01-09,IN,Indiana,0,0,130,0,complete
 2016-01-16,IN,Indiana,0,0,0,0,complete
@@ -8549,7 +8563,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,IN,Indiana,0,0,340,360,recent
 2026-12-12,IN,Indiana,0,0,0,360,recent
 2026-12-19,IN,Indiana,0,0,0,360,recent
-2026-12-26,IN,Indiana,,,0,,scheduled
+2026-12-26,IN,Indiana,0,0,0,360,recent
 2027-01-02,IN,Indiana,,,261,,scheduled
 2027-01-09,IN,Indiana,,,0,,scheduled
 2027-01-16,IN,Indiana,,,99,,scheduled
@@ -8557,6 +8571,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,IN,Indiana,,,0,,scheduled
 2027-02-06,IN,Indiana,,,0,,scheduled
 2027-02-13,IN,Indiana,,,0,,scheduled
+2027-02-20,IN,Indiana,,,0,,scheduled
 2016-01-02,KS,Kansas,2,168,0,,complete
 2016-01-09,KS,Kansas,0,0,0,,complete
 2016-01-16,KS,Kansas,8,393,0,,complete
@@ -9130,7 +9145,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,KS,Kansas,1,73,0,,recent
 2026-12-12,KS,Kansas,0,0,0,,recent
 2026-12-19,KS,Kansas,0,0,0,,recent
-2026-12-26,KS,Kansas,,,0,,scheduled
+2026-12-26,KS,Kansas,0,0,0,,recent
 2027-01-02,KS,Kansas,,,0,,scheduled
 2027-01-09,KS,Kansas,,,0,,scheduled
 2027-01-16,KS,Kansas,,,0,,scheduled
@@ -9138,6 +9153,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,KS,Kansas,,,0,,scheduled
 2027-02-06,KS,Kansas,,,0,,scheduled
 2027-02-13,KS,Kansas,,,0,,scheduled
+2027-02-20,KS,Kansas,,,0,,scheduled
 2016-01-02,KY,Kentucky,1,94,346,452,complete
 2016-01-09,KY,Kentucky,0,0,293,253,complete
 2016-01-16,KY,Kentucky,3,535,0,379,complete
@@ -9711,7 +9727,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,KY,Kentucky,1,69,0,1283,recent
 2026-12-12,KY,Kentucky,0,0,7,1276,recent
 2026-12-19,KY,Kentucky,1,84,10,1266,recent
-2026-12-26,KY,Kentucky,,,145,,scheduled
+2026-12-26,KY,Kentucky,0,0,145,1121,recent
 2027-01-02,KY,Kentucky,,,573,,scheduled
 2027-01-09,KY,Kentucky,,,0,,scheduled
 2027-01-16,KY,Kentucky,,,548,,scheduled
@@ -9719,6 +9735,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,KY,Kentucky,,,0,,scheduled
 2027-02-06,KY,Kentucky,,,0,,scheduled
 2027-02-13,KY,Kentucky,,,0,,scheduled
+2027-02-20,KY,Kentucky,,,0,,scheduled
 2016-01-02,LA,Louisiana,0,0,0,302,complete
 2016-01-09,LA,Louisiana,2,188,116,302,complete
 2016-01-16,LA,Louisiana,4,582,55,336,complete
@@ -10292,7 +10309,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,LA,Louisiana,0,0,0,724,recent
 2026-12-12,LA,Louisiana,0,0,28,696,recent
 2026-12-19,LA,Louisiana,0,0,0,696,recent
-2026-12-26,LA,Louisiana,,,0,,scheduled
+2026-12-26,LA,Louisiana,0,0,0,696,recent
 2027-01-02,LA,Louisiana,,,547,,scheduled
 2027-01-09,LA,Louisiana,,,149,,scheduled
 2027-01-16,LA,Louisiana,,,0,,scheduled
@@ -10300,6 +10317,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,LA,Louisiana,,,0,,scheduled
 2027-02-06,LA,Louisiana,,,0,,scheduled
 2027-02-13,LA,Louisiana,,,0,,scheduled
+2027-02-20,LA,Louisiana,,,0,,scheduled
 2021-01-02,MA,Massachusetts,0,0,0,0,complete
 2021-01-09,MA,Massachusetts,0,0,0,0,complete
 2021-01-16,MA,Massachusetts,0,0,0,0,complete
@@ -10612,7 +10630,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,MA,Massachusetts,1,2,2,333,recent
 2026-12-12,MA,Massachusetts,3,582,53,369,recent
 2026-12-19,MA,Massachusetts,1,53,62,802,recent
-2026-12-26,MA,Massachusetts,,,0,,scheduled
+2026-12-26,MA,Massachusetts,0,0,0,855,recent
 2027-01-02,MA,Massachusetts,,,218,,scheduled
 2027-01-09,MA,Massachusetts,,,0,,scheduled
 2027-01-16,MA,Massachusetts,,,0,,scheduled
@@ -10620,6 +10638,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,MA,Massachusetts,,,0,,scheduled
 2027-02-06,MA,Massachusetts,,,89,,scheduled
 2027-02-13,MA,Massachusetts,,,495,,scheduled
+2027-02-20,MA,Massachusetts,,,53,,scheduled
 2016-01-02,MD,Maryland,0,0,124,167,complete
 2016-01-09,MD,Maryland,3,186,0,267,complete
 2016-01-16,MD,Maryland,1,196,0,267,complete
@@ -11193,7 +11212,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,MD,Maryland,2,293,149,1852,recent
 2026-12-12,MD,Maryland,0,0,39,2135,recent
 2026-12-19,MD,Maryland,0,0,72,2063,recent
-2026-12-26,MD,Maryland,,,1206,,scheduled
+2026-12-26,MD,Maryland,1,25,1206,882,recent
 2027-01-02,MD,Maryland,,,155,,scheduled
 2027-01-09,MD,Maryland,,,160,,scheduled
 2027-01-16,MD,Maryland,,,183,,scheduled
@@ -11201,6 +11220,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,MD,Maryland,,,0,,scheduled
 2027-02-06,MD,Maryland,,,322,,scheduled
 2027-02-13,MD,Maryland,,,0,,scheduled
+2027-02-20,MD,Maryland,,,25,,scheduled
 2016-01-02,ME,Maine,0,0,,,complete
 2016-01-09,ME,Maine,0,0,,,complete
 2016-01-16,ME,Maine,0,0,,,complete
@@ -11774,7 +11794,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,ME,Maine,0,0,,,recent
 2026-12-12,ME,Maine,0,0,,,recent
 2026-12-19,ME,Maine,0,0,,,recent
-2026-12-26,ME,Maine,,,,,scheduled
+2026-12-26,ME,Maine,0,0,,,recent
 2027-01-02,ME,Maine,,,,,scheduled
 2027-01-09,ME,Maine,,,,,scheduled
 2027-01-16,ME,Maine,,,,,scheduled
@@ -11782,6 +11802,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,ME,Maine,,,,,scheduled
 2027-02-06,ME,Maine,,,,,scheduled
 2027-02-13,ME,Maine,,,,,scheduled
+2027-02-20,ME,Maine,,,,,scheduled
 2016-01-02,MI,Michigan,0,0,0,0,complete
 2016-01-09,MI,Michigan,1,305,0,0,complete
 2016-01-16,MI,Michigan,4,594,0,0,complete
@@ -12355,7 +12376,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,MI,Michigan,0,0,54,0,recent
 2026-12-12,MI,Michigan,0,0,0,0,recent
 2026-12-19,MI,Michigan,0,0,355,0,recent
-2026-12-26,MI,Michigan,,,0,,scheduled
+2026-12-26,MI,Michigan,0,0,0,0,recent
 2027-01-02,MI,Michigan,,,1106,,scheduled
 2027-01-09,MI,Michigan,,,11,,scheduled
 2027-01-16,MI,Michigan,,,350,,scheduled
@@ -12363,6 +12384,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,MI,Michigan,,,0,,scheduled
 2027-02-06,MI,Michigan,,,71,,scheduled
 2027-02-13,MI,Michigan,,,0,,scheduled
+2027-02-20,MI,Michigan,,,0,,scheduled
 2025-01-04,MN,Minnesota,0,0,0,0,complete
 2025-01-11,MN,Minnesota,1,0,0,0,complete
 2025-01-18,MN,Minnesota,1,55,55,0,complete
@@ -12466,7 +12488,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,MN,Minnesota,0,0,86,349,recent
 2026-12-12,MN,Minnesota,0,0,0,349,recent
 2026-12-19,MN,Minnesota,0,0,62,287,recent
-2026-12-26,MN,Minnesota,,,0,,scheduled
+2026-12-26,MN,Minnesota,0,0,0,287,recent
 2027-01-02,MN,Minnesota,,,287,,scheduled
 2027-01-09,MN,Minnesota,,,0,,scheduled
 2027-01-16,MN,Minnesota,,,0,,scheduled
@@ -12474,6 +12496,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,MN,Minnesota,,,0,,scheduled
 2027-02-06,MN,Minnesota,,,0,,scheduled
 2027-02-13,MN,Minnesota,,,0,,scheduled
+2027-02-20,MN,Minnesota,,,0,,scheduled
 2016-01-02,MO,Missouri,0,0,225,904,complete
 2016-01-09,MO,Missouri,2,833,0,904,complete
 2016-01-16,MO,Missouri,2,762,710,904,complete
@@ -13047,7 +13070,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,MO,Missouri,0,0,161,612,recent
 2026-12-12,MO,Missouri,2,5,0,1139,recent
 2026-12-19,MO,Missouri,0,0,0,1139,recent
-2026-12-26,MO,Missouri,,,0,,scheduled
+2026-12-26,MO,Missouri,0,0,0,1139,recent
 2027-01-02,MO,Missouri,,,122,,scheduled
 2027-01-09,MO,Missouri,,,51,,scheduled
 2027-01-16,MO,Missouri,,,442,,scheduled
@@ -13055,6 +13078,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,MO,Missouri,,,0,,scheduled
 2027-02-06,MO,Missouri,,,524,,scheduled
 2027-02-13,MO,Missouri,,,0,,scheduled
+2027-02-20,MO,Missouri,,,0,,scheduled
 2020-01-04,MS,Mississippi,0,0,0,0,complete
 2020-01-11,MS,Mississippi,0,0,0,0,complete
 2020-01-18,MS,Mississippi,0,0,0,0,complete
@@ -13419,7 +13443,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,MS,Mississippi,0,0,0,0,recent
 2026-12-12,MS,Mississippi,0,0,0,0,recent
 2026-12-19,MS,Mississippi,0,0,0,0,recent
-2026-12-26,MS,Mississippi,,,0,,scheduled
+2026-12-26,MS,Mississippi,0,0,0,0,recent
 2027-01-02,MS,Mississippi,,,0,,scheduled
 2027-01-09,MS,Mississippi,,,0,,scheduled
 2027-01-16,MS,Mississippi,,,0,,scheduled
@@ -13427,6 +13451,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,MS,Mississippi,,,0,,scheduled
 2027-02-06,MS,Mississippi,,,0,,scheduled
 2027-02-13,MS,Mississippi,,,0,,scheduled
+2027-02-20,MS,Mississippi,,,0,,scheduled
 2016-01-02,MT,Montana,0,0,341,0,complete
 2016-01-09,MT,Montana,1,50,0,0,complete
 2016-01-16,MT,Montana,0,0,0,0,complete
@@ -14000,7 +14025,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,MT,Montana,0,0,0,9,recent
 2026-12-12,MT,Montana,0,0,0,9,recent
 2026-12-19,MT,Montana,0,0,0,9,recent
-2026-12-26,MT,Montana,,,0,,scheduled
+2026-12-26,MT,Montana,0,0,0,9,recent
 2027-01-02,MT,Montana,,,0,,scheduled
 2027-01-09,MT,Montana,,,9,,scheduled
 2027-01-16,MT,Montana,,,0,,scheduled
@@ -14008,6 +14033,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,MT,Montana,,,0,,scheduled
 2027-02-06,MT,Montana,,,0,,scheduled
 2027-02-13,MT,Montana,,,0,,scheduled
+2027-02-20,MT,Montana,,,0,,scheduled
 2025-01-04,NC,North Carolina,0,0,0,0,complete
 2025-01-11,NC,North Carolina,1,120,0,0,complete
 2025-01-18,NC,North Carolina,2,144,0,68,complete
@@ -14111,7 +14137,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,NC,North Carolina,1,60,4,1166,recent
 2026-12-12,NC,North Carolina,1,536,0,1299,recent
 2026-12-19,NC,North Carolina,2,353,93,1742,recent
-2026-12-26,NC,North Carolina,,,96,,scheduled
+2026-12-26,NC,North Carolina,1,19,96,1665,recent
 2027-01-02,NC,North Carolina,,,917,,scheduled
 2027-01-09,NC,North Carolina,,,0,,scheduled
 2027-01-16,NC,North Carolina,,,0,,scheduled
@@ -14119,6 +14145,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,NC,North Carolina,,,60,,scheduled
 2027-02-06,NC,North Carolina,,,133,,scheduled
 2027-02-13,NC,North Carolina,,,536,,scheduled
+2027-02-20,NC,North Carolina,,,19,,scheduled
 2016-01-02,ND,North Dakota,0,0,155,0,complete
 2016-01-09,ND,North Dakota,1,95,0,0,complete
 2016-01-16,ND,North Dakota,0,0,0,95,complete
@@ -14692,7 +14719,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,ND,North Dakota,0,0,0,0,recent
 2026-12-12,ND,North Dakota,0,0,0,0,recent
 2026-12-19,ND,North Dakota,0,0,0,0,recent
-2026-12-26,ND,North Dakota,,,0,,scheduled
+2026-12-26,ND,North Dakota,0,0,0,0,recent
 2027-01-02,ND,North Dakota,,,0,,scheduled
 2027-01-09,ND,North Dakota,,,0,,scheduled
 2027-01-16,ND,North Dakota,,,0,,scheduled
@@ -14700,6 +14727,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,ND,North Dakota,,,0,,scheduled
 2027-02-06,ND,North Dakota,,,0,,scheduled
 2027-02-13,ND,North Dakota,,,0,,scheduled
+2027-02-20,ND,North Dakota,,,0,,scheduled
 2016-01-02,NE,Nebraska,10,857,,,complete
 2016-01-09,NE,Nebraska,2,0,,,complete
 2016-01-16,NE,Nebraska,1,7,,,complete
@@ -15273,7 +15301,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,NE,Nebraska,1,6,,,recent
 2026-12-12,NE,Nebraska,0,0,,,recent
 2026-12-19,NE,Nebraska,0,0,,,recent
-2026-12-26,NE,Nebraska,,,,,scheduled
+2026-12-26,NE,Nebraska,0,0,,,recent
 2027-01-02,NE,Nebraska,,,,,scheduled
 2027-01-09,NE,Nebraska,,,,,scheduled
 2027-01-16,NE,Nebraska,,,,,scheduled
@@ -15281,6 +15309,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,NE,Nebraska,,,,,scheduled
 2027-02-06,NE,Nebraska,,,,,scheduled
 2027-02-13,NE,Nebraska,,,,,scheduled
+2027-02-20,NE,Nebraska,,,,,scheduled
 2016-01-02,NJ,New Jersey,,,837,,complete
 2016-01-09,NJ,New Jersey,,,450,,complete
 2016-01-16,NJ,New Jersey,,,92,,complete
@@ -15854,7 +15883,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,NJ,New Jersey,,,0,,recent
 2026-12-12,NJ,New Jersey,,,111,,recent
 2026-12-19,NJ,New Jersey,,,691,,recent
-2026-12-26,NJ,New Jersey,,,91,,scheduled
+2026-12-26,NJ,New Jersey,,,91,,recent
 2027-01-02,NJ,New Jersey,,,660,,scheduled
 2027-01-09,NJ,New Jersey,,,156,,scheduled
 2027-01-16,NJ,New Jersey,,,0,,scheduled
@@ -15862,6 +15891,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,NJ,New Jersey,,,119,,scheduled
 2027-02-06,NJ,New Jersey,,,937,,scheduled
 2027-02-13,NJ,New Jersey,,,0,,scheduled
+2027-02-20,NJ,New Jersey,,,480,,scheduled
 2016-01-02,NM,New Mexico,0,0,0,0,complete
 2016-01-09,NM,New Mexico,0,0,0,0,complete
 2016-01-16,NM,New Mexico,0,0,0,0,complete
@@ -16435,7 +16465,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,NM,New Mexico,0,0,0,0,recent
 2026-12-12,NM,New Mexico,0,0,0,0,recent
 2026-12-19,NM,New Mexico,0,0,0,0,recent
-2026-12-26,NM,New Mexico,,,0,,scheduled
+2026-12-26,NM,New Mexico,0,0,0,0,recent
 2027-01-02,NM,New Mexico,,,0,,scheduled
 2027-01-09,NM,New Mexico,,,0,,scheduled
 2027-01-16,NM,New Mexico,,,0,,scheduled
@@ -16443,6 +16473,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,NM,New Mexico,,,0,,scheduled
 2027-02-06,NM,New Mexico,,,0,,scheduled
 2027-02-13,NM,New Mexico,,,0,,scheduled
+2027-02-20,NM,New Mexico,,,0,,scheduled
 2025-01-04,NV,Nevada,0,0,0,0,complete
 2025-01-11,NV,Nevada,0,0,0,0,complete
 2025-01-18,NV,Nevada,0,0,0,0,complete
@@ -16546,7 +16577,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,NV,Nevada,0,0,388,2,recent
 2026-12-12,NV,Nevada,0,0,0,2,recent
 2026-12-19,NV,Nevada,0,0,0,2,recent
-2026-12-26,NV,Nevada,,,0,,scheduled
+2026-12-26,NV,Nevada,0,0,0,2,recent
 2027-01-02,NV,Nevada,,,2,,scheduled
 2027-01-09,NV,Nevada,,,0,,scheduled
 2027-01-16,NV,Nevada,,,0,,scheduled
@@ -16554,6 +16585,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,NV,Nevada,,,0,,scheduled
 2027-02-06,NV,Nevada,,,0,,scheduled
 2027-02-13,NV,Nevada,,,0,,scheduled
+2027-02-20,NV,Nevada,,,0,,scheduled
 2016-01-02,NY,New York,0,0,0,0,complete
 2016-01-09,NY,New York,10,915,39,0,complete
 2016-01-16,NY,New York,10,1370,56,11,complete
@@ -17127,7 +17159,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,NY,New York,3,156,75,1610,recent
 2026-12-12,NY,New York,0,0,92,2406,recent
 2026-12-19,NY,New York,0,0,0,2406,recent
-2026-12-26,NY,New York,,,788,,scheduled
+2026-12-26,NY,New York,0,0,788,1618,recent
 2027-01-02,NY,New York,,,386,,scheduled
 2027-01-09,NY,New York,,,38,,scheduled
 2027-01-16,NY,New York,,,0,,scheduled
@@ -17135,6 +17167,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,NY,New York,,,91,,scheduled
 2027-02-06,NY,New York,,,888,,scheduled
 2027-02-13,NY,New York,,,0,,scheduled
+2027-02-20,NY,New York,,,0,,scheduled
 2016-01-02,OH,Ohio,1,85,227,837,complete
 2016-01-09,OH,Ohio,1,315,253,746,complete
 2016-01-16,OH,Ohio,7,1070,442,861,complete
@@ -17708,7 +17741,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,OH,Ohio,2,1,257,859,recent
 2026-12-12,OH,Ohio,1,6,131,734,recent
 2026-12-19,OH,Ohio,0,0,0,734,recent
-2026-12-26,OH,Ohio,,,4,,scheduled
+2026-12-26,OH,Ohio,1,150,4,880,recent
 2027-01-02,OH,Ohio,,,275,,scheduled
 2027-01-09,OH,Ohio,,,449,,scheduled
 2027-01-16,OH,Ohio,,,150,,scheduled
@@ -17716,6 +17749,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,OH,Ohio,,,0,,scheduled
 2027-02-06,OH,Ohio,,,6,,scheduled
 2027-02-13,OH,Ohio,,,0,,scheduled
+2027-02-20,OH,Ohio,,,0,,scheduled
 2016-01-02,OK,Oklahoma,0,0,,,complete
 2016-01-09,OK,Oklahoma,3,106,,,complete
 2016-01-16,OK,Oklahoma,3,306,,,complete
@@ -18289,7 +18323,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,OK,Oklahoma,1,0,,,recent
 2026-12-12,OK,Oklahoma,0,0,,,recent
 2026-12-19,OK,Oklahoma,0,0,,,recent
-2026-12-26,OK,Oklahoma,,,,,scheduled
+2026-12-26,OK,Oklahoma,0,0,,,recent
 2027-01-02,OK,Oklahoma,,,,,scheduled
 2027-01-09,OK,Oklahoma,,,,,scheduled
 2027-01-16,OK,Oklahoma,,,,,scheduled
@@ -18297,6 +18331,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,OK,Oklahoma,,,,,scheduled
 2027-02-06,OK,Oklahoma,,,,,scheduled
 2027-02-13,OK,Oklahoma,,,,,scheduled
+2027-02-20,OK,Oklahoma,,,,,scheduled
 2016-01-02,OR,Oregon,2,83,229,48,complete
 2016-01-09,OR,Oregon,0,0,9,113,complete
 2016-01-16,OR,Oregon,0,0,0,113,complete
@@ -18870,7 +18905,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,OR,Oregon,3,437,21,425,recent
 2026-12-12,OR,Oregon,1,53,170,612,recent
 2026-12-19,OR,Oregon,0,0,0,665,recent
-2026-12-26,OR,Oregon,,,0,,scheduled
+2026-12-26,OR,Oregon,0,0,0,665,recent
 2027-01-02,OR,Oregon,,,175,,scheduled
 2027-01-09,OR,Oregon,,,0,,scheduled
 2027-01-16,OR,Oregon,,,0,,scheduled
@@ -18878,6 +18913,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,OR,Oregon,,,80,,scheduled
 2027-02-06,OR,Oregon,,,357,,scheduled
 2027-02-13,OR,Oregon,,,53,,scheduled
+2027-02-20,OR,Oregon,,,0,,scheduled
 2023-01-07,PA,Pennsylvania,,,0,,complete
 2023-01-14,PA,Pennsylvania,,,178,,complete
 2023-01-21,PA,Pennsylvania,,,0,,complete
@@ -19085,7 +19121,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,PA,Pennsylvania,,,271,,recent
 2026-12-12,PA,Pennsylvania,,,18,,recent
 2026-12-19,PA,Pennsylvania,,,67,,recent
-2026-12-26,PA,Pennsylvania,,,48,,scheduled
+2026-12-26,PA,Pennsylvania,,,48,,recent
 2027-01-02,PA,Pennsylvania,,,916,,scheduled
 2027-01-09,PA,Pennsylvania,,,0,,scheduled
 2027-01-16,PA,Pennsylvania,,,0,,scheduled
@@ -19093,6 +19129,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,PA,Pennsylvania,,,35,,scheduled
 2027-02-06,PA,Pennsylvania,,,138,,scheduled
 2027-02-13,PA,Pennsylvania,,,0,,scheduled
+2027-02-20,PA,Pennsylvania,,,130,,scheduled
 2016-01-02,RI,Rhode Island,0,0,0,241,complete
 2016-01-09,RI,Rhode Island,0,0,241,0,complete
 2016-01-16,RI,Rhode Island,1,131,0,131,complete
@@ -19666,7 +19703,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,RI,Rhode Island,0,0,0,590,recent
 2026-12-12,RI,Rhode Island,0,0,0,590,recent
 2026-12-19,RI,Rhode Island,0,0,0,590,recent
-2026-12-26,RI,Rhode Island,,,587,,scheduled
+2026-12-26,RI,Rhode Island,0,0,587,3,recent
 2027-01-02,RI,Rhode Island,,,3,,scheduled
 2027-01-09,RI,Rhode Island,,,0,,scheduled
 2027-01-16,RI,Rhode Island,,,0,,scheduled
@@ -19674,6 +19711,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,RI,Rhode Island,,,0,,scheduled
 2027-02-06,RI,Rhode Island,,,0,,scheduled
 2027-02-13,RI,Rhode Island,,,0,,scheduled
+2027-02-20,RI,Rhode Island,,,0,,scheduled
 2016-01-02,SC,South Carolina,,,150,,complete
 2016-01-09,SC,South Carolina,,,0,,complete
 2016-01-16,SC,South Carolina,,,178,,complete
@@ -20247,7 +20285,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,SC,South Carolina,,,7,,recent
 2026-12-12,SC,South Carolina,,,0,,recent
 2026-12-19,SC,South Carolina,,,68,,recent
-2026-12-26,SC,South Carolina,,,10,,scheduled
+2026-12-26,SC,South Carolina,,,10,,recent
 2027-01-02,SC,South Carolina,,,19,,scheduled
 2027-01-09,SC,South Carolina,,,0,,scheduled
 2027-01-16,SC,South Carolina,,,0,,scheduled
@@ -20255,6 +20293,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,SC,South Carolina,,,0,,scheduled
 2027-02-06,SC,South Carolina,,,0,,scheduled
 2027-02-13,SC,South Carolina,,,49,,scheduled
+2027-02-20,SC,South Carolina,,,0,,scheduled
 2016-01-02,SD,South Dakota,0,0,,,complete
 2016-01-09,SD,South Dakota,0,0,,,complete
 2016-01-16,SD,South Dakota,0,0,,,complete
@@ -20828,7 +20867,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,SD,South Dakota,0,0,,,recent
 2026-12-12,SD,South Dakota,0,0,,,recent
 2026-12-19,SD,South Dakota,0,0,,,recent
-2026-12-26,SD,South Dakota,,,,,scheduled
+2026-12-26,SD,South Dakota,0,0,,,recent
 2027-01-02,SD,South Dakota,,,,,scheduled
 2027-01-09,SD,South Dakota,,,,,scheduled
 2027-01-16,SD,South Dakota,,,,,scheduled
@@ -20836,6 +20875,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,SD,South Dakota,,,,,scheduled
 2027-02-06,SD,South Dakota,,,,,scheduled
 2027-02-13,SD,South Dakota,,,,,scheduled
+2027-02-20,SD,South Dakota,,,,,scheduled
 2016-01-02,TN,Tennessee,1,10,670,172,complete
 2016-01-09,TN,Tennessee,1,25,65,172,complete
 2016-01-16,TN,Tennessee,4,407,0,172,complete
@@ -21409,7 +21449,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,TN,Tennessee,1,177,0,354,recent
 2026-12-12,TN,Tennessee,3,338,177,446,recent
 2026-12-19,TN,Tennessee,2,146,114,476,recent
-2026-12-26,TN,Tennessee,,,0,,scheduled
+2026-12-26,TN,Tennessee,0,0,0,547,recent
 2027-01-02,TN,Tennessee,,,315,,scheduled
 2027-01-09,TN,Tennessee,,,0,,scheduled
 2027-01-16,TN,Tennessee,,,0,,scheduled
@@ -21417,6 +21457,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,TN,Tennessee,,,0,,scheduled
 2027-02-06,TN,Tennessee,,,92,,scheduled
 2027-02-13,TN,Tennessee,,,69,,scheduled
+2027-02-20,TN,Tennessee,,,71,,scheduled
 2016-01-02,TX,Texas,1,50,658,2044,complete
 2016-01-09,TX,Texas,1,92,0,2116,complete
 2016-01-16,TX,Texas,15,2592,557,2086,complete
@@ -21990,7 +22031,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,TX,Texas,1,27,364,1094,recent
 2026-12-12,TX,Texas,4,737,552,1117,recent
 2026-12-19,TX,Texas,0,0,0,1314,recent
-2026-12-26,TX,Texas,,,0,,scheduled
+2026-12-26,TX,Texas,0,0,0,1465,recent
 2027-01-02,TX,Texas,,,500,,scheduled
 2027-01-09,TX,Texas,,,18,,scheduled
 2027-01-16,TX,Texas,,,380,,scheduled
@@ -21998,6 +22039,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,TX,Texas,,,170,,scheduled
 2027-02-06,TX,Texas,,,49,,scheduled
 2027-02-13,TX,Texas,,,197,,scheduled
+2027-02-20,TX,Texas,,,151,,scheduled
 2016-01-02,UT,Utah,0,0,0,,complete
 2016-01-09,UT,Utah,0,0,0,,complete
 2016-01-16,UT,Utah,0,0,0,,complete
@@ -22571,7 +22613,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,UT,Utah,0,0,0,,recent
 2026-12-12,UT,Utah,0,0,0,,recent
 2026-12-19,UT,Utah,0,0,0,,recent
-2026-12-26,UT,Utah,,,0,,scheduled
+2026-12-26,UT,Utah,0,0,0,,recent
 2027-01-02,UT,Utah,,,0,,scheduled
 2027-01-09,UT,Utah,,,0,,scheduled
 2027-01-16,UT,Utah,,,0,,scheduled
@@ -22579,6 +22621,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,UT,Utah,,,0,,scheduled
 2027-02-06,UT,Utah,,,0,,scheduled
 2027-02-13,UT,Utah,,,0,,scheduled
+2027-02-20,UT,Utah,,,0,,scheduled
 2016-01-02,VA,Virginia,1,95,351,1311,complete
 2016-01-09,VA,Virginia,7,949,140,1865,complete
 2016-01-16,VA,Virginia,1,500,146,1804,complete
@@ -23152,7 +23195,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,VA,Virginia,3,102,299,1439,recent
 2026-12-12,VA,Virginia,3,305,82,1418,recent
 2026-12-19,VA,Virginia,2,82,65,1444,recent
-2026-12-26,VA,Virginia,,,168,,scheduled
+2026-12-26,VA,Virginia,0,0,168,1359,recent
 2027-01-02,VA,Virginia,,,603,,scheduled
 2027-01-09,VA,Virginia,,,146,,scheduled
 2027-01-16,VA,Virginia,,,0,,scheduled
@@ -23160,6 +23203,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,VA,Virginia,,,436,,scheduled
 2027-02-06,VA,Virginia,,,0,,scheduled
 2027-02-13,VA,Virginia,,,91,,scheduled
+2027-02-20,VA,Virginia,,,83,,scheduled
 2016-01-02,VT,Vermont,0,0,,,complete
 2016-01-09,VT,Vermont,0,0,,,complete
 2016-01-16,VT,Vermont,1,6,,,complete
@@ -23733,7 +23777,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,VT,Vermont,0,0,,,recent
 2026-12-12,VT,Vermont,0,0,,,recent
 2026-12-19,VT,Vermont,0,0,,,recent
-2026-12-26,VT,Vermont,,,,,scheduled
+2026-12-26,VT,Vermont,0,0,,,recent
 2027-01-02,VT,Vermont,,,,,scheduled
 2027-01-09,VT,Vermont,,,,,scheduled
 2027-01-16,VT,Vermont,,,,,scheduled
@@ -23741,6 +23785,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,VT,Vermont,,,,,scheduled
 2027-02-06,VT,Vermont,,,,,scheduled
 2027-02-13,VT,Vermont,,,,,scheduled
+2027-02-20,VT,Vermont,,,,,scheduled
 2016-01-02,WA,Washington,0,0,78,1244,complete
 2016-01-09,WA,Washington,2,181,415,829,complete
 2016-01-16,WA,Washington,0,0,0,916,complete
@@ -24314,7 +24359,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,WA,Washington,2,201,1664,1554,recent
 2026-12-12,WA,Washington,5,1137,95,2715,recent
 2026-12-19,WA,Washington,2,187,407,2626,recent
-2026-12-26,WA,Washington,,,83,,scheduled
+2026-12-26,WA,Washington,0,0,83,2543,recent
 2027-01-02,WA,Washington,,,539,,scheduled
 2027-01-09,WA,Washington,,,91,,scheduled
 2027-01-16,WA,Washington,,,0,,scheduled
@@ -24322,6 +24367,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,WA,Washington,,,423,,scheduled
 2027-02-06,WA,Washington,,,421,,scheduled
 2027-02-13,WA,Washington,,,131,,scheduled
+2027-02-20,WA,Washington,,,0,,scheduled
 2016-01-02,WI,Wisconsin,0,0,0,0,complete
 2016-01-09,WI,Wisconsin,1,141,0,141,complete
 2016-01-16,WI,Wisconsin,2,79,0,141,complete
@@ -24895,7 +24941,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,WI,Wisconsin,1,2,126,483,recent
 2026-12-12,WI,Wisconsin,2,225,70,442,recent
 2026-12-19,WI,Wisconsin,0,0,68,570,recent
-2026-12-26,WI,Wisconsin,,,0,,scheduled
+2026-12-26,WI,Wisconsin,1,56,0,626,recent
 2027-01-02,WI,Wisconsin,,,332,,scheduled
 2027-01-09,WI,Wisconsin,,,42,,scheduled
 2027-01-16,WI,Wisconsin,,,0,,scheduled
@@ -24903,6 +24949,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,WI,Wisconsin,,,0,,scheduled
 2027-02-06,WI,Wisconsin,,,0,,scheduled
 2027-02-13,WI,Wisconsin,,,196,,scheduled
+2027-02-20,WI,Wisconsin,,,56,,scheduled
 2025-01-04,WV,West Virginia,0,0,0,0,complete
 2025-01-11,WV,West Virginia,0,0,0,0,complete
 2025-01-18,WV,West Virginia,0,0,0,0,complete
@@ -25006,7 +25053,7 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2026-12-05,WV,West Virginia,2,96,109,96,recent
 2026-12-12,WV,West Virginia,0,0,0,96,recent
 2026-12-19,WV,West Virginia,1,271,0,367,recent
-2026-12-26,WV,West Virginia,,,0,,scheduled
+2026-12-26,WV,West Virginia,0,0,0,367,recent
 2027-01-02,WV,West Virginia,,,0,,scheduled
 2027-01-09,WV,West Virginia,,,0,,scheduled
 2027-01-16,WV,West Virginia,,,0,,scheduled
@@ -25014,3 +25061,4 @@ week_ending,area,area_name,notices_filed,workers_in_notices_filed,workers_whose_
 2027-01-30,WV,West Virginia,,,96,,scheduled
 2027-02-06,WV,West Virginia,,,0,,scheduled
 2027-02-13,WV,West Virginia,,,271,,scheduled
+2027-02-20,WV,West Virginia,,,0,,scheduled
