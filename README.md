@@ -9,7 +9,7 @@ For affected workers · [60-day WARN & Severance Checker](https://ailayoffs.org/
 
 [![AI Layoffs MCP connector](https://glama.ai/mcp/connectors/org.ailayoffs/ai-layoffs/badges/score.svg)](https://glama.ai/mcp/connectors/org.ailayoffs/ai-layoffs)
 
-Daily normalized **US WARN Act layoff and facility closure filings** across **44 states and Washington DC** (more than 9,000 notices covering 766,000 workers at 4,900+ listed and private employers since January 2025, each counted once however often its state lists it), **7,000+ stock-ticker-keyed US WARN filings since 2019**, and the primary-source-cited **AI Layoffs Register**.
+Daily normalized **US WARN Act layoff and facility closure filings** across **47 states and Washington DC** (more than 9,000 notices covering 766,000 workers at 4,900+ listed and private employers since January 2025, each counted once however often its state lists it), **7,000+ stock-ticker-keyed US WARN filings since 2019**, and the [AI Layoffs Register](https://ailayoffs.org/api/register.csv), with a source for each record.
 
 ## Python, R & Stata SDK (`pip install ailayoffs`)
 
@@ -54,7 +54,7 @@ US-listed companies filed **2,274 layoff and closing reports** with the SEC (For
 
 ## Newsrooms, HR, Recruiting & Analyst Quick Links (January 2027 Wave)
 
-- **Newsrooms, HR & Recruiting Guide:** [`NEWSROOMS_HR_GUIDE.md`](./NEWSROOMS_HR_GUIDE.md) (free republication policy, 48-state RSS/Atom feeds, all-states OPML bundle at `https://ailayoffs.org/warn-notices/feeds.opml`, zero-script embed at `https://ailayoffs.org/embed/warn-2027`, and live wave brief at `https://ailayoffs.org/api/briefs/2027-warn-wave`).
+- **Newsrooms, HR & Recruiting Guide:** [`NEWSROOMS_HR_GUIDE.md`](./NEWSROOMS_HR_GUIDE.md) (free republication policy, state RSS/Atom feeds, all-states OPML bundle at `https://ailayoffs.org/warn-notices/feeds.opml`, zero-script embed at `https://ailayoffs.org/embed/warn-2027`, and live wave brief at `https://ailayoffs.org/api/briefs/2027-warn-wave`).
 - **Stdlib Python Starter (RSS + Sector Explorer + Keyed API):** [`examples/jan2027_warn_rss_and_api.py`](./examples/jan2027_warn_rss_and_api.py)
 - **Instant Free 30-Day API & Keyed MCP Key (no card):** `POST https://ailayoffs.org/api/v1/keys` or https://ailayoffs.org/data/key
 - **Self-Serve Production Data Pass ($99/mo Individual · $249/mo 5-Seat Team on Stripe):** https://ailayoffs.org/pricing#pro-plans
@@ -146,7 +146,7 @@ JSON or CSV, newest first, from 44 states and Washington DC. Each notice has a s
 - **In JavaScript:** `npm install warn-notices-api` ([package](https://www.npmjs.com/package/warn-notices-api), [source](packages/warn-notices-api)).
 - **Price:** the key is free for 30 days, no card. After that the notices call costs $29 a month, and $99 a month adds a year of history, the job titles being cut and the official to contact.
 - **Get a key and read the fields:** https://ailayoffs.org/data/warn-notices-api
-- **How it compares** with WARN Index (free), LaborCurrent, API Ninjas, Quiver Quantitative and WARN Database, with a test on every notice dated December 2026: https://dev.to/ailayoffs/warn-notice-apis-compared-six-services-their-prices-and-a-december-2026-test-48je
+- [Compare the notice sources and their prices](https://ailayoffs.org/data/compare?utm_source=github&utm_medium=readme).
 
 ## A key by one command
 
@@ -208,11 +208,11 @@ Paste it in the first cell of an empty sheet. The columns are the start date, em
 =QUERY(IMPORTDATA("https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/upcoming-us-layoffs.csv"), "select * where Col4 = 'Texas' order by Col5 desc", 1)
 ```
 
-How to use it for recruiting, and who else has such a list: https://dev.to/ailayoffs/where-to-get-a-list-of-companies-about-to-lay-people-off-as-a-spreadsheet-january-2027-4mn1
+[How to use the list for recruiting](https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=readme).
 
 ## US plants, warehouses and stores that are closing
 
-The sites whose WARN notice says they close for good, each marked as a factory, a warehouse, a store, an office or another kind of site. The file is renewed every week.
+These notices identify a site closure. The file excludes closures marked temporary, but some notices leave the duration open. The date is when layoffs are scheduled to start. A site may close later. We classify sites as factories, warehouses, stores, offices or other sites and refresh the list weekly.
 
 ```
 =IMPORTDATA("https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-closing-sites.csv")
@@ -232,7 +232,7 @@ Each page shows the largest ones and sends the whole list as a spreadsheet to a 
 
 ## Links
 
-- **Website & Live Q1 2027 Schedule:** https://ailayoffs.org/upcoming-layoffs
+- **Rolling US layoff schedule:** https://ailayoffs.org/upcoming-layoffs
 - **Layoffs in January 2027 (every scheduled WARN notice, by day):** https://ailayoffs.org/layoffs/january-2027
 - **Free snapshot of the next 90 days (462 notices, 42,978 people, as of December 28, 2026, CSV):** [Kaggle](https://www.kaggle.com/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices) | [Hugging Face](https://huggingface.co/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices)
 - **2027 WARN Data & API Comparison:** https://ailayoffs.org/data/compare
@@ -254,7 +254,13 @@ Built for recruiting agencies, executive search firms, and outplacement provider
 
 ## Layoffs already scheduled for January 2027
 
-As of 22 December 2026, US employers had filed WARN notices for **170 layoffs and closures that take effect in January 2027: 16,659 jobs at 141 employers in 26 states** (the most in California, then Washington and Alabama). The largest: Boeing (835 jobs in Washington, January 22), Ojai Valley Inn (751, California, closure, January 4) and BEST Crowd Management (716, Alabama, closure, January 2). February 2027 had 89 notices (8,993 jobs) on file. The live list, updated the day after a state posts a new notice: https://ailayoffs.org/layoffs/january-2027
+The [December 26 comparison file](data/january_2027_employers.csv) lists 178 notices for January, with 17,183 stated jobs. It added 19 notices since December 19 and merged one duplicate. Some added notices had been filed earlier. Use the [current January calendar](https://ailayoffs.org/layoffs/january-2027?utm_source=github&utm_medium=readme) for later changes.
+
+## AI Layoffs Register
+
+[Download the December 28 register](data/ai-layoffs-register.csv) or [get the current CSV](https://ailayoffs.org/api/register.csv). The snapshot contains 424 cut records and 41 workforce statements. Select `Kind = cut`, then use `What the employer said` to distinguish the 26 cuts explicitly linked to AI and the 267 citing AI among several reasons. Check `Execution` before describing a cut as completed.
+
+[Field definitions](https://ailayoffs.org/data/dictionary?utm_source=github&utm_medium=readme) · [Register methodology](https://ailayoffs.org/methodology?utm_source=github&utm_medium=readme)
 
 ## Quickstart (Keyless, Zero Signup)
 
@@ -267,7 +273,7 @@ npx @ailayoffs/warn-cli index
 # Search US WARN notices by employer, state, or city (JSON)
 npx @ailayoffs/warn-cli search "california"
 
-# Download the source-cited AI Layoffs Register CSV (CC BY 4.0)
+# Download the source-cited AI Layoffs Register CSV (credit the index and the sources)
 npx @ailayoffs/warn-cli register > ai-layoffs-register.csv
 ```
 
@@ -305,7 +311,7 @@ export AILAYOFFS_API_KEY="your_data_pass_key"
 # 1. All California & New York filings affecting 50+ workers
 curl -H "Authorization: Bearer $AILAYOFFS_API_KEY"   "https://ailayoffs.org/api/licensed/warn-notices.csv?state=CA,NY&min_jobs=50"   -o warn-ca-ny.csv
 
-# 2. Upcoming permanent facility closures only (Q1 2027 restructuring wave)
+# 2. Upcoming closure notices, which can include temporary closures
 curl -H "Authorization: Bearer $AILAYOFFS_API_KEY"   "https://ailayoffs.org/api/licensed/warn-notices.csv?closure=true&upcoming=true"   -o warn-upcoming-closures.csv
 
 # 3. Full 2019+ stock-ticker-keyed WARN file for quantitative event studies
@@ -348,7 +354,7 @@ claude mcp add --transport http ai-layoffs https://ailayoffs.org/mcp
 
 ## License
 
-Open register endpoints (`/api/index`, `/api/register.csv`) are licensed under **CC BY 4.0** (https://ailayoffs.org/license). Code examples in this repository are MIT licensed.
+For the open register endpoints (`/api/index`, `/api/register.csv`), [credit the AI Layoffs Index and each underlying source](https://ailayoffs.org/license). Include the as-of date and methodology version when citing the index. Code examples in this repository are MIT licensed.
 
 ## Live Interactive Explorer, Permanent DOIs & Official MCP Registry
 
@@ -364,14 +370,13 @@ Open register endpoints (`/api/index`, `/api/register.csv`) are licensed under *
 
 - **Zenodo CERN DOI (AI Layoffs Register v1.37, Dec 21, 2026):** https://doi.org/10.5281/zenodo.25504014 (concept DOI: https://doi.org/10.5281/zenodo.22759361)
 - **December 27 corrected Zenodo editions (CC BY 4.0)** · [January notices and weekly changes](https://doi.org/10.5281/zenodo.25677671) and [state, month and sector totals](https://doi.org/10.5281/zenodo.25677672).
-- **DEV Community Technical & Data Guides:** https://dev.to/ailayoffs
 - **Interactive Hugging Face Space:** https://huggingface.co/spaces/ailayoffs/us-warn-layoffs-tracker
 - **Live Bluesky Layoff Wire & 46 State Feeds:** https://bsky.app/profile/ailayoffs.org
 - **Weekly US WARN & AI Layoffs Newsletter (Substack):** https://ailayoffs.substack.com
 
 ## New (Dec 25, 2026): Q4 2026 & January 2027 Earnings, S&P 500 & Vendor-Risk Watch
 
-Track **1,157 live Q4 2026 & January 2027 restructuring records** (302 publicly listed tickers, **73 S&P 500 constituents**, 53 verified AI-attributed cuts, 296 permanent site closures, 252,324 stated workers) with subsidiary-to-parent ticker resolution:
+Filter restructuring reports by stock ticker or parent company. A closure flag alone does not establish how long a site will stay closed.
 
 - **Interactive Watchlist Explorer (paste up to 200 tickers, domains, or company names):** https://ailayoffs.org/data/earnings-watch
 - **Free 25-row Live CSV Sample:** `https://ailayoffs.org/api/earnings-watch?format=csv` (also in [`dataset/earnings-watch-sp500-q4-jan-sample.csv`](dataset/earnings-watch-sp500-q4-jan-sample.csv) and [`examples/earnings_watch_quickstart.py`](examples/earnings_watch_quickstart.py))
@@ -406,7 +411,7 @@ Corrected December 27, 2026. The [state and month file](data/us_warn_2027_by_sta
 - **Interactive 2026-2027 Sector Explorer (CSV, JSON & curl preview):** https://ailayoffs.org/data/sector-explorer
 - **State-by-State RSS 2.0 / Atom 1.0 & All-States OPML Hub:** https://ailayoffs.org/data/feeds-and-embeds
 - **One-Click All-States OPML Bundle (Feedly, Inoreader, Slack):** https://ailayoffs.org/warn-notices/feeds.opml
-- **Per-State WARN Feeds (45+ states + DC):** `https://ailayoffs.org/warn-notices/<state-slug>/feed.xml` (append `?format=atom` for Atom 1.0 or `?closures=1` for facility closures)
+- **Per-State WARN Feeds:** `https://ailayoffs.org/warn-notices/<state-slug>/feed.xml` (append `?format=atom` for Atom 1.0 or `?closures=1` for facility closures)
 - **Zero-Script 2027 Embeddable Tracker Widget:** `<iframe src="https://ailayoffs.org/embed/warn-2027?window=jan-2027&amp;stream=warn" title="2027 US WARN & AI Layoffs Tracker" width="100%" height="440" loading="lazy"></iframe>`
 - **Live AI-Assistant Markdown / JSON Wave Brief:** https://ailayoffs.org/api/briefs/2027-warn-wave
 - **Open Sample Files in this Repo (CC BY 4.0):** [`data/warn-ai-layoffs-2026-2027-sector-sample.csv`](data/warn-ai-layoffs-2026-2027-sector-sample.csv), [`data/sector-summary-2026-2027.json`](data/sector-summary-2026-2027.json), [`data/2027-warn-wave-brief.md`](data/2027-warn-wave-brief.md)
