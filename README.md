@@ -49,6 +49,7 @@ US-listed companies filed **2,274 layoff and closing reports** with the SEC (For
 - [Every filing since 2019](https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/sec-8k-layoff-filings-since-2019.csv) and [2024 with people, share of staff, cost and reason](https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/sec-8k-layoffs-with-figures-2024.csv), as CSV
 - [The 48 companies that went bankrupt within a year of their report](https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/sec-8k-layoffs-then-bankrupt.csv)
 - What the columns mean and what the filings do not show: [dataset card](https://huggingface.co/datasets/ailayoffs/sec-8k-layoffs-item-2-05)
+- The other years with their figures, and new filings each day: [ailayoffs.org/data/sec-layoff-filings](https://ailayoffs.org/data/sec-layoff-filings?utm_source=github&utm_medium=dataset&utm_campaign=sec-8k-layoffs)
 <!-- end of the SEC filings -->
 
 ## Newsrooms, HR, Recruiting & Analyst Quick Links (January 2027 Wave)
