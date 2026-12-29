@@ -95,6 +95,9 @@ export interface CompanyLayoffs {
   layoff_notices: number;
   workers_on_notices: number;
   newest_notice: string | null;
+  /** Notices since January 2025 filed under the name of something the company owns, at least this many. Not in layoff_notices. */
+  notices_under_other_names?: number;
+  other_names_on_file?: string[];
   layoffs_still_ahead: number;
   job_cuts_announced: number;
   job_cuts_linked_to_ai: number;
@@ -123,6 +126,9 @@ export interface CompanyOnList {
   layoff_notices: number;
   workers_on_notices: number;
   newest_notice: string | null;
+  /** Notices since January 2025 filed under the name of something the company owns, at least this many. Not in layoff_notices. */
+  notices_under_other_names?: number;
+  other_names_on_file?: string[];
   layoffs_still_ahead: number;
   /** The next layoff on file that has not started: its first day, its people and its place. */
   next_layoff_starts: string | null;
