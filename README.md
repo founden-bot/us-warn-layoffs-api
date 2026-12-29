@@ -43,6 +43,18 @@ Full Python, R, and Stata guide: https://ailayoffs.org/data/python-r-stata · Pa
 
 <!-- SEC filings: written by integrations/huggingface/sec-layoffs.mjs -->
 <!-- occupation-exposure -->
+<!-- all states in one file: written by integrations/huggingface/all-states.mjs -->
+## All states in one free spreadsheet
+
+**4,140 US layoff notices (WARN notices) from 44 states and Washington DC in one CSV file**, covering 365,819 workers where the state gives a number: every notice dated from December 29, 2025 to December 29, 2026. 468 of these layoffs have not started yet, and 1,353 close the whole site. Free, no sign-up, renewed every week.
+
+- **Download the CSV:** https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-warn-notices-last-12-months.csv
+- **One state only,** in Google Sheets: `=IMPORTDATA("https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-warn-notices-by-state/texas.csv")`, or [any other state's file](https://github.com/founden-bot/us-warn-layoffs-api/tree/main/data/us-warn-notices-by-state)
+- **What the columns mean, and the count for every state:** [dataset card](https://huggingface.co/datasets/ailayoffs/us-warn-notices-all-states)
+
+Each row has the employer, place, state, notice date, first day of the layoff, workers and whether the site closes. Not in it: Arkansas, Minnesota, Nevada, New Hampshire, West Virginia and Wyoming. Free for your own work, research and reporting with the credit "AI Layoffs (ailayoffs.org)"; in a product you sell it is a licence.
+<!-- end of the all-states file -->
+
 ## US WARN notices by occupation and observed AI exposure, Q1 2027
 
 As of 2026-12-29, 37 employer letters from 9 US states list 4,390 positions in layoffs scheduled to start in January through March 2027. Of those, 3,627 have an exact match to an observed AI exposure score across 178 occupations. 763 lack a score. The letters cite AI or automation as a cause in 0 of 37 cases.
