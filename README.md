@@ -4,7 +4,7 @@ US employers must tell their state about 60 days before a big layoff or a closin
 
 | You want | Go to |
 | --- | --- |
-| All states in one spreadsheet, free | [The last 12 months as one CSV](https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-warn-notices-last-12-months.csv) |
+| All states in one spreadsheet, free | [The last 12 months as one CSV](https://github.com/founden-bot/us-warn-layoffs-api/releases/download/all-states/us-warn-notices-last-12-months.csv) |
 | One state, such as California, Texas or Ohio | [A small CSV for every state](https://github.com/founden-bot/us-warn-layoffs-api/tree/main/data/us-warn-notices-by-state) |
 | Only layoffs that have not started yet | [The next 90 days](https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/upcoming-us-layoffs.csv) |
 | Only factories, warehouses, stores and offices that close | [The closing sites](https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-closing-sites.csv) |
