@@ -286,7 +286,7 @@ The [December 26 comparison file](data/january_2027_employers.csv) lists 178 not
 
 ## Which source fits your need
 
-There are about a dozen places to get US WARN notices, and several are free. We make one of them, so where another is the better choice, this says so. Prices were read on each source's own pages on December 23, 2026. All ten side by side: https://ailayoffs.org/data/compare
+There are about a dozen places to get US WARN notices, and several are free. We make one of them, so where another is the better choice, this says so. Prices were read on each source's own pages on December 23, 2026, Dooza's on December 29. All ten side by side: https://ailayoffs.org/data/compare
 
 | You need | Use |
 | --- | --- |
