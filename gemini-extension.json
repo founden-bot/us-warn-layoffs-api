@@ -1,0 +1,12 @@
+{
+  "name": "ai-layoffs",
+  "version": "1.6.0",
+  "description": "US layoffs from WARN notices, for recruiters, investors, financial advisors and reporters: layoffs ahead by state and month, one company or a whole list by name, domain or ticker, job titles being cut, and each employer's 401(k). Free, no key.",
+  "mcpServers": {
+    "ai-layoffs": {
+      "httpUrl": "https://ailayoffs.org/mcp",
+      "timeout": 60000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
