@@ -15,7 +15,7 @@ US employers must tell their state about 60 days before a big layoff or a closin
 <!-- all states in one file: written by integrations/huggingface/all-states.mjs -->
 ## All states in one free spreadsheet
 
-**4,140 US layoff notices (WARN notices) from 44 states and Washington DC in one CSV file**, covering 365,819 workers where the state gives a number: every notice dated from December 29, 2025 to December 29, 2026. 468 of these layoffs have not started yet, and 1,353 close the whole site. Free, no sign-up, renewed every week.
+**4,140 US layoff notices (WARN notices) from 44 states and Washington DC in one CSV file**, covering 365,819 workers where the state gives a number: every notice of the 12 months to December 29, 2026. 468 of these layoffs have not started yet, and 1,353 close the whole site. Free, no sign-up, renewed every week.
 
 - **Download the CSV:** https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-warn-notices-last-12-months.csv
 - **One state only,** in Google Sheets: `=IMPORTDATA("https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-warn-notices-by-state/texas.csv")`, or [any other state's file](https://github.com/founden-bot/us-warn-layoffs-api/tree/main/data/us-warn-notices-by-state)
