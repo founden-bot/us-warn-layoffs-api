@@ -1,11 +1,12 @@
-# Layoffs with the employer's 401(k): a list for financial advisors
+# 401(k) rollover prospecting: US layoffs with the employer's 401(k), for financial advisors
 
 [The whole list, by state and metro area](https://ailayoffs.org/data/wealth-advisors?utm_source=github&utm_medium=guide), is free by email for 30 days.
 
-For financial advisors who help people with a 401(k) rollover after a layoff. 964 US layoff notices of the last 90 days and ahead, matched to the employer's 401(k) or 403(b) from its Form 5500 (US Labor Department). About $8.2 billion in retirement savings stands behind them by our estimate. Updated daily.
+Money in motion, for financial advisors who help people with a 401(k) rollover after a layoff. It names employers, never the people laid off. 964 US layoff notices of the last 90 days and ahead, matched to the employer's 401(k) or 403(b) from its Form 5500 (US Labor Department). About $8.2 billion in retirement savings stands behind them by our estimate. Updated daily.
 
 The estimate is the jobs that end, times the share of the staff with an account, times the average account. The average is over everybody in the plan; what the people laid off hold is published by nobody, and much of it stays where it is. Quote it as an estimate.
 
+- **The whole list, by state, metro area and record keeper:** free by email for 30 days, no card, then $99 a month: https://ailayoffs.org/data/wealth-advisors#list
 - **Page to cite:** https://ailayoffs.org/data/wealth-advisors
 
 ## The largest by estimate

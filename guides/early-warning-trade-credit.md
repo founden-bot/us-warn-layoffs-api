@@ -6,6 +6,8 @@ For credit managers, suppliers and trade credit insurers. [Check which of your o
 
 Most companies that file one stay in business: 1.3 in 100 went bankrupt within a year, against 0.6 in 100 companies of the same size without a notice.
 
+So for whoever sells, insures or prices trade credit a notice is a reason to look, not proof that a customer can't pay: what it owes, what is about to ship, and whether it closes a site or files again. Checking a list of customers is free, private companies included: https://ailayoffs.org/customer-watch. An email the morning after one of them files is free for 30 days, then $49 a month or $490 a year, for up to 1,000 customers.
+
 - **Free CSV of all 186 studied US-listed bankruptcies:** https://ailayoffs.org/api/layoffs-before-bankruptcy.csv
 - **Size-matched bankruptcy rate ratio:** 2.2x (95% range 1.4x to 3.1x)
 - **After a job cut the company reported to the SEC itself:** Most go on. Of 1,085 listed companies that told the SEC about a job cut between January 2019 and December 2025, 48 went bankrupt within a year: 4 in 100. After a cut of under 10% of staff it was 2 in 100, and after a cut of half or more 9 in 100. https://ailayoffs.org/data/sec-layoff-filings

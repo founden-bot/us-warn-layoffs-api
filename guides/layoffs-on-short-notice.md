@@ -2,10 +2,12 @@
 
 [The whole list, by state and metro area](https://ailayoffs.org/data/employment-lawyers?utm_source=github&utm_medium=guide), is free by email for 30 days.
 
-For employment lawyers and reporters. Large US employers usually owe people 60 days' notice of a layoff (WARN Act), and 90 in New York and New Jersey. 71 layoffs of 50 people or more, of the last 90 days and ahead, came with at least 7 days less than that by the dates on the states' lists. Updated daily.
+For employment lawyers and reporters. Large US employers usually owe people 60 days' notice of a layoff (WARN Act), and 90 in New York and New Jersey and for a closing in Maine. 71 layoffs of 50 people or more, of the last 90 days and ahead, came with at least 7 days less than that by the dates on the states' lists. Updated daily.
 
 Short notice proves no violation: the laws leave out some employers and layoffs, allow shorter notice for some causes, and an employer can pay people for the missing days. Quote the two dates, never a breach.
 
+- **By the month of the notice:** Dec 2026 13, Nov 2026 17, Oct 2026 22
+- **Every layoff with its days of notice, by state and metro area:** free by email for 30 days, no card, then $99 a month: https://ailayoffs.org/data/employment-lawyers#list
 - **Page to cite:** https://ailayoffs.org/data/employment-lawyers
 
 ## The largest
