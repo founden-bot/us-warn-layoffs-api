@@ -4,6 +4,8 @@
 
 For employment lawyers and reporters. Large US employers usually owe people 60 days' notice of a layoff (WARN Act), and 90 in New York and New Jersey and for a closing in Maine. 71 layoffs of 50 people or more, of the last 90 days and ahead, came with at least 7 days less than that by the dates on the states' lists. Counted notice by notice, that is 14 in 100 (74 of 541). Updated daily.
 
+Counting every notice whose two dates are less than 60 days apart gives 29 in 100 (353 of 1,215). That takes in layoffs of under 50 people, changed notices, notices dated after the layoff, and ones only a few days short, which can be the post.
+
 Short notice proves no violation: the laws leave out some employers and layoffs, allow shorter notice for some causes, and an employer can pay people for the missing days. Quote the two dates, never a breach.
 
 - **By the month of the notice:** Dec 2026 13, Nov 2026 17, Oct 2026 22
