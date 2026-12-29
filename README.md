@@ -64,6 +64,14 @@ US-listed companies filed **2,274 layoff and closing reports** with the SEC (For
 - The other years with their figures, and new filings each day: [ailayoffs.org/data/sec-layoff-filings](https://ailayoffs.org/data/sec-layoff-filings?utm_source=github&utm_medium=dataset&utm_campaign=sec-8k-layoffs)
 <!-- end of the SEC filings -->
 
+## Check the companies in your own spreadsheet
+
+Select the names, websites or tickers in a sheet and press Check: a new sheet shows which of them filed a US layoff notice, for how many people, and when the next layoff starts. The check is free and needs no account.
+
+- **Excel** (web, Windows, Mac): [how to add it](https://ailayoffs.org/data/excel)
+- **Google Sheets**: [one script to paste](https://ailayoffs.org/data/google-sheets)
+- **Superhuman Docs** (formerly Coda): the code of our add-on is in [`superhuman-docs/`](./superhuman-docs/)
+
 ## US layoffs with each employer's 401(k), for financial advisors
 
 Which employers are laying people off, and what stands in their 401(k): the notices of the last 90 days and ahead, with the average account, the record keeper and the company stock from the employer's own yearly report to the US Labor Department (Form 5500). The largest ones by state are free on [the page](https://ailayoffs.org/data/wealth-advisors) and by the MCP tool `query_layoffs_with_401k`. The whole list needs a key, free for 30 days:
