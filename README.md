@@ -42,6 +42,18 @@ ailayoffs listed-notices notices.dta
 Full Python, R, and Stata guide: https://ailayoffs.org/data/python-r-stata · Package source: [`packages/python/`](./packages/python/) · SEC CIK + Compustat join example: [`examples/python_cik_compustat_join.py`](./examples/python_cik_compustat_join.py)
 
 <!-- SEC filings: written by integrations/huggingface/sec-layoffs.mjs -->
+<!-- occupation-exposure -->
+## US WARN notices by occupation and observed AI exposure, Q1 2027
+
+As of 2026-12-29, 37 employer letters from 9 US states list 4,390 positions in layoffs scheduled to start in January through March 2027. Of those, 3,627 have an exact match to an observed AI exposure score across 178 occupations. 763 lack a score. The letters cite AI or automation as a cause in 0 of 37 cases.
+
+[Q1 CSV](data/warn_occupations_2027_q1.csv) · [2027 CSV](data/warn_occupations_2027.csv) · [2026 CSV](data/warn_occupations_2026.csv) · [Fields, coverage and credit](data/warn-occupations.md) · [Citable archive](https://doi.org/10.5281/zenodo.25734985)
+
+[Run the analysis in Colab](https://colab.research.google.com/github/founden-bot/us-warn-layoffs-api/blob/main/data/warn-occupations.ipynb) or [read the notebook](data/warn-occupations.ipynb). The score describes tasks. A blank is missing and a zero is a measured value.
+
+For title and ticker files, [join once per title locally](data/join_warn_titles.py). Try [sample rows](https://ailayoffs.org/api/downloads/job-titles-sample.csv?utm_source=github&utm_medium=dataset&utm_campaign=warn-soc27) or [request a 30-day key](https://ailayoffs.org/data/key?utm_source=github&utm_medium=dataset&utm_campaign=warn-soc27) for the latest 180 days of notices. [Investment use](https://ailayoffs.org/data/investors?utm_source=github&utm_medium=dataset&utm_campaign=warn-soc27#trial) has separate terms.
+<!-- /occupation-exposure -->
+
 ## Layoffs companies report to the SEC
 
 US-listed companies filed **2,274 layoff and closing reports** with the SEC (Form 8-K, Item 2.05) from January 2019 to December 26, 2026. Of the 2,043 first reports old enough to judge, **76 in 100** have no layoff notice (WARN) of the same company on any US state's list near that day.
