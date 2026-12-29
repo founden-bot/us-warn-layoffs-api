@@ -83,4 +83,12 @@ US sites whose layoff notice says they close, with the street address where the 
 
 The largest of each. Plans can change, and a notice is about jobs: it doesn't say what is for sale.
 
+## Every closing site, and new ones as they are filed
+
+Your states by email are free for 30 days: https://ailayoffs.org/data/site-closures?utm_source=github&utm_medium=guide
+
+With a key: each notice's employer, website, industry, place, dates, workers and source, as JSON or CSV, filtered by state, size, industry, closing or up to 200 company domains. Free for 30 days, no card. Then $29 a month for new notices and daily alerts, or $99 a month for one person and $249 for up to 5 with the job titles being cut, the official to contact, 2019+ ticker CSV and every notice since 1988.
+
+Plans: https://ailayoffs.org/pricing?utm_source=github&utm_medium=guide#pro-plans
+
 More free files of US layoff notices: [the front page of this repository](../README.md).
