@@ -301,7 +301,9 @@ There are about a dozen places to get US WARN notices, and several are free. We 
 | Whom to call at the employer | [AI Layoffs](https://ailayoffs.org/data/outplacement-and-recruiting) opens the letter that names them, at $99 a month. Layoff IQ types the name out, at $199.99 |
 | Factories, warehouses, stores or offices that are closing | [AI Layoffs](https://ailayoffs.org/data/site-closures) at $99 a month after 30 free days. Plant Closing Report, at $500, names a person for each plant |
 | The whole history since 1988, each notice once | [AI Layoffs](https://ailayoffs.org/warn-notices/by-year), $149 once |
-| Layoffs with the employer's 401(k), or on short notice | [AI Layoffs](https://ailayoffs.org/data/wealth-advisors) for the 401(k), [the days of notice](https://ailayoffs.org/data/employment-lawyers): free for 30 days, then $99 a month |
+| Layoffs with less than 60 days' notice, for employment lawyers | [AI Layoffs](https://ailayoffs.org/data/employment-lawyers): every state it reads, every day, with the days given and the employer's letter where there is one; free for 30 days, then $99 a month. Dooza, $299 a month, sends California's as a weekly sheet |
+| Layoffs with the employer's 401(k), for rollover prospecting | [AI Layoffs](https://ailayoffs.org/data/wealth-advisors): free for 30 days, then $99 a month |
+| Companies cutting jobs, by website, as a sales trigger for Clay or a CRM | [AI Layoffs](https://ailayoffs.org/data/revops): free for 30 days, then $99 a month |
 | Notices beside visa petitions and bankruptcies | LaborCurrent, from $49 a month |
 
 ## Plans and prices
