@@ -46,7 +46,7 @@ for (const c of mine.companies) console.log(c.company, c.layoff_notices, c.next_
 await watchCompanies({ email: "you@company.com", companies: ["Boeing", "Acme Supply, Toledo, Ohio"] });
 ```
 
-The list is not kept when you check it. The watch starts once you press the button in our email, and also finds notices filed under the name of a subsidiary or a plant.
+The list is not kept when you check it. The watch starts once you press the button in our email, and also finds notices filed under the name of a subsidiary or a plant. Of 100 notices at listed companies, 18 carry such a name: Phillips 66 files as Sentinel Transportation, Microsoft as LinkedIn.
 
 ## With a key: filters, dates and company websites
 
@@ -95,6 +95,6 @@ A notice carries a stable `id`, the employer as filed and the name people know i
 
 Free for 30 days. After that $29 a month keeps the notices open, and $99 a month adds a year of history, the job titles being cut and the official to contact, where a state publishes the employers' letters.
 
-If you only need the raw notices, WARN Index gives them away. [Six WARN notice APIs compared](https://dev.to/ailayoffs/warn-notice-apis-compared-six-services-their-prices-and-a-december-2026-test-48je) says which one fits what.
+If you only need the raw notices, WARN Index gives them away. [Ten WARN notice services compared](https://ailayoffs.org/data/compare) says which one fits what.
 
 Questions: hello@ailayoffs.org. MIT licence for this client; the data has [its own terms](https://ailayoffs.org/data/warn-notices-api).
