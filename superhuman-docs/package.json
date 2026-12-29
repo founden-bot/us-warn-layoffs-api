@@ -1,0 +1,1 @@
+{"name":"ailayoffs-superhuman-docs","private":true,"version":"1.0.0","description":"AI Layoffs for Superhuman Docs (formerly Coda)","scripts":{"check":"shp validate pack.ts"},"dependencies":{"@superhuman/plugins-sdk":"^1.25.0"}}
