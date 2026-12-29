@@ -1,11 +1,11 @@
 # A weekly list of US companies laying people off, by state, for staffing agencies and recruiters
 
-[The whole list as a spreadsheet, every Monday by email](https://ailayoffs.org/warn-notices/download?utm_source=github&utm_medium=guide). Only your states or your industry: [the ready lists](https://ailayoffs.org/layoff-lists?utm_source=github&utm_medium=guide), free by email for 30 days.
+[The whole list as a spreadsheet, every Monday by email](https://ailayoffs.org/warn-notices/download?utm_source=github&utm_medium=guide&plan=weekly#buy). Only your states or your industry: [the ready lists](https://ailayoffs.org/layoff-lists?utm_source=github&utm_medium=guide), free by email for 30 days.
 
 One spreadsheet (CSV) of 9,658 layoff and closing notices since January 2025, from 48 states (Washington DC included), for 795,115 workers. For staffing agencies, recruiters, outplacement firms, sales teams, lawyers and reporters.
 
-- **Every Monday by email, with that week's new notices counted: $19 a month.** Cancel from any of the emails. No account: https://ailayoffs.org/warn-notices/download?from=assistant#buy
-- **The same file once: $49.** The link opens the newest version for 30 days: https://ailayoffs.org/warn-notices/download?from=assistant#buy
+- **Every Monday by email, with that week's new notices counted: $19 a month.** Cancel from any of the emails. No account: https://ailayoffs.org/warn-notices/download?plan=weekly&src=assistant#buy
+- **The same file once: $49.** The link opens the newest version for 30 days: https://ailayoffs.org/warn-notices/download?src=assistant#buy
 - **With every notice since 1988: $149 once:** https://ailayoffs.org/warn-notices/by-year?from=assistant#buy
 - **Free, to look first:** [the newest notices with every column](https://ailayoffs.org/api/downloads/warn-sample.csv) and [the last 12 months in plain columns](https://ailayoffs.org/api/downloads/us-warn-notices.csv)
 - **Free for 30 days, only your states, month or industry, new ones each week by email:** https://ailayoffs.org/layoff-lists

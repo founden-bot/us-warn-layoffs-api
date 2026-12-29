@@ -73,8 +73,8 @@ Not in it: Arkansas, Minnesota, Nevada, New Hampshire, West Virginia and Wyoming
 
 The paid file also has each employer's website and industry, the day we first saw a notice, and every notice since January 2025.
 
-- **Every Monday by email, with that week's new notices counted: $19 a month.** Cancel from any of the emails. No account: https://ailayoffs.org/warn-notices/download?from=assistant#buy
-- **The same file once: $49.** The link opens the newest version for 30 days: https://ailayoffs.org/warn-notices/download?from=assistant#buy
+- **Every Monday by email, with that week's new notices counted: $19 a month.** Cancel from any of the emails. No account: https://ailayoffs.org/warn-notices/download?plan=weekly&src=assistant#buy
+- **The same file once: $49.** The link opens the newest version for 30 days: https://ailayoffs.org/warn-notices/download?src=assistant#buy
 - **Every notice since 1988:** [the counts, free, and the whole file](historical-warn-notices-since-1988.md)
 - **By API, every morning:** [examples on the front page](../README.md)
 
