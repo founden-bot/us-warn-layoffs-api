@@ -24,7 +24,7 @@ Each list is free by email for 30 days, without a card.
 | A sales or RevOps team | [Layoffs as a sales signal](https://ailayoffs.org/data/revops?utm_source=github&utm_medium=readme): companies cutting jobs or closing a site, by website, for a CRM. [The largest, in one file](guides/layoffs-as-a-sales-signal.md) |
 | A credit manager or supplier | [Which of your customers filed a notice](https://ailayoffs.org/customer-watch?utm_source=github&utm_medium=readme), and [how often a notice came before a bankruptcy](https://ailayoffs.org/data/layoffs-before-bankruptcy?utm_source=github&utm_medium=readme). [The newest cases, in one file](guides/early-warning-trade-credit.md) |
 | An investor or analyst | [WARN notices and job cuts by stock ticker](https://ailayoffs.org/data/earnings-watch?utm_source=github&utm_medium=readme), for this earnings season. [The largest, in one file](guides/warn-notices-by-stock-ticker.md) |
-| A recruiter | [Layoffs ahead whose people fit your open roles](https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=readme), such as engineers or nurses |
+| A recruiter | [Layoffs ahead whose people fit your open roles](https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=readme), such as engineers or nurses. [The largest by kind of job, in one file](guides/find-laid-off-engineers-and-others.md) |
 
 <!-- all states in one file: written by integrations/huggingface/all-states.mjs -->
 ## All states in one free spreadsheet
