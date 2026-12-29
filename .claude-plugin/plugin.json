@@ -1,0 +1,13 @@
+{
+  "name": "ai-layoffs",
+  "version": "1.6.0",
+  "description": "US layoffs from WARN notices: layoffs ahead by state and month, a company or a whole list by name, domain or ticker, job titles being cut, and each employer's 401(k). Free, no key.",
+  "author": { "name": "AI Layoffs", "email": "hello@ailayoffs.org", "url": "https://ailayoffs.org" },
+  "homepage": "https://ailayoffs.org/data",
+  "repository": "https://github.com/founden-bot/us-warn-layoffs-api",
+  "license": "MIT",
+  "keywords": ["layoffs", "warn-act", "recruiting", "financial-advisors", "mcp"],
+  "mcpServers": {
+    "ai-layoffs": { "type": "http", "url": "https://ailayoffs.org/mcp" }
+  }
+}
