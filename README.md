@@ -64,6 +64,16 @@ US-listed companies filed **2,274 layoff and closing reports** with the SEC (For
 - The other years with their figures, and new filings each day: [ailayoffs.org/data/sec-layoff-filings](https://ailayoffs.org/data/sec-layoff-filings?utm_source=github&utm_medium=dataset&utm_campaign=sec-8k-layoffs)
 <!-- end of the SEC filings -->
 
+## US layoffs with each employer's 401(k), for financial advisors
+
+Which employers are laying people off, and what stands in their 401(k): the notices of the last 90 days and ahead, with the average account, the record keeper and the company stock from the employer's own yearly report to the US Labor Department (Form 5500). The largest ones by state are free on [the page](https://ailayoffs.org/data/wealth-advisors) and by the MCP tool `query_layoffs_with_401k`. The whole list needs a key, free for 30 days:
+
+```bash
+curl "https://ailayoffs.org/api/v1/layoffs-401k?state=TX&min_average=100000" -H "Authorization: Bearer YOUR_KEY"
+```
+
+The estimate of what the people leaving hold is ours (people, times the share of staff with an account, times the average account), and every answer says so. No person who lost a job is named.
+
 ## Newsrooms, HR, Recruiting & Analyst Quick Links (January 2027 Wave)
 
 - **Newsrooms, HR & Recruiting Guide:** [`NEWSROOMS_HR_GUIDE.md`](./NEWSROOMS_HR_GUIDE.md) (free republication policy, state RSS/Atom feeds, all-states OPML bundle at `https://ailayoffs.org/warn-notices/feeds.opml`, zero-script embed at `https://ailayoffs.org/embed/warn-2027`, and live wave brief at `https://ailayoffs.org/api/briefs/2027-warn-wave`).
@@ -71,7 +81,7 @@ US-listed companies filed **2,274 layoff and closing reports** with the SEC (For
 - **Instant Free 30-Day API & Keyed MCP Key (no card):** `POST https://ailayoffs.org/api/v1/keys` or https://ailayoffs.org/data/key
 - **Self-Serve Production Data Pass ($99/mo Individual · $249/mo 5-Seat Team on Stripe):** https://ailayoffs.org/pricing#pro-plans
 
-## Keyed Tiered MCP Server (v1.5.0) & `@ailayoffs/mcp-server@1.2.0`
+## Keyed Tiered MCP Server (v1.6.0) & `@ailayoffs/mcp-server`
 
 Interactive AI assistant sessions work free without a key (up to 40 tool calls/hour, up to 50 WARN rows or 20 B2B feed rows per call). For automated agents, recruiting pipelines, or batch watchlists, pass your API key via `Authorization: Bearer YOUR_KEY` (or `AILAYOFFS_API_KEY` with the stdio npm bridge) to unlock unthrottled calls, up to 100 rows per tool call, 200-company watchlists, and employer WARN letter links & people-search queries on `query_recruiting_feed`:
 
@@ -332,12 +342,25 @@ curl -H "Authorization: Bearer $AILAYOFFS_API_KEY"   "https://ailayoffs.org/api/
 
 ## Connect to AI Assistants (MCP Server, Keyless)
 
-Registered in the Official MCP Registry as `org.ailayoffs/ai-layoffs` (v1.1.0), exposing 8 read-only tools (`get_ai_layoffs_index`, `count_ai_job_losses`, `search_ai_layoff_events`, `get_company_ai_layoffs`, `search_warn_notices`, `calculate_severance_runway`, `get_layoff_recovery_guide`, `get_2027_workforce_impact`).
+Registered in the Official MCP Registry as `org.ailayoffs/ai-layoffs` with 20 read-only tools, listed below.
+
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/founden-bot/us-warn-layoffs-api
+```
 
 ### Claude Code
 
 ```bash
 claude mcp add --transport http ai-layoffs https://ailayoffs.org/mcp
+```
+
+Or as a plugin:
+
+```
+/plugin marketplace add founden-bot/us-warn-layoffs-api
+/plugin install ai-layoffs@ai-layoffs
 ```
 
 ### Claude Desktop / Cursor / Windsurf
@@ -395,7 +418,7 @@ Filter restructuring reports by stock ticker or parent company. A closure flag a
 - **B2B RevOps & Recruiting Feeds:** https://ailayoffs.org/data/revops (`/api/v1/revops-feed`) and https://ailayoffs.org/data/recruiters (`/api/v1/recruiting-feed`)
 - **Open-Data Mirrors:** [Hugging Face (`ailayoffs/earnings-vendor-risk-layoffs-2026-2027`)](https://huggingface.co/datasets/ailayoffs/earnings-vendor-risk-layoffs-2026-2027) | [Zenodo Permanent DOI (`10.5281/zenodo.25640936`)](https://doi.org/10.5281/zenodo.25640936)
 - **Self-Serve Full Exports & Alerts (Stripe):** [CSV & API Data Pass ($99/mo Individual / $249/mo 5-seat Team)](https://ailayoffs.org/pricing#pro-plans) | [Company & Vendor Watch Alerts ($49/mo, 30d free)](https://ailayoffs.org/customer-watch)
-### AI-Assistant Plain-Text Markdown (`Accept: text/markdown`) & 16 Keyless MCP Tools
+### AI-Assistant Plain-Text Markdown (`Accept: text/markdown`) & 20 Keyless MCP Tools
 
 AI assistants, research agents, and CLI scripts can fetch clean, table-formatted Markdown directly from any core tracker or dataset page by sending `Accept: text/markdown` (zero scraping required):
 
@@ -410,6 +433,9 @@ curl -H "Accept: text/markdown" https://ailayoffs.org/layoff-news
 
 Our keyless Streamable HTTP MCP server (`https://ailayoffs.org/mcp` / `https://ailayoffs.org/api/mcp`) now exposes **16 read-only tools**, including:
 - `query_earnings_watch`: S&P 500, public-ticker, and enterprise vendor-risk restructurings
+- `query_layoffs_with_401k`: US layoffs with the employer's 401(k) beside each, by state, record keeper, average account or employer stock
+- `query_likely_to_lay_off_again`: employers whose record of notices was most often followed by another within a year (a count, not a forecast)
+- `query_sec_layoff_filings`: layoffs listed companies reported to the SEC since 2019, with people, share of staff, cost and reason
 - `query_recruiting_feed`: upcoming US WARN notices and corporate cuts by role family, US metro, headcount, and HR contact
 - `query_revops_feed`: domain-keyed outbound and AI-replacement signals for Clay, CRM, and webhooks
 - `get_upcoming_layoffs`, `search_warn_notices`, `search_layoffs_by_job_title`, `check_company_list`, `match_hiring_map`, `get_ai_layoffs_index`, `search_ai_layoff_events`
