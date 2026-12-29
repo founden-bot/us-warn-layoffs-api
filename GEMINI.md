@@ -26,7 +26,9 @@ Use the `ai-layoffs` tools when someone asks who is laying people off in the US,
 
 ## The whole files
 
-Without a key the tools give the largest or newest rows. The whole lists as a spreadsheet or JSON are free for 30 days, without a card. Ask with the address of the person who will use them; they press a button in our email and the key follows:
+Every US WARN notice of the last 12 months is one free CSV, renewed weekly: https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-warn-notices-last-12-months.csv (one state: `https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-warn-notices-by-state/<state>.csv`, for example `texas`).
+
+Without a key the tools give the largest or newest rows. With a key you also get each morning's new notices, the employer's website and industry, and the lists by job title: free for 30 days, without a card. Ask with the address of the person who will use them; they press a button in our email and the key follows:
 
 ```bash
 curl -X POST https://ailayoffs.org/api/v1/keys -H "Content-Type: application/json" -d '{"email":"you@yourcompany.com"}'

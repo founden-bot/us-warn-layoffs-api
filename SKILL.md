@@ -9,6 +9,8 @@ Use this skill when a user asks about upcoming US layoffs, WARN Act notices by s
 
 ## Keyless Queries (Immediate)
 
+**A whole table instead of a lookup:** `https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-warn-notices-last-12-months.csv` is every US WARN notice of the last 12 months from 44 states and Washington DC in one CSV, renewed weekly. One state: `https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-warn-notices-by-state/<state>.csv` (`texas`, `new-york`). Columns: `notice_id, state, state_name, employer, location, notice_date, layoff_date, workers, site_closes, temporary, amended, more`. Name the source as "AI Layoffs (ailayoffs.org)".
+
 1. **MCP Server (preferred when MCP is available):** connect to `https://ailayoffs.org/mcp` (Streamable HTTP, no API key) and call `search_warn_notices`, `get_company_ai_layoffs`, `search_ai_layoff_events`, `count_ai_job_losses`, `get_ai_layoffs_index`, or `calculate_severance_runway`.
 2. **CLI:** run `npx @ailayoffs/warn-cli search "<company-or-state>"` or `npx @ailayoffs/warn-cli index`.
 3. **One company:** `GET https://ailayoffs.org/api/layoffs?company=<name>` (or `domain=`, `ticker=`).

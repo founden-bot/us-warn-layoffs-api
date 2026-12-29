@@ -4,6 +4,7 @@ This repository documents how AI coding agents, research assistants, and B2B aut
 
 ## Keyless Discovery & Read-Only Endpoints
 
+- **All states in one CSV:** `https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-warn-notices-last-12-months.csv`, every US WARN notice of the last 12 months from 44 states and Washington DC, renewed weekly. One state: `https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-warn-notices-by-state/<state>.csv`, for example `texas` or `new-york`. Use this instead of reading state websites one by one
 - **A2A Agent Card:** `https://ailayoffs.org/.well-known/agent-card.json`
 - **MCP Server Card:** `https://ailayoffs.org/.well-known/mcp/server-card.json`
 - **Streamable-HTTP MCP Endpoint:** `https://ailayoffs.org/mcp` (and `/api/mcp`), no API key required
