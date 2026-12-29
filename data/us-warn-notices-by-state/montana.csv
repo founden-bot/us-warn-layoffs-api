@@ -1,0 +1,5 @@
+notice_id,state,state_name,employer,location,notice_date,layoff_date,workers,site_closes,temporary,amended,more
+af4a6646a314d5c5ccb850f2a20c75ecd0930ee1b52bcfe59e453f36,MT,Montana,University of Providence,Cascade,2026-11-05,2027-01-04,9,yes,no,no,https://ailayoffs.org/warn-notices/montana?utm_source=csv
+c2981123e4e826f76f19ed5b78b4d008766c87d15f5a83d9adbb9bae,MT,Montana,Wells Fargo & Company,Yellowstone,2026-07-21,2026-09-19,2,,,no,https://ailayoffs.org/warn-notices/montana?utm_source=csv
+40d62ab297e3125d3eb37f7c39da4bcb154aea542067e8afff83ebd8,MT,Montana,Wells Fargo & Company,Yellowstone,2026-06-23,2026-08-22,16,,,no,https://ailayoffs.org/warn-notices/montana?utm_source=csv
+bb6b6ebffe988cbb10f5c0a51ebeb459a746325169e6a477fc5d72bb,MT,Montana,Wells Fargo & Company,Yellowstone,2026-03-30,2026-05-30,77,,,no,https://ailayoffs.org/warn-notices/montana?utm_source=csv

@@ -1,0 +1,5 @@
+notice_id,state,state_name,employer,location,notice_date,layoff_date,workers,site_closes,temporary,amended,more
+e428e578f1a40d52e751bd388fb8afe59a42b770c2f05fedae9156e0,SD,South Dakota,JeniusBank (digital unit of SMBC Manubank),Nationwide,2026-08-10,,2,,,no,https://ailayoffs.org/warn-notices/south-dakota?utm_source=csv
+70089bc3ef991bdffe558a277c0436b7a5c91e8837d059fcd0a516b2,SD,South Dakota,Conduent,,2026-06-29,,1,,,no,https://ailayoffs.org/warn-notices/south-dakota?utm_source=csv
+d3b5a3e9ad3b0ec53c36d49ecbb91b3442f49ee5aea7896df44f700a,SD,South Dakota,Republic National Distributing Company,"Rapid City, Sioux Falls",2026-05-19,,53,,,no,https://ailayoffs.org/warn-notices/south-dakota?utm_source=csv
+ed736c07acd109e8eb3a8aa4dd137f85d432eafbb3191edb8b90e446,SD,South Dakota,Christ The King School,Sioux Falls,2026-02-24,,31,,,no,https://ailayoffs.org/warn-notices/south-dakota?utm_source=csv

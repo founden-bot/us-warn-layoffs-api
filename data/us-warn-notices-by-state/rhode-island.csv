@@ -1,0 +1,8 @@
+notice_id,state,state_name,employer,location,notice_date,layoff_date,workers,site_closes,temporary,amended,more
+5c7ec7d08152fcc45cb20ac4dbaf18eeb5ce2afdd6820e32a95293a2,RI,Rhode Island,Endeavors,Texas,2026-10-29,2026-12-31,3,yes,,no,https://ailayoffs.org/warn-notices/rhode-island?utm_source=csv
+0ccdb89c0ec0655b05bf13b3c8bbac61d0973a8d13e29f9df987eace,RI,Rhode Island,"Hasbro, Inc.","Pawtucket, RI",2026-10-08,2026-12-24,587,yes,,no,https://ailayoffs.org/warn-notices/rhode-island?utm_source=csv
+01ff9919a684066d7a46c90de687878880d52060d66432a96c4bf565,RI,Rhode Island,Conduent,United States,2026-06-26,2026-08-28,1,,,no,https://ailayoffs.org/warn-notices/rhode-island?utm_source=csv
+332a95273968af0d623e5820f0fb857989fa358f7b1b959e2d1819ca,RI,Rhode Island,Ideal US Talent Systems Worker OpCo LLC,"Minneapolis, MN",2026-05-01,2026-07-01,2,,,no,https://ailayoffs.org/warn-notices/rhode-island?utm_source=csv
+9f774010003686c67c17d91c29c1fa5b15f7dde0cd296f560fa56706,RI,Rhode Island,"Allied Group, LLC","Cumberland, RI",2026-03-26,2026-05-25,154,yes,,no,https://ailayoffs.org/warn-notices/rhode-island?utm_source=csv
+a3db073f84020359dad248fe703038c5d8cdcb0f66a93ed6d59b21bb,RI,Rhode Island,Northeast Transportation Services LLC,"Pawtucket, RI",2026-03-19,2026-05-09,52,yes,,no,https://ailayoffs.org/warn-notices/rhode-island?utm_source=csv
+2e7594712f1b81b3ccdcf66b56a4d00c7a2a3ebd67cd6bda60a806ba,RI,Rhode Island,EaglePicher,East Greenwich,2026-01-13,2026-03-15,38,yes,,yes,https://ailayoffs.org/warn-notices/rhode-island?utm_source=csv
