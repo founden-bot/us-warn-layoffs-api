@@ -192,6 +192,22 @@ curl "https://ailayoffs.org/api/v1/layoffs-401k?state=TX&min_average=100000" -H 
 
 The estimate of what the people leaving hold is ours (people, times the share of staff with an account, times the average account), and every answer says so. No person who lost a job is named.
 
+## US layoffs on short notice, for employment lawyers
+
+US law asks larger employers for 60 days' notice before a big layoff, and a few states ask for more. This call lists the layoffs of the last 90 days and ahead with the days between the notice and the first day of the layoff, the days the law there usually asks, and the reason the employer's letter gives where we read it. The law has exceptions, so a short notice is a place to start reading, never a finding. Today's list: https://ailayoffs.org/data/employment-lawyers
+
+```bash
+curl "https://ailayoffs.org/api/v1/days-of-notice?state=NY,NJ&short=true" -H "Authorization: Bearer YOUR_KEY"
+```
+
+## US employers that keep filing layoff notices
+
+US employers whose record of layoff notices was most often followed by another one: of earlier employers with the same record, at least 40 in 100 filed again within a year. Each row says how many. A count of the past, never a forecast. Today's list: https://ailayoffs.org/data/likely-to-lay-off-again
+
+```bash
+curl "https://ailayoffs.org/api/v1/likely-to-lay-off-again?state=CA" -H "Authorization: Bearer YOUR_KEY"
+```
+
 ## A county's employers, and their layoffs in other states
 
 ```bash
@@ -261,6 +277,7 @@ There are about a dozen places to get US WARN notices, and several are free. We 
 | Whom to call at the employer | [AI Layoffs](https://ailayoffs.org/data/outplacement-and-recruiting) opens the letter that names them, at $99 a month. Layoff IQ types the name out, at $199.99 |
 | Factories, warehouses, stores or offices that are closing | [AI Layoffs](https://ailayoffs.org/data/site-closures) at $99 a month after 30 free days. Plant Closing Report, at $500, names a person for each plant |
 | The whole history since 1988, each notice once | [AI Layoffs](https://ailayoffs.org/warn-notices/by-year), $149 once |
+| Layoffs with the employer's 401(k), or on short notice | [AI Layoffs](https://ailayoffs.org/data/wealth-advisors) for the 401(k), [the days of notice](https://ailayoffs.org/data/employment-lawyers): free for 30 days, then $99 a month |
 | Notices beside visa petitions and bankruptcies | LaborCurrent, from $49 a month |
 
 ## Plans and prices
