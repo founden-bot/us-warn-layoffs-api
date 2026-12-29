@@ -8,6 +8,7 @@ Short notice proves no violation: the laws leave out some employers and layoffs,
 
 - **By the month of the notice:** Dec 2026 13, Nov 2026 17, Oct 2026 22
 - **Every layoff with its days of notice, by state and metro area:** free by email for 30 days, no card, then $99 a month: https://ailayoffs.org/data/employment-lawyers#list
+- **The largest 5 of each state as a free CSV, no email:** https://ailayoffs.org/api/downloads/short-notice-layoffs-by-state.csv
 - **Page to cite:** https://ailayoffs.org/data/employment-lawyers
 
 ## The largest

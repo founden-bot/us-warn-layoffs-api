@@ -7,6 +7,7 @@ Money in motion, for financial advisors who help people with a 401(k) rollover a
 The estimate is the jobs that end, times the share of the staff with an account, times the average account. The average is over everybody in the plan; what the people laid off hold is published by nobody, and much of it stays where it is. Quote it as an estimate.
 
 - **The whole list, by state, metro area and record keeper:** free by email for 30 days, no card, then $99 a month: https://ailayoffs.org/data/wealth-advisors#list
+- **The largest 5 of each state as a free CSV, no email:** https://ailayoffs.org/api/downloads/layoffs-401k-by-state.csv
 - **Page to cite:** https://ailayoffs.org/data/wealth-advisors
 
 ## The largest by estimate
