@@ -1,0 +1,11 @@
+{
+  "name": "ai-layoffs",
+  "owner": { "name": "AI Layoffs", "email": "hello@ailayoffs.org" },
+  "plugins": [
+    {
+      "name": "ai-layoffs",
+      "source": "./",
+      "description": "US layoffs from WARN notices: layoffs ahead by state and month, a company or a whole list by name, domain or ticker, job titles being cut, and each employer's 401(k). Free, no key."
+    }
+  ]
+}
