@@ -10,6 +10,7 @@ US employers must tell their state about 60 days before a big layoff or a closin
 | Only factories, warehouses, stores and offices that close | [The closing sites](https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-closing-sites.csv) |
 | New notices every morning, by API | [WARN notices API](https://ailayoffs.org/data/warn-notices-api?utm_source=github&utm_medium=readme), free for 30 days |
 | One company, or a list of companies | [Free, no key](#one-companys-layoffs-free-and-without-a-key) |
+| An email when a company on your own list files a notice | [Nine alert services compared, with prices](WARN_NOTICE_ALERTS.md) |
 | The job titles being cut and whom to contact | [The Data Pass](https://ailayoffs.org/pricing?utm_source=github&utm_medium=readme#pro-plans), $99 a month |
 
 <!-- all states in one file: written by integrations/huggingface/all-states.mjs -->
