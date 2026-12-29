@@ -13,6 +13,19 @@ US employers must tell their state about 60 days before a big layoff or a closin
 | An email when a company on your own list files a notice | [Nine alert services compared, with prices](WARN_NOTICE_ALERTS.md) |
 | The job titles being cut and whom to contact | [The Data Pass](https://ailayoffs.org/pricing?utm_source=github&utm_medium=readme#pro-plans), $99 a month |
 
+## The same notices, by kind of work
+
+Each list is free by email for 30 days, without a card.
+
+| You are | What you get |
+| --- | --- |
+| A financial advisor | [Layoffs with each employer's 401(k)](https://ailayoffs.org/data/wealth-advisors?utm_source=github&utm_medium=readme): the average account, the record keeper and employer stock |
+| An employment lawyer | [Layoffs on short notice](https://ailayoffs.org/data/employment-lawyers?utm_source=github&utm_medium=readme): the days between the notice and the layoff, beside the 60 the law usually asks |
+| A sales or RevOps team | [Layoffs as a sales signal](https://ailayoffs.org/data/revops?utm_source=github&utm_medium=readme): companies cutting jobs or closing a site, by website, for a CRM |
+| A credit manager or supplier | [Which of your customers filed a notice](https://ailayoffs.org/customer-watch?utm_source=github&utm_medium=readme), and [how often a notice came before a bankruptcy](https://ailayoffs.org/data/layoffs-before-bankruptcy?utm_source=github&utm_medium=readme) |
+| An investor or analyst | [WARN notices and job cuts by stock ticker](https://ailayoffs.org/data/earnings-watch?utm_source=github&utm_medium=readme), for this earnings season |
+| A recruiter | [Layoffs ahead whose people fit your open roles](https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=readme), such as engineers or nurses |
+
 <!-- all states in one file: written by integrations/huggingface/all-states.mjs -->
 ## All states in one free spreadsheet
 
