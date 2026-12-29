@@ -1,6 +1,6 @@
 # Layoffs as a sales trigger: companies cutting jobs or closing a site, by website
 
-For sales teams, RevOps and CRMs such as HubSpot, Salesforce and Clay. [The whole list and a check of your own accounts](https://ailayoffs.org/data/revops?utm_source=github&utm_medium=guide).
+[The whole list, and a check of your own accounts](https://ailayoffs.org/data/revops?utm_source=github&utm_medium=guide).
 
 165 layoff notices and announced job cuts in the 30 days to Dec 29, 2026, 48 of them for a whole site that closes. Each has the company's website, industry, place, number of people and date. From the notices employers file in 44 states and DC, and from what companies announced themselves.
 
