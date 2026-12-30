@@ -35,3 +35,7 @@ curl -X POST https://ailayoffs.org/api/v1/keys -H "Content-Type: application/jso
 ```
 
 After that they are part of the Data Pass, $99 a month: https://ailayoffs.org/pricing#pro-plans
+
+## Pay per call without a key (HTTP 402)
+
+For autonomous agents with a stablecoin wallet (no signup or email needed), discover paid endpoints at `https://ailayoffs.org/openapi.json` and `https://ailayoffs.org/.well-known/x402`: `GET /api/pay/company` ($0.05/call) and `GET /api/pay/warn-notices` ($0.15/call), accepting Stripe MPP (USDC.e on Tempo) and x402 (USDC on Base). Examples: `examples/agent-pay/`.
