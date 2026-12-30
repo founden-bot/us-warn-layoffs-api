@@ -38,6 +38,8 @@ Each list is free by email for 30 days, without a card.
 | A researcher or reporter who needs the past | [WARN notices since 1988: counts by year and state, and the whole file](guides/historical-warn-notices-since-1988.md) |
 
 <!-- all states in one file: written by integrations/huggingface/all-states.mjs -->
+[Did Meta give a reason for cutting 1,395 jobs in Washington?](examples/layoff-reasons/) Compare seven original state letters with company statements and reporting. Includes a free spreadsheet and a Python example.
+
 ## All states in one free spreadsheet
 
 **4,140 US layoff notices (WARN notices) from 44 states and Washington DC in one CSV file**, covering 365,819 workers where the state gives a number: every notice of the 12 months to December 29, 2026. 468 of these layoffs have not started yet, and 1,353 close the whole site. Free, no sign-up, renewed every week.
