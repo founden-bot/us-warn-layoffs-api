@@ -44,9 +44,20 @@ function told(error: unknown): never {
 const day = (description: string, fromKey: string) =>
   ({ type: sdk.ValueType.String, codaType: sdk.ValueHintType.Date, description, fromKey }) as const;
 
+/** What the cell shows: the finding, not only the name, since the rest opens on hover alone. */
+function inShort(b: CompanyAnswer): string {
+  const count = (n: number, one: string, many: string) => `${n.toLocaleString("en-US")} ${n === 1 ? one : many}`;
+  if (!b.found) return `${b.company}: nothing on file`;
+  if (b.layoff_notices === 0) return b.job_cuts_announced > 0 ? `${b.company}: ${count(b.job_cuts_announced, "announced job cut", "announced job cuts")}` : `${b.company}: no US layoff notice on file`;
+  const people = b.workers_on_notices > 0 ? `, ${count(b.workers_on_notices, "person", "people")}` : "";
+  const ahead = b.layoffs_still_ahead > 0 ? `, ${count(b.layoffs_still_ahead, "layoff", "layoffs")} still ahead` : "";
+  return `${b.company}: ${count(b.layoff_notices, "US layoff notice", "US layoff notices")}${people}${ahead}`;
+}
+
 const CompanySchema = sdk.makeObjectSchema({
   description: "What AI Layoffs has on file about one company's layoffs.",
   properties: {
+    inShort: { type: sdk.ValueType.String, description: "The company and what is on file for it, in a few words." },
     summary: { type: sdk.ValueType.String, description: "The answer in a sentence or two." },
     company: { type: sdk.ValueType.String, description: "The company as AI Layoffs knows it." },
     found: { type: sdk.ValueType.Boolean, description: "Whether anything is on file under this name." },
@@ -61,7 +72,7 @@ const CompanySchema = sdk.makeObjectSchema({
     page: { type: sdk.ValueType.String, codaType: sdk.ValueHintType.Url, description: "The company's page on ailayoffs.org, with every source." },
     source: { type: sdk.ValueType.String, description: "The credit line to show beside the answer." },
   },
-  displayProperty: "company",
+  displayProperty: "inShort",
   snippetProperty: "summary",
   linkProperty: "page",
   featuredProperties: ["layoffNotices", "people", "newestNotice", "layoffsAhead"],
@@ -112,6 +123,7 @@ pack.addFormula({
       told(error);
     }
     return {
+      inShort: inShort(b),
       summary: b.answer,
       company: b.company,
       found: b.found,
@@ -131,7 +143,7 @@ pack.addFormula({
 
 pack.addColumnFormat({
   name: "Company Layoffs",
-  instructions: "Type a company's name, website or stock ticker. The cell shows the layoffs on file for it: hover to read them, or add its fields as columns.",
+  instructions: "Type a company's name, website or stock ticker. The cell shows how many layoffs are on file for it: hover to read more, or add its fields as columns.",
   formulaName: "CompanyLayoffs",
 });
 
