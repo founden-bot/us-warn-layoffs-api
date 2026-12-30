@@ -13,6 +13,7 @@ US employers must tell their state about 60 days before a big layoff or a closin
 | New notices every morning, by API | [WARN notices API](https://ailayoffs.org/data/warn-notices-api?utm_source=github&utm_medium=readme), free for 30 days |
 | One company, or a list of companies | [Free, no key](#one-companys-layoffs-free-and-without-a-key) |
 | An email when a company on your own list files a notice | [Nine alert services compared, with prices](WARN_NOTICE_ALERTS.md) |
+| Detect meaningful changes in a WARN watchlist (revisions, moved dates, merges) | [Weekly watchlist change detector](examples/watchlist-change-detector) and [interactive Dec 19-26 proof](https://ailayoffs.org/data/warn-changes?utm_source=github&utm_medium=readme) |
 | The job titles being cut and whom to contact | [The Data Pass](https://ailayoffs.org/pricing?utm_source=github&utm_medium=readme#pro-plans), $99 a month |
 
 ## The same notices, by kind of work
