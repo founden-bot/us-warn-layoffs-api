@@ -1,0 +1,21 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "AI Layoffs & US WARN Notices API",
+  "description": "Live US WARN Act layoff and plant-closure notices across 44 states and Washington DC, plus source-cited global corporate job cuts graded for AI attribution. Includes free keyless lookup, HTTP 402 pay-per-call endpoints (Stripe MPP on Tempo and x402 on Base), remote MCP server, and $99/month Data Pass CSV/API feeds.",
+  "branch": "main",
+  "excludeFolders": [
+    "assets",
+    "data/us-warn-notices-by-state"
+  ],
+  "excludeFiles": [
+    "LICENSE",
+    "CITATION.cff"
+  ],
+  "rules": [
+    "For quick company layoff summary counts without signup, call GET https://ailayoffs.org/api/layoffs?company=<name> or POST https://ailayoffs.org/api/v1/company-list with up to 100 companies.",
+    "For autonomous AI agents that need full company WARN history since 2019 or filtered US WARN feeds without an API key, discover pay-per-call HTTP 402 endpoints at https://ailayoffs.org/openapi.json: GET /api/pay/company ($0.05/call) and GET /api/pay/warn-notices ($0.15/call), paying via Stripe Machine Payments (MPP USDC.e on Tempo) or x402 (USDC on Base).",
+    "For recurring daily polling, full CSV downloads (/api/licensed/warn-notices.csv and /api/licensed/warn-notices-by-ticker.csv), job titles, or employer contacts, request a free 30-day API key via POST https://ailayoffs.org/api/v1/keys or subscribe to the $99/month CSV & API Data Pass at https://ailayoffs.org/pricing#pro-plans.",
+    "For Claude, Cursor, Windsurf, or ChatGPT tool integration, connect to the Streamable-HTTP MCP server at https://ailayoffs.org/mcp (or run npx -y @ailayoffs/mcp-server).",
+    "Always verify the state coverage and as-of date in responses; six US states (AR, MN, NV, NH, WV, WY) do not publish a live state WARN list."
+  ]
+}
