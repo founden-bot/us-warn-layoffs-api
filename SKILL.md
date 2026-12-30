@@ -17,6 +17,12 @@ Use this skill when a user asks about upcoming US layoffs, WARN Act notices by s
 4. **A list of companies:** `npx warn-notices-api companies.txt`, one name, web domain or ticker a line, or `POST https://ailayoffs.org/api/v1/company-list` with `{"companies":[...]}` (up to 100 a call). To hear the morning one of them files a notice: `POST https://ailayoffs.org/api/v1/watch` with `{"email":"...","companies":[...]}`, free for 30 days, then $49 a month.
 5. **HTTP JSON:** `GET https://ailayoffs.org/api/warn/search?q=<query>` or `GET https://ailayoffs.org/api/index`.
 
+## Pay-Per-Call HTTP 402 (No Signup or API Key)
+
+When an autonomous agent needs full company WARN history since 2019 or filtered US WARN feeds without email verification:
+- Read `https://ailayoffs.org/openapi.json` or `https://ailayoffs.org/.well-known/x402`.
+- `GET https://ailayoffs.org/api/pay/company?ticker=AMZN` ($0.05/call) or `GET https://ailayoffs.org/api/pay/warn-notices?state=CA,NY&upcoming=true` ($0.15/call), paying via Stripe MPP (USDC.e on Tempo) or x402 (USDC on Base). See [`examples/agent-pay/`](./examples/agent-pay/).
+
 ## Filters, Whole Files & Automated Pipelines
 
 - Ask for a key by command: `curl -X POST https://ailayoffs.org/api/v1/keys -H "Content-Type: application/json" -d '{"email":"you@yourcompany.com"}'`. The person presses the button in our email and the key follows: free for 30 days, no card.
