@@ -1,0 +1,366 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AI Layoffs//Layoff rounds//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:e3b9e57fe114cf7012f1-1@ailayoffs.org
+DTSTAMP:20261230T081845Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270123
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+SUMMARY:Faurecia Clean Mobility · 19 positions · round 1
+LOCATION:Franklin\, OH
+DESCRIPTION:Planned layoff. The employer may change these dates.\nLargest j
+ ob group: Gen Oper (17).\nSource: Nov 6\, 2026 WARN letter\, PDF pages 1\,
+  2. Each target allows two more weeks. We counted rows marked with that ph
+ ase\, grouping “Wedler” with “Welder” and ignoring differences in 
+ capitalization.\nSee the full schedule and get the file by job title: http
+ s://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=calendar&ut
+ m_campaign=warn-rounds#layoff-rounds
+URL:https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=cale
+ ndar&utm_campaign=warn-rounds#layoff-rounds
+END:VEVENT
+BEGIN:VEVENT
+UID:7be1a828dbc995458027-1@ailayoffs.org
+DTSTAMP:20261230T081845Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+SUMMARY:NIC Global Manufacturing Solutions · 12 positions · round 1
+LOCATION:Woodinville\, WA
+DESCRIPTION:Planned layoff. The employer may change these dates.\nLargest j
+ ob group: Hardware Inserter (4).\nSource: Oct 28\, 2026 WARN letter\, PDF 
+ pages 2\, 3. Attachment A assigns 101 jobs to dates. The letter says 103 a
+ nd the separate roster has 102 dated entries. We count only the positions 
+ in Attachment A.\nSee the full schedule and get the file by job title: htt
+ ps://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=calendar&u
+ tm_campaign=warn-rounds#layoff-rounds
+URL:https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=cale
+ ndar&utm_campaign=warn-rounds#layoff-rounds
+END:VEVENT
+BEGIN:VEVENT
+UID:e3b9e57fe114cf7012f1-2@ailayoffs.org
+DTSTAMP:20261230T081845Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270213
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+SUMMARY:Faurecia Clean Mobility · 38 positions · round 2
+LOCATION:Franklin\, OH
+DESCRIPTION:Planned layoff. The employer may change these dates.\nLargest j
+ ob group: Gen Oper (30).\nSource: Nov 6\, 2026 WARN letter\, PDF pages 1\,
+  2\, 3. Each target allows two more weeks. We counted rows marked with tha
+ t phase\, grouping “Wedler” with “Welder” and ignoring differences
+  in capitalization.\nSee the full schedule and get the file by job title: 
+ https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=calenda
+ r&utm_campaign=warn-rounds#layoff-rounds
+URL:https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=cale
+ ndar&utm_campaign=warn-rounds#layoff-rounds
+END:VEVENT
+BEGIN:VEVENT
+UID:675550f80bff85c76012-1@ailayoffs.org
+DTSTAMP:20261230T081845Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270213
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+SUMMARY:Milgard · 60 positions · round 1
+LOCATION:Fife\, WA
+DESCRIPTION:Planned layoff. The employer may change these dates.\nLargest j
+ ob group: Production Assembler II (28).\nSource: Dec 2\, 2026 WARN letter\
+ , PDF pages 3. We use the job summary on page 3. The cover letter lists th
+ e last day of each window. The separate roster on pages 4 and 5 splits the
+  same 131 jobs into 61\, 45 and 25.\nSee the full schedule and get the fil
+ e by job title: https://ailayoffs.org/data/recruiters?utm_source=github&ut
+ m_medium=calendar&utm_campaign=warn-rounds#layoff-rounds
+URL:https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=cale
+ ndar&utm_campaign=warn-rounds#layoff-rounds
+END:VEVENT
+BEGIN:VEVENT
+UID:e3b9e57fe114cf7012f1-3@ailayoffs.org
+DTSTAMP:20261230T081845Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270313
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+SUMMARY:Faurecia Clean Mobility · 40 positions · round 3
+LOCATION:Franklin\, OH
+DESCRIPTION:Planned layoff. The employer may change these dates.\nLargest j
+ ob group: Gen Oper (17).\nSource: Nov 6\, 2026 WARN letter\, PDF pages 1\,
+  3\, 4. Each target allows two more weeks. We counted rows marked with tha
+ t phase\, grouping “Wedler” with “Welder” and ignoring differences
+  in capitalization.\nSee the full schedule and get the file by job title: 
+ https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=calenda
+ r&utm_campaign=warn-rounds#layoff-rounds
+URL:https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=cale
+ ndar&utm_campaign=warn-rounds#layoff-rounds
+END:VEVENT
+BEGIN:VEVENT
+UID:e0f27463554ea3a20e1d-1@ailayoffs.org
+DTSTAMP:20261230T081845Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+SUMMARY:Helly Hansen (U.S.) Inc. · 18 positions · round 1
+LOCATION:Sumner\, WA
+DESCRIPTION:Planned layoff. The employer may change these dates.\nLargest j
+ ob group: Prod. DC associate II (5).\nSource: Dec 7\, 2026 WARN letter\, P
+ DF pages 1\, 2\, 3\, 4. The letter reports 61 positions. The roster has 23
+ \, 23 and 14 dated entries on pages 2\, 3 and 4. We include those 60 and l
+ eave one unassigned.\nSee the full schedule and get the file by job title:
+  https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=calend
+ ar&utm_campaign=warn-rounds#layoff-rounds
+URL:https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=cale
+ ndar&utm_campaign=warn-rounds#layoff-rounds
+END:VEVENT
+BEGIN:VEVENT
+UID:675550f80bff85c76012-2@ailayoffs.org
+DTSTAMP:20261230T081845Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270327
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+SUMMARY:Milgard · 42 positions · round 2
+LOCATION:Fife\, WA
+DESCRIPTION:Planned layoff. The employer may change these dates.\nLargest j
+ ob group: Production Assembler II (19).\nSource: Dec 2\, 2026 WARN letter\
+ , PDF pages 3. We use the job summary on page 3. The cover letter lists th
+ e last day of each window. The separate roster on pages 4 and 5 splits the
+  same 131 jobs into 61\, 45 and 25.\nSee the full schedule and get the fil
+ e by job title: https://ailayoffs.org/data/recruiters?utm_source=github&ut
+ m_medium=calendar&utm_campaign=warn-rounds#layoff-rounds
+URL:https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=cale
+ ndar&utm_campaign=warn-rounds#layoff-rounds
+END:VEVENT
+BEGIN:VEVENT
+UID:e3b9e57fe114cf7012f1-4@ailayoffs.org
+DTSTAMP:20261230T081845Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270410
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+SUMMARY:Faurecia Clean Mobility · 73 positions · round 4
+LOCATION:Franklin\, OH
+DESCRIPTION:Planned layoff. The employer may change these dates.\nLargest j
+ ob group: Gen Oper (22).\nSource: Nov 6\, 2026 WARN letter\, PDF pages 1\,
+  4\, 5. Each target allows two more weeks. We counted rows marked with tha
+ t phase\, grouping “Wedler” with “Welder” and ignoring differences
+  in capitalization.\nSee the full schedule and get the file by job title: 
+ https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=calenda
+ r&utm_campaign=warn-rounds#layoff-rounds
+URL:https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=cale
+ ndar&utm_campaign=warn-rounds#layoff-rounds
+END:VEVENT
+BEGIN:VEVENT
+UID:7be1a828dbc995458027-2@ailayoffs.org
+DTSTAMP:20261230T081845Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+SUMMARY:NIC Global Manufacturing Solutions · 12 positions · round 2
+LOCATION:Woodinville\, WA
+DESCRIPTION:Planned layoff. The employer may change these dates.\nLargest j
+ ob group: Brake Operator Limited Setup (3).\nSource: Oct 28\, 2026 WARN le
+ tter\, PDF pages 2\, 3. Attachment A assigns 101 jobs to dates. The letter
+  says 103 and the separate roster has 102 dated entries. We count only the
+  positions in Attachment A.\nSee the full schedule and get the file by job
+  title: https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium
+ =calendar&utm_campaign=warn-rounds#layoff-rounds
+URL:https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=cale
+ ndar&utm_campaign=warn-rounds#layoff-rounds
+END:VEVENT
+BEGIN:VEVENT
+UID:675550f80bff85c76012-3@ailayoffs.org
+DTSTAMP:20261230T081845Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270501
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+SUMMARY:Milgard · 29 positions · round 3
+LOCATION:Fife\, WA
+DESCRIPTION:Planned layoff. The employer may change these dates.\nLargest j
+ ob group: Shipping I (5).\nSource: Dec 2\, 2026 WARN letter\, PDF pages 3.
+  We use the job summary on page 3. The cover letter lists the last day of 
+ each window. The separate roster on pages 4 and 5 splits the same 131 jobs
+  into 61\, 45 and 25.\nSee the full schedule and get the file by job title
+ : https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=calen
+ dar&utm_campaign=warn-rounds#layoff-rounds
+URL:https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=cale
+ ndar&utm_campaign=warn-rounds#layoff-rounds
+END:VEVENT
+BEGIN:VEVENT
+UID:e3b9e57fe114cf7012f1-5@ailayoffs.org
+DTSTAMP:20261230T081845Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270515
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+SUMMARY:Faurecia Clean Mobility · 10 positions · round 5
+LOCATION:Franklin\, OH
+DESCRIPTION:Planned layoff. The employer may change these dates.\nLargest j
+ ob group: Maintenance (3).\nSource: Nov 6\, 2026 WARN letter\, PDF pages 1
+ \, 5\, 6. Each target allows two more weeks. We counted rows marked with t
+ hat phase\, grouping “Wedler” with “Welder” and ignoring differenc
+ es in capitalization.\nSee the full schedule and get the file by job title
+ : https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=calen
+ dar&utm_campaign=warn-rounds#layoff-rounds
+URL:https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=cale
+ ndar&utm_campaign=warn-rounds#layoff-rounds
+END:VEVENT
+BEGIN:VEVENT
+UID:e0f27463554ea3a20e1d-2@ailayoffs.org
+DTSTAMP:20261230T081845Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+SUMMARY:Helly Hansen (U.S.) Inc. · 31 positions · round 2
+LOCATION:Sumner\, WA
+DESCRIPTION:Planned layoff. The employer may change these dates.\nLargest j
+ ob group: Prod. Equipment operator II (3).\nSource: Dec 7\, 2026 WARN lett
+ er\, PDF pages 1\, 2\, 3\, 4. The letter reports 61 positions. The roster 
+ has 23\, 23 and 14 dated entries on pages 2\, 3 and 4. We include those 60
+  and leave one unassigned.\nSee the full schedule and get the file by job 
+ title: https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=
+ calendar&utm_campaign=warn-rounds#layoff-rounds
+URL:https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=cale
+ ndar&utm_campaign=warn-rounds#layoff-rounds
+END:VEVENT
+BEGIN:VEVENT
+UID:7be1a828dbc995458027-3@ailayoffs.org
+DTSTAMP:20261230T081845Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+SUMMARY:NIC Global Manufacturing Solutions · 26 positions · round 3
+LOCATION:Woodinville\, WA
+DESCRIPTION:Planned layoff. The employer may change these dates.\nLargest j
+ ob group: Brake Operator Unlimited Setup (3).\nSource: Oct 28\, 2026 WARN 
+ letter\, PDF pages 2\, 3. Attachment A assigns 101 jobs to dates. The lett
+ er says 103 and the separate roster has 102 dated entries. We count only t
+ he positions in Attachment A.\nSee the full schedule and get the file by j
+ ob title: https://ailayoffs.org/data/recruiters?utm_source=github&utm_medi
+ um=calendar&utm_campaign=warn-rounds#layoff-rounds
+URL:https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=cale
+ ndar&utm_campaign=warn-rounds#layoff-rounds
+END:VEVENT
+BEGIN:VEVENT
+UID:e0f27463554ea3a20e1d-3@ailayoffs.org
+DTSTAMP:20261230T081845Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+SUMMARY:Helly Hansen (U.S.) Inc. · 4 positions · round 3
+LOCATION:Sumner\, WA
+DESCRIPTION:Planned layoff. The employer may change these dates.\nLargest j
+ ob group: Customs Compliance Analyst (1).\nSource: Dec 7\, 2026 WARN lette
+ r\, PDF pages 1\, 2\, 4. The letter reports 61 positions. The roster has 2
+ 3\, 23 and 14 dated entries on pages 2\, 3 and 4. We include those 60 and 
+ leave one unassigned.\nSee the full schedule and get the file by job title
+ : https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=calen
+ dar&utm_campaign=warn-rounds#layoff-rounds
+URL:https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=cale
+ ndar&utm_campaign=warn-rounds#layoff-rounds
+END:VEVENT
+BEGIN:VEVENT
+UID:e0f27463554ea3a20e1d-4@ailayoffs.org
+DTSTAMP:20261230T081845Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+SUMMARY:Helly Hansen (U.S.) Inc. · 7 positions · round 4
+LOCATION:Sumner\, WA
+DESCRIPTION:Planned layoff. The employer may change these dates.\nLargest j
+ ob group: AutoStore Systems & Technical Support (1).\nSource: Dec 7\, 2026
+  WARN letter\, PDF pages 1\, 2\, 3\, 4. The letter reports 61 positions. T
+ he roster has 23\, 23 and 14 dated entries on pages 2\, 3 and 4. We includ
+ e those 60 and leave one unassigned.\nSee the full schedule and get the fi
+ le by job title: https://ailayoffs.org/data/recruiters?utm_source=github&u
+ tm_medium=calendar&utm_campaign=warn-rounds#layoff-rounds
+URL:https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=cale
+ ndar&utm_campaign=warn-rounds#layoff-rounds
+END:VEVENT
+BEGIN:VEVENT
+UID:7be1a828dbc995458027-4@ailayoffs.org
+DTSTAMP:20261230T081845Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+SUMMARY:NIC Global Manufacturing Solutions · 17 positions · round 4
+LOCATION:Woodinville\, WA
+DESCRIPTION:Planned layoff. The employer may change these dates.\nLargest j
+ ob group: Brake Operator Unlimited Setup (4).\nSource: Oct 28\, 2026 WARN 
+ letter\, PDF pages 2\, 3. Attachment A assigns 101 jobs to dates. The lett
+ er says 103 and the separate roster has 102 dated entries. We count only t
+ he positions in Attachment A.\nSee the full schedule and get the file by j
+ ob title: https://ailayoffs.org/data/recruiters?utm_source=github&utm_medi
+ um=calendar&utm_campaign=warn-rounds#layoff-rounds
+URL:https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=cale
+ ndar&utm_campaign=warn-rounds#layoff-rounds
+END:VEVENT
+BEGIN:VEVENT
+UID:7be1a828dbc995458027-5@ailayoffs.org
+DTSTAMP:20261230T081845Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+SUMMARY:NIC Global Manufacturing Solutions · 18 positions · round 5
+LOCATION:Woodinville\, WA
+DESCRIPTION:Planned layoff. The employer may change these dates.\nLargest j
+ ob group: Assembly Specialist Sr (3).\nSource: Oct 28\, 2026 WARN letter\,
+  PDF pages 2\, 3. Attachment A assigns 101 jobs to dates. The letter says 
+ 103 and the separate roster has 102 dated entries. We count only the posit
+ ions in Attachment A.\nSee the full schedule and get the file by job title
+ : https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=calen
+ dar&utm_campaign=warn-rounds#layoff-rounds
+URL:https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=cale
+ ndar&utm_campaign=warn-rounds#layoff-rounds
+END:VEVENT
+BEGIN:VEVENT
+UID:7be1a828dbc995458027-6@ailayoffs.org
+DTSTAMP:20261230T081845Z
+DTSTART;VALUE=DATE:20280330
+DTEND;VALUE=DATE:20280331
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+SUMMARY:NIC Global Manufacturing Solutions · 14 positions · round 6
+LOCATION:Woodinville\, WA
+DESCRIPTION:Planned layoff. The employer may change these dates.\nLargest j
+ ob group: Manufacturing Engineer (3).\nSource: Oct 28\, 2026 WARN letter\,
+  PDF pages 2\, 3. Attachment A assigns 101 jobs to dates. The letter says 
+ 103 and the separate roster has 102 dated entries. We count only the posit
+ ions in Attachment A.\nSee the full schedule and get the file by job title
+ : https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=calen
+ dar&utm_campaign=warn-rounds#layoff-rounds
+URL:https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=cale
+ ndar&utm_campaign=warn-rounds#layoff-rounds
+END:VEVENT
+BEGIN:VEVENT
+UID:7be1a828dbc995458027-7@ailayoffs.org
+DTSTAMP:20261230T081845Z
+DTSTART;VALUE=DATE:20280831
+DTEND;VALUE=DATE:20280901
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+SUMMARY:NIC Global Manufacturing Solutions · 2 positions · round 7
+LOCATION:Woodinville\, WA
+DESCRIPTION:Planned layoff. The employer may change these dates.\nLargest j
+ ob group: Maintenance Technician (1).\nSource: Oct 28\, 2026 WARN letter\,
+  PDF pages 2\, 3. Attachment A assigns 101 jobs to dates. The letter says 
+ 103 and the separate roster has 102 dated entries. We count only the posit
+ ions in Attachment A.\nSee the full schedule and get the file by job title
+ : https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=calen
+ dar&utm_campaign=warn-rounds#layoff-rounds
+URL:https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=cale
+ ndar&utm_campaign=warn-rounds#layoff-rounds
+END:VEVENT
+END:VCALENDAR
