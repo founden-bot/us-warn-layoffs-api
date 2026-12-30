@@ -18,6 +18,14 @@ This repository documents how AI coding agents, research assistants, and B2B aut
 - **US WARN RSS 2.0 Feed:** `https://ailayoffs.org/warn-notices/feed.xml`
 - **Pages as text:** the main pages answer `Accept: text/markdown` with their figures, files and prices in short
 
+## Pay-Per-Call HTTP 402 Endpoints (Stripe MPP + x402, No Signup)
+
+- **Root OpenAPI 3.1 Discovery:** `https://ailayoffs.org/openapi.json`
+- **x402 Discovery Manifest:** `https://ailayoffs.org/.well-known/x402`
+- **`GET https://ailayoffs.org/api/pay/company?domain=|ticker=|name=` ($0.05/call):** full company layoff & US WARN dossier since 2019 (no 180-day trial cap).
+- **`GET https://ailayoffs.org/api/pay/warn-notices` ($0.15/call):** up to 250 enriched US WARN notices (up to 365 days) with state, metro, NAICS industry, domain, closure, and upcoming filters.
+- **Rails:** Stripe Machine Payments (MPP USDC.e on Tempo mainnet, hosted gas fee payer) and x402 (USDC on Base mainnet via PayAI). Invalid parameters return `400` before payment verification. Examples: [`examples/agent-pay/`](./examples/agent-pay/).
+
 ## With a Key (`AILAYOFFS_API_KEY`), Free for 30 Days
 
 A key needs no card and no checkout. Ask with the address of the person you work for; they press the button in our email and the key follows:
