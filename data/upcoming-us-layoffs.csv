@@ -116,8 +116,8 @@ Starts,Employer,Place,State,People,Site closes,Notice date,More from this state
 2026-12-31,Endeavors,Unknown/Unknown,Ohio,9,No,2026-10-29,https://ailayoffs.org/warn-notices/ohio?utm_source=sheet
 2026-12-31,"Family Endeavors, Inc",Coralville,Iowa,8,No,2026-10-29,https://ailayoffs.org/warn-notices/iowa?utm_source=sheet
 2026-12-31,"Family Endeavors, Inc.",Remote,Michigan,8,No,,https://ailayoffs.org/warn-notices/michigan?utm_source=sheet
-2026-12-31,"Ambulnz NY2, LLC.",Delaware,New York,7,Yes,2026-10-01,https://ailayoffs.org/warn-notices/new-york?utm_source=sheet
 2026-12-31,"Ambulnz NY2, LLC.",Ulster,New York,7,Yes,2026-10-01,https://ailayoffs.org/warn-notices/new-york?utm_source=sheet
+2026-12-31,"Ambulnz NY2, LLC.",Delaware,New York,7,Yes,2026-10-01,https://ailayoffs.org/warn-notices/new-york?utm_source=sheet
 2026-12-31,"Endeavors, Inc.",,Connecticut,7,No,2026-10-29,https://ailayoffs.org/warn-notices/connecticut?utm_source=sheet
 2026-12-31,"Family Endeavors, Inc.",Jefferson,Kentucky,7,No,2026-10-29,https://ailayoffs.org/warn-notices/kentucky?utm_source=sheet
 2026-12-31,"Ambulnz NY2, LLC.",Orange,New York,6,Yes,2026-10-01,https://ailayoffs.org/warn-notices/new-york?utm_source=sheet
@@ -125,8 +125,8 @@ Starts,Employer,Place,State,People,Site closes,Notice date,More from this state
 2026-12-31,"Family Endeavors, Inc.",,Minnesota,6,No,2026-10-29,https://ailayoffs.org/warn-notices/minnesota?utm_source=sheet
 2026-12-31,CNH Industrial America LLC,Burlington,Iowa,5,,2026-02-27,https://ailayoffs.org/warn-notices/iowa?utm_source=sheet
 2026-12-31,Endeavors,Location of CO workers not stated,Colorado,5,,2026-10-29,https://ailayoffs.org/warn-notices/colorado?utm_source=sheet
-2026-12-31,JVS SoCal,27233 Camp Plenty Road  Canyon Country CA 91351,California,5,No,2026-10-27,https://ailayoffs.org/warn-notices/california?utm_source=sheet
 2026-12-31,JVS SoCal,4680 San Fernando Road  Glendale CA 91204,California,5,No,2026-10-27,https://ailayoffs.org/warn-notices/california?utm_source=sheet
+2026-12-31,JVS SoCal,27233 Camp Plenty Road  Canyon Country CA 91351,California,5,No,2026-10-27,https://ailayoffs.org/warn-notices/california?utm_source=sheet
 2026-12-31,"Ambulnz NY2, LLC.",Dutchess,New York,4,Yes,2026-10-01,https://ailayoffs.org/warn-notices/new-york?utm_source=sheet
 2026-12-31,"Bowtech, LLC",Eugene,Oregon,4,Yes,2026-07-27,https://ailayoffs.org/warn-notices/oregon?utm_source=sheet
 2026-12-31,"Family Endeavors, Inc.",,Wisconsin,4,,2026-10-30,https://ailayoffs.org/warn-notices/wisconsin?utm_source=sheet
@@ -139,8 +139,8 @@ Starts,Employer,Place,State,People,Site closes,Notice date,More from this state
 2026-12-31,St. Louis Post-Dispatch,Maryland Heights,Missouri,3,Yes,2026-12-08,https://ailayoffs.org/warn-notices/missouri?utm_source=sheet
 2026-12-31,"Family Endeavors, Inc. (Endeavors)",,Nevada,2,No,2026-10-29,https://ailayoffs.org/warn-notices/nevada?utm_source=sheet
 2026-12-31,Schneider Electric,Tualatin,Oregon,2,Yes,2026-09-01,https://ailayoffs.org/warn-notices/oregon?utm_source=sheet
-2026-12-31,"Ambulnz NY2, LLC.",Rockland,New York,1,Yes,2026-10-01,https://ailayoffs.org/warn-notices/new-york?utm_source=sheet
 2026-12-31,"Ambulnz NY2, LLC.",Delaware,New York,1,Yes,2026-10-01,https://ailayoffs.org/warn-notices/new-york?utm_source=sheet
+2026-12-31,"Ambulnz NY2, LLC.",Rockland,New York,1,Yes,2026-10-01,https://ailayoffs.org/warn-notices/new-york?utm_source=sheet
 2026-12-31,Convey Health Solutions,,Missouri,1,No,2026-11-17,https://ailayoffs.org/warn-notices/missouri?utm_source=sheet
 2026-12-31,Northpointe Bank,Remote workers in Oregon,Oregon,1,No,2026-10-29,https://ailayoffs.org/warn-notices/oregon?utm_source=sheet
 2026-12-31,Pacific Source,Medford,Oregon,1,No,2026-10-20,https://ailayoffs.org/warn-notices/oregon?utm_source=sheet
@@ -166,6 +166,7 @@ Starts,Employer,Place,State,People,Site closes,Notice date,More from this state
 2027-01-03,The Madrona,1001 Westside Road  Healdsburg CA 95448,California,77,For a while,2026-10-23,https://ailayoffs.org/warn-notices/california?utm_source=sheet
 2027-01-03,Atlantic City Linen Supply LLC,Atlantic City,New Jersey,67,,,https://ailayoffs.org/warn-notices/new-jersey?utm_source=sheet
 2027-01-03,Mueller Water Products,"1200 Abernathy Rd NE, Atlanta, Georgia",Georgia,66,No,2026-11-10,https://ailayoffs.org/warn-notices/georgia?utm_source=sheet
+2027-01-03,"Ellison Institute, LLC dba Ellison Medical Institute",12414 Exposition Boulevard  Los Angeles CA 90064,California,13,No,2026-12-22,https://ailayoffs.org/warn-notices/california?utm_source=sheet
 2027-01-04,Ojai Valley Inn,905 Country Club Road  Ojai CA 93023,California,751,For a while,2026-10-21,https://ailayoffs.org/warn-notices/california?utm_source=sheet
 2027-01-04,"National Distribution Centers, LLC",3700 Indian Ave.  Perris CA 92571,California,167,Yes,2026-11-04,https://ailayoffs.org/warn-notices/california?utm_source=sheet
 2027-01-04,Pacific Coast Grill Inc.,2526 S Coast Hwy 101  Cardiff CA 92007,California,119,For a while,2026-10-30,https://ailayoffs.org/warn-notices/california?utm_source=sheet
@@ -192,6 +193,7 @@ Starts,Employer,Place,State,People,Site closes,Notice date,More from this state
 2027-01-05,Peraton,"9800 Savage Road Fort Mead, MD 20755",Maryland,26,No,2026-10-16,https://ailayoffs.org/warn-notices/maryland?utm_source=sheet
 2027-01-06,AES Corporation,690 N Studebaker Road  Long Beach CA 90803,California,28,No,2026-11-03,https://ailayoffs.org/warn-notices/california?utm_source=sheet
 2027-01-06,AES Corporation,21730 Newland Street  Huntington Beach CA 92646,California,13,No,2026-11-03,https://ailayoffs.org/warn-notices/california?utm_source=sheet
+2027-01-07,Pacifica Hospital of the Valley dba Pacifica Hospital,9449 San Fernando Rd.  Sun Valley CA 91352,California,714,Yes,2026-12-22,https://ailayoffs.org/warn-notices/california?utm_source=sheet
 2027-01-07,"WSA Entertainment, LLC dbaParq Nightclub and Restaurants",615 Broadway  San Diego CA 92101,California,78,Yes,2026-11-16,https://ailayoffs.org/warn-notices/california?utm_source=sheet
 2027-01-08,Faurecia Clean Mobility,Franklin/Warren,Ohio,180,Yes,2026-11-06,https://ailayoffs.org/warn-notices/ohio?utm_source=sheet
 2027-01-08,"Black Tie Event Services, Inc. dba StaffworkX","6060 Center Drive, 10th Floor  Los Angeles CA 90045",California,128,Yes,2026-11-10,https://ailayoffs.org/warn-notices/california?utm_source=sheet
@@ -252,7 +254,11 @@ Starts,Employer,Place,State,People,Site closes,Notice date,More from this state
 2027-01-15,"Sierra Monrovia Honda, LLC",821 E Central Ave.  Monrovia CA 91016,California,61,No,2026-11-16,https://ailayoffs.org/warn-notices/california?utm_source=sheet
 2027-01-15,"Sierra Monrovia CDJR, LLC",1450 S Shamrock Ave  Monrovia CA 91016,California,32,No,2026-11-16,https://ailayoffs.org/warn-notices/california?utm_source=sheet
 2027-01-15,HD Supply,1110 E Mill Street  San Bernardino CA 92408,California,25,Yes,2026-11-13,https://ailayoffs.org/warn-notices/california?utm_source=sheet
+2027-01-15,Merakey (65 Tom Polk Circle),65 Tom Polk Circle  Chico CA 95973,California,17,No,,https://ailayoffs.org/warn-notices/california?utm_source=sheet
+2027-01-15,Merakey (13961 Kelsey Dr),13961 Kelsey Dr  Chico CA 95973,California,12,No,,https://ailayoffs.org/warn-notices/california?utm_source=sheet
+2027-01-15,Merakey (3880 Marrow Ln.),3880 Marrow Ln. Suite 30  Chico CA 95928,California,12,No,,https://ailayoffs.org/warn-notices/california?utm_source=sheet
 2027-01-15,"Renewable Solar, Inc.",601 W. Grangeville Blvd.  Hanford CA 93230,California,11,No,2026-11-16,https://ailayoffs.org/warn-notices/california?utm_source=sheet
+2027-01-15,Merakey (1494 Archway),1494 Archway  Chico CA 95973,California,10,No,,https://ailayoffs.org/warn-notices/california?utm_source=sheet
 2027-01-16,Ralphs Food 4 Less,914 W. Orangethorpe Ave.  Fullerton CA 92832,California,76,Yes,2026-11-20,https://ailayoffs.org/warn-notices/california?utm_source=sheet
 2027-01-16,"Quince & Co, LLC",490 Pacific Avenue  San Francisco CA 94133,California,34,For a while,2026-11-03,https://ailayoffs.org/warn-notices/california?utm_source=sheet
 2027-01-17,"Crunchbase, Inc.","564 Market Street, Suite 500  San Francisco CA 94104",California,67,No,2026-11-18,https://ailayoffs.org/warn-notices/california?utm_source=sheet
@@ -390,6 +396,8 @@ Starts,Employer,Place,State,People,Site closes,Notice date,More from this state
 2027-02-12,"Commowealth Equity Services, LLC (Commonwealth)","Waltham, MA",Massachusetts,297,,2026-12-11,https://ailayoffs.org/warn-notices/massachusetts?utm_source=sheet
 2027-02-12,Milgard Windows and Doors,Fife,Washington,131,No,2026-12-02,https://ailayoffs.org/warn-notices/washington?utm_source=sheet
 2027-02-12,Broadcom Inc.,3421 Hillview Ave.  Palo Alto CA 94304,California,122,No,2026-12-03,https://ailayoffs.org/warn-notices/california?utm_source=sheet
+2027-02-12,"GoPro, Inc.",3025 Clearview Way  San Mateo CA 94402,California,19,No,,https://ailayoffs.org/warn-notices/california?utm_source=sheet
+2027-02-12,"GoPro, Inc.","5600 Avenida Encinas, Suite 100  Carlsbad CA 92008",California,6,No,,https://ailayoffs.org/warn-notices/california?utm_source=sheet
 2027-02-13,"Pocahontas Coal Company, LLC d/b/a Affinity Coal Company",Midway,West Virginia,271,Yes,2026-12-15,https://ailayoffs.org/warn-notices/west-virginia?utm_source=sheet
 2027-02-13,Wellmore Energy Company LLC,Buchanan County VA,Virginia,23,Yes,2026-12-15,https://ailayoffs.org/warn-notices/virginia?utm_source=sheet
 2027-02-14,Barclays Services Corporation,Whippany,New Jersey,75,,,https://ailayoffs.org/warn-notices/new-jersey?utm_source=sheet
@@ -413,6 +421,7 @@ Starts,Employer,Place,State,People,Site closes,Notice date,More from this state
 2027-02-19,"Stryker Employment Company, LLC",Lakeland,Florida,8,Yes,2026-12-16,https://ailayoffs.org/warn-notices/florida?utm_source=sheet
 2027-02-22,Lisinski Law Firm,Dublin/Franklin,Ohio,119,Yes,2026-12-23,https://ailayoffs.org/warn-notices/ohio?utm_source=sheet
 2027-02-26,Everidge Inc.,8886 White Oak Ave  Rancho Cucamonga CA 91730,California,90,Yes,2026-10-25,https://ailayoffs.org/warn-notices/california?utm_source=sheet
+2027-02-26,Broadcom Inc.,270 Innovation Drive  San Jose CA 95134,California,62,No,2026-12-21,https://ailayoffs.org/warn-notices/california?utm_source=sheet
 2027-02-26,"Bowtech, LLC",Eugene,Oregon,3,Yes,2026-07-27,https://ailayoffs.org/warn-notices/oregon?utm_source=sheet
 2027-02-28,Saddle Creek Corp.,Fort Worth,Texas,309,,2026-12-28,https://ailayoffs.org/warn-notices/texas?utm_source=sheet
 2027-02-28,UnityPoint Health,West Des Moines (Polk County),Iowa,229,No,2026-07-28,https://ailayoffs.org/warn-notices/iowa?utm_source=sheet
@@ -423,8 +432,8 @@ Starts,Employer,Place,State,People,Site closes,Notice date,More from this state
 2027-02-28,Morrison Child and Family Services,"HS/PRS - Morrison Home Study and Post, Portland",Oregon,42,No,2026-10-30,https://ailayoffs.org/warn-notices/oregon?utm_source=sheet
 2027-02-28,FAC Management Group LLC,Bronx,New York,35,Yes,2026-11-30,https://ailayoffs.org/warn-notices/new-york?utm_source=sheet
 2027-02-28,UnityPoint Health,Unknown - Remote Employees,Wisconsin,17,No,2026-08-04,https://ailayoffs.org/warn-notices/wisconsin?utm_source=sheet
-2027-02-28,UnityPoint Health,Madison,Wisconsin,1,No,2026-08-04,https://ailayoffs.org/warn-notices/wisconsin?utm_source=sheet
 2027-02-28,UnityPoint Health,Dubuque,Iowa,1,No,2026-07-28,https://ailayoffs.org/warn-notices/iowa?utm_source=sheet
+2027-02-28,UnityPoint Health,Madison,Wisconsin,1,No,2026-08-04,https://ailayoffs.org/warn-notices/wisconsin?utm_source=sheet
 2027-03-01,Federal Express Corporation - Rowland Heights,1081 Fullerton Rd.  Rowland Heights CA 91748,California,142,Yes,2026-11-30,https://ailayoffs.org/warn-notices/california?utm_source=sheet
 2027-03-01,Federal Express Corporation,3333 Grand Ave  Los Angeles CA 90007,California,126,Yes,2026-11-30,https://ailayoffs.org/warn-notices/california?utm_source=sheet
 2027-03-01,Penske Logistics LLC (El Paso),El Paso,Texas,110,,2026-11-17,https://ailayoffs.org/warn-notices/texas?utm_source=sheet
