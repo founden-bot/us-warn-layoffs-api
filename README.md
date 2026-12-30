@@ -6,6 +6,7 @@ US employers must tell their state about 60 days before a big layoff or a closin
 | --- | --- |
 | All states in one spreadsheet, free | [The last 12 months as one CSV](https://github.com/founden-bot/us-warn-layoffs-api/releases/download/all-states/us-warn-notices-last-12-months.csv) |
 | One state, such as California, Texas or Ohio | [A small CSV for every state](https://github.com/founden-bot/us-warn-layoffs-api/tree/main/data/us-warn-notices-by-state) |
+| Which Ohio jobs are affected in each round | [Two employers, 330 jobs by title and date](examples/ohio-layoffs-2027), Excel and CSV |
 | Only layoffs that have not started yet | [The next 90 days](https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/upcoming-us-layoffs.csv) |
 | Only factories, warehouses, stores and offices that close | [The closing sites](https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-closing-sites.csv) |
 | New notices every morning, by API | [WARN notices API](https://ailayoffs.org/data/warn-notices-api?utm_source=github&utm_medium=readme), free for 30 days |
