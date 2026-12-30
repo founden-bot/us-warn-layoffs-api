@@ -343,6 +343,16 @@ curl -H "Authorization: Bearer $AILAYOFFS_API_KEY"   "https://ailayoffs.org/api/
 curl -H "Authorization: Bearer $AILAYOFFS_API_KEY"   "https://ailayoffs.org/api/licensed/warn-notices-by-ticker.csv"   -o warn-by-ticker-2019-2026.csv
 ```
 
+## Pay per call for AI agents (no API key or signup)
+
+Autonomous AI agents can query full WARN history since 2019 or filtered US WARN feeds per request via HTTP `402 Payment Required`, paying with **Stripe Machine Payments (MPP USDC.e on Tempo)** or **x402 (USDC on Base)**:
+
+- **OpenAPI 3.1 discovery:** `https://ailayoffs.org/openapi.json`
+- **x402 manifest:** `https://ailayoffs.org/.well-known/x402`
+- **`GET https://ailayoffs.org/api/pay/company?ticker=AMZN` ($0.05/call):** complete company WARN history since 2019, global job cuts graded for AI attribution, employer AI statements, tickers, and domains.
+- **`GET https://ailayoffs.org/api/pay/warn-notices?state=CA,NY&upcoming=true` ($0.15/call):** up to 250 enriched US WARN notices (up to 365 days), filterable by state, metro, NAICS industry, domain, closure, or upcoming effective date.
+- **Runnable Node.js (MPP) and Python (x402) examples:** [`examples/agent-pay/`](./examples/agent-pay/)
+
 ## More
 
 - **For newsrooms and HR teams:** [how to reprint, state feeds and a tracker to embed](./NEWSROOMS_HR_GUIDE.md)
