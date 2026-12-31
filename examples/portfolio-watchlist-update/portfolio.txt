@@ -1,0 +1,13 @@
+# Sample institutional credit & equity portfolio (tickers, domains, or parent names)
+TMO
+AMTM
+Owens & Minor
+GM
+CNH
+ABBV
+BA
+GPRO
+BYND
+EYPT
+Compass Group
+UNH
