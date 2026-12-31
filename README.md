@@ -15,6 +15,7 @@ US employers must tell their state about 60 days before a big layoff or a closin
 | An email when a company on your own list files a notice | [Nine alert services compared, with prices](WARN_NOTICE_ALERTS.md) |
 | Detect meaningful changes in a WARN watchlist (revisions, moved dates, merges) | [Weekly watchlist change detector](examples/watchlist-change-detector) and [interactive Dec 19-26 proof](https://ailayoffs.org/data/warn-changes?utm_source=github&utm_medium=readme) |
 | Defend a 2026 vs 2025 year-over-year layoff comparison across identical places and coverage | [January briefing YoY kit](examples/yoy-2026-briefing) and [interactive coverage stress test](https://ailayoffs.org/data/yoy-comparison?utm_source=github&utm_medium=readme) |
+| Maintain a live portfolio watchlist with traceable WARN, SEC 8-K, and PDF letter updates | [Portfolio watchlist update kit](examples/portfolio-watchlist-update) and [interactive portfolio workbench](https://ailayoffs.org/data/portfolio-watch?utm_source=github&utm_medium=readme) |
 | The job titles being cut and whom to contact | [The Data Pass](https://ailayoffs.org/pricing?utm_source=github&utm_medium=readme#pro-plans), $99 a month |
 
 ## The same notices, by kind of work
