@@ -1,6 +1,12 @@
-# US WARN notices: every state in one free CSV, and an API
+# US WARN notices
+## Supplier site wind-downs, closures & WARN amendments (procurement & vendor risk)
 
-US employers must tell their state about 60 days before a big layoff or a closing. These are the WARN notices. We read the lists of 44 states and Washington DC every day and put them in the same columns. Here you find them as free files, by API, and inside Excel, Google Sheets, Claude and ChatGPT.
+Primary-source US WARN audit distinguishing permanent supplier site closures (3,032 active 2025-2026 closures) from temporary shutdowns (61), verified stays-open transfers (22), partial layoffs (3,917), later amendments (22.4%), and closure-blind US states (27.3% across 18 states).
+
+- **Interactive supplier checker (up to 12 suppliers free):** [ailayoffs.org/data/supplier-risk](https://ailayoffs.org/data/supplier-risk?utm_source=github&utm_medium=readme&utm_campaign=supplier-risk)
+- **Morning supplier alerts ($49/mo, 30 days free):** [Customer & Supplier Watch](https://ailayoffs.org/customer-watch?utm_source=github&utm_medium=readme&utm_campaign=supplier-risk)
+- **Files in `data/`:** `supplier_site_wind_downs.csv`, `supplier_amendments_and_rescissions.csv`, `supplier_closure_vs_reduction_summary.csv`, and `verify_supplier_sites.py`
+ust tell their state about 60 days before a big layoff or a closing. These are the WARN notices. We read the lists of 44 states and Washington DC every day and put them in the same columns. Here you find them as free files, by API, and inside Excel, Google Sheets, Claude and ChatGPT.
 
 | You want | Go to |
 | --- | --- |
