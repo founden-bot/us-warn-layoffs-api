@@ -24,6 +24,18 @@ ust tell their state about 60 days before a big layoff or a closing. These are t
 | Maintain a live portfolio watchlist with traceable WARN, SEC 8-K, and PDF letter updates | [Portfolio watchlist update kit](examples/portfolio-watchlist-update) and [interactive portfolio workbench](https://ailayoffs.org/data/portfolio-watch?utm_source=github&utm_medium=readme) |
 | The job titles being cut and whom to contact | [The Data Pass](https://ailayoffs.org/pricing?utm_source=github&utm_medium=readme#pro-plans), $99 a month |
 
+<!-- january-2027-warn-start -->
+## January 2027 US WARN Restructuring Wave (2026-12-31)
+
+Live sample of **185 US WARN notices** (**18,639 workers** across **30 states**, **72 public tickers**, **37 S&P 500**, **74 permanent closures**) scheduled for January 2027, plus **173 newly filed 30-day notices**:
+
+- [`data/january_2027_warn_sample.csv`](data/january_2027_warn_sample.csv): 25-row production-schema sample of scheduled January 2027 US WARN filings
+- [`data/recent_30d_warn_filings_sample.csv`](data/recent_30d_warn_filings_sample.csv): 25-row sample of newly filed 30-day US WARN notices
+- [`data/january_2027_state_coverage.csv`](data/january_2027_state_coverage.csv): State-by-state freshness, ticker, domain, job-title, and HR-contact coverage matrix
+- [`data/verify_january_2027_warn.py`](data/verify_january_2027_warn.py): Python script verifying live counts via `/api/fresh-warn`
+- **Interactive workbench & $99/mo CSV & API Data Pass:** https://ailayoffs.org/data/january-warn-feed?utm_source=github&utm_medium=dataset&utm_campaign=january-2027-warn-wave | [Pricing ($99/mo & $249/mo Team Pass)](https://ailayoffs.org/pricing?utm_source=github&utm_medium=dataset&utm_campaign=january-2027-warn-wave#pro-plans)
+<!-- january-2027-warn-end -->
+
 ## The same notices, by kind of work
 
 Each list is free by email for 30 days, without a card.
