@@ -1,21 +1,21 @@
 supplier,domain,industry_title,total_filings,permanent_closures,partial_reductions,temporary_shutdowns,closure_unspecified,amended_count,latest_effective_date,sample_closure_site,sample_reduction_site
-Amazon,amazon.com,General Merchandise Retailers,200,54,144,0,2,27,2027-01-31,"Port Saint Lucie, FL","15120 Valley Blvd.  La Puente CA 91746, CA"
-Conduent,conduent.com,Administrative and Support Services,72,2,20,0,50,4,2027-01-21,"Broome, NY","375 Beale Street  San Francisco CA 94105, CA"
-Wells Fargo,wellsfargo.com,Credit Intermediation and Related Activities,67,1,23,0,43,5,2027-01-09,"Walker Rd., Hillsboro, OR","Roanoke VA, VA"
+Amazon,amazon.com,General Merchandise Retailers,200,55,143,0,2,27,2027-01-31,15120 Valley Blvd.  La Puente CA 91746,"Sumner, Pasco, Bellevue, Redmond, Seattle and Remote, WA"
+Conduent,conduent.com,Administrative and Support Services,72,2,20,0,50,4,2027-01-21,"Broome, NY",375 Beale Street  San Francisco CA 94105
+Wells Fargo,wellsfargo.com,Credit Intermediation and Related Activities,67,1,23,0,43,5,2027-01-09,"Walker Rd., Hillsboro, OR",Roanoke VA
 Republic National Distributing Company,rndc-usa.com,"Merchant Wholesalers, Nondurable Goods",53,25,10,0,18,13,2026-12-08,"Portland, OR","Jefferson County - Louisville, KY"
 Jenius Bank,jeniusbank.com,Credit Intermediation and Related Activities,46,12,9,0,25,4,2026-10-09,"Various, PA","277 Park Ave, New York, New York, GA"
-FedEx,fedex.com,Couriers and Messengers,43,26,2,0,15,5,2027-03-01,"2451 Palm D.  Signal Hill CA 90755, CA","5255 Falcon Drive Salisbury, MD 21804, MD"
-Sodexo,sodexo.com,Food Services and Drinking Places,41,10,8,0,22,3,2027-03-27,"West Chester/Butler, OH","300 E. Warwick Drive, Alma, MI 48801, MI"
-Nordstrom,nordstrom.com,Credit Intermediation and Related Activities,39,3,15,0,19,6,2026-10-05,"Lombard, IL","N/A, WI"
-Endeavors,endeavors.org,Social Assistance,28,2,13,0,13,3,2027-01-21,"Statewide VA, VA","New York, NY"
-Corteva Agriscience,corteva.com,Chemical Manufacturing,28,3,24,0,1,3,2027-01-08,"901 Loveridge Road  Pittsburg CA 94565, CA","901 Loveridge Road  Pittsburg CA 94565, CA"
-Safeway,safeway.com,Food and Beverage Retailers,25,7,6,0,12,5,2026-12-20,"905 South 34th Street  Richmond CA 94804, CA","5918 Stoneridge Mall Road  Pleasanton CA 94588, CA"
+FedEx,fedex.com,Couriers and Messengers,43,26,2,0,15,5,2027-03-01,2451 Palm D.  Signal Hill CA 90755,"5255 Falcon Drive Salisbury, MD 21804"
+Sodexo,sodexo.com,Food Services and Drinking Places,41,10,8,0,22,3,2027-03-27,"West Chester/Butler, OH","300 E. Warwick Drive, Alma, MI 48801"
+Nordstrom,nordstrom.com,Credit Intermediation and Related Activities,39,3,15,0,19,6,2026-10-05,"Lombard, IL",Wisconsin
+Endeavors,endeavors.org,Social Assistance,28,2,13,0,13,3,2027-01-21,Statewide VA,"New York, NY"
+Corteva Agriscience,corteva.com,Chemical Manufacturing,28,3,24,0,1,3,2027-01-08,901 Loveridge Road  Pittsburg CA 94565,901 Loveridge Road  Pittsburg CA 94565
+Safeway,safeway.com,Food and Beverage Retailers,25,7,6,0,12,5,2026-12-20,905 South 34th Street  Richmond CA 94804,5918 Stoneridge Mall Road  Pleasanton CA 94588
 Amentum,amentum.com,"Professional, Scientific, and Technical Services",24,4,10,0,10,5,2027-03-01,"Rural Alliance (Pueblo), CO","Christian, KY"
-Cayuga Centers,cayugacenters.org,Social Assistance,21,9,7,0,5,7,2027-01-04,"2601 N. Howard Street, Suite 310 Baltimore, MD 21218, MD","Cayuga, NY"
-UPS,ups.com,Couriers and Messengers,20,3,11,0,6,4,2027-01-29,"Jefferson County - Louisville, KY","1380 Shore Street  West Sacramento CA 95691, CA"
-Blue Diamond Growers,bluediamond.com,Food Manufacturing,17,16,1,0,0,3,2027-01-29,"1802 C Street  Sacramento CA 95811, CA","1802 C Street  Sacramento CA 95811, CA"
+Cayuga Centers,cayugacenters.org,Social Assistance,21,9,7,0,5,7,2027-01-04,"2601 N. Howard Street, Suite 310 Baltimore, MD 21218","Cayuga, NY"
+UPS,ups.com,Couriers and Messengers,20,3,11,0,6,4,2027-01-29,"Jefferson County - Louisville, KY",1380 Shore Street  West Sacramento CA 95691
+Blue Diamond Growers,bluediamond.com,Food Manufacturing,17,16,1,0,0,3,2027-01-29,1802 C Street  Sacramento CA 95811,1802 C Street  Sacramento CA 95811
 Essendant,essendant.com,"Merchant Wholesalers, Nondurable Goods",17,10,1,0,6,2,2026-10-03,"Chester, PA","Riverside County, CA"
-National Distribution Centers,,Warehousing and Storage,16,11,3,0,2,4,2027-01-30,"1000 W. 190th Street  Torrance CA 90502, CA","Groveport/Franklin, OH"
-Thermo Fisher Scientific,thermofisher.com,Computer and Electronic Product Manufacturing,13,3,6,0,4,5,2026-12-31,"Franklin, MA, MA","Middleton, WI"
+National Distribution Centers,,Warehousing and Storage,16,10,3,0,2,4,2027-01-30,3700 Indian Ave.  Perris CA 92571,"Groveport/Franklin, OH"
+Thermo Fisher Scientific,thermofisher.com,Computer and Electronic Product Manufacturing,13,3,6,0,4,5,2028-03-31,"Asheville, NC","Middleton, WI"
 Optum,optum.com,Ambulatory Health Care Services,13,2,3,0,8,3,2026-12-07,"Moline, IL","Ventura County, CA"
 Kroger,kroger.com,Food and Beverage Retailers,13,6,2,0,5,0,2027-02-01,"3288 Corunna Road, Flint, MI 48532 (Store #404), MI","Blue Ash/Hamilton, OH"
