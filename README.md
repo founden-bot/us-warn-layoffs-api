@@ -102,7 +102,7 @@ Each row has the employer, place, state, notice date, first day of the layoff, w
 
 ## Hiring by state and date in Excel
 
-[**Download the Excel hiring planner**](https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-layoff-planner.xlsx). For January 2027, choose Ohio and a minimum of 100 jobs. You’ll see 4 notices covering 599 stated jobs. A first layoff date can be just one round of cuts. The workbook links to weekly email updates for the whole state, free for 30 days without a card. [Six California entries added to the January file](https://github.com/founden-bot/us-warn-layoffs-api/tree/main/examples/january-2027-update) explain the increase of 778 listed jobs between December 26 and 30. Four sites had 2023 notice dates. [Follow daily changes by CSV or API for $99 a month](https://ailayoffs.org/data?utm_source=github&utm_medium=dataset&utm_campaign=ca-dates#pro-plans).
+[**Download the Excel hiring planner**](https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-layoff-planner.xlsx). For February 2027, choose Ohio and a minimum of 100 jobs. You’ll see 1 notice covering 119 stated jobs. A first layoff date can be just one round of cuts. The workbook links to weekly email updates for the whole state, free for 30 days without a card. [Six California entries added to the January file](https://github.com/founden-bot/us-warn-layoffs-api/tree/main/examples/january-2027-update) explain the increase of 778 listed jobs between December 26 and 30. Four sites had 2023 notice dates. [Follow daily changes by CSV or API for $99 a month](https://ailayoffs.org/data?utm_source=github&utm_medium=dataset&utm_campaign=ca-dates#pro-plans).
 
 ## Every US layoff still ahead, in Google Sheets with one formula
 
@@ -110,7 +110,7 @@ Each row has the employer, place, state, notice date, first day of the layoff, w
 =IMPORTDATA("https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/upcoming-us-layoffs.csv")
 ```
 
-**457 US WARN notices covering 43,215 stated jobs** have effective dates between December 30, 2026 and March 30, 2027.
+**321 US WARN notices covering 31,601 stated jobs** have effective dates between January 2, 2027 and April 2, 2027.
 
 Paste it in the first cell of an empty sheet. The columns are the start date, employer, place, state, people, whether the site closes, and the notice date. The file is renewed every week. For one state only:
 
@@ -407,7 +407,7 @@ Autonomous AI agents can query full WARN history since 2019 or filtered US WARN 
 - **For sales teams:** the layoffs by company website for [Clay, HubSpot and Salesforce](https://ailayoffs.org/data/revops), a [playbook](examples/clay-revops-signal-playbook.md) and workflows for n8n ([one](examples/n8n-revops-layoff-signals.json), [two](examples/n8n-revops-warn-workflow.json))
 - **For recruiters:** [upcoming layoffs by kind of job and city](https://ailayoffs.org/data/recruiters)
 - **For stock research:** [layoffs around earnings dates](https://ailayoffs.org/data/earnings-watch), a [sample](dataset/earnings-watch-sp500-q4-jan-sample.csv) and a [first script](examples/earnings_watch_quickstart.py)
-- **Free snapshot of the next 90 days (457 notices, 43,215 stated jobs, as of December 30, 2026, CSV):** [Kaggle](https://www.kaggle.com/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices) | [Hugging Face](https://huggingface.co/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices)
+- **Free snapshot of the next 90 days (321 notices, 31,601 stated jobs, as of January 2, 2027, CSV):** [Kaggle](https://www.kaggle.com/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices) | [Hugging Face](https://huggingface.co/datasets/ailayoffs/upcoming-us-layoffs-2027-warn-notices)
 - **State by state in your feed reader:** `https://ailayoffs.org/warn-notices/<state>/feed.xml`, or [all of them at once](https://ailayoffs.org/warn-notices/feeds.opml)
 - **2027 so far by state and month:** [CSV](data/us_warn_2027_by_state_and_month.csv), [by industry](data/sector-summary-2026-2027.json), [a sample with both](data/warn-ai-layoffs-2026-2027-sector-sample.csv) and [the first quarter in short](Q1_2027_WARN_BRIEF.md)
 - **For people who lost their job:** [what notice and severance you can count on in your state](https://ailayoffs.org/severance-check), free
