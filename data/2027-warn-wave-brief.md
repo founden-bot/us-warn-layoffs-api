@@ -1,40 +1,50 @@
-# US WARN notices by sector, state and 2027 effective date
+# US WARN Notices & 2027 Restructuring Wave Brief (as of 2027-01-02)
 
-As of **December 27, 2026**, US employers had reported **17,183 jobs in 178 notices** with January 2027 effective dates. The full first quarter includes January and totals **29,925 jobs in 307 notices**. We matched 141 of those notices to stock tickers.
+Primary-source count of dated US WARN Act filings across **47 states and Washington DC**, refreshed live daily at [ailayoffs.org/api/briefs/2027-warn-wave](https://ailayoffs.org/api/briefs/2027-warn-wave?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-brief).
 
-| 2027 effective dates | Notices | Jobs stated | Unknown headcounts | Notices with a ticker |
-| --- | ---: | ---: | ---: | ---: |
-| January 1 to 15 | 106 | 9,211 | 0 | 42 |
-| January | 178 | 17,183 | 1 | 71 |
-| January to March | 307 | 29,925 | 1 | 141 |
-| January to December | 322 | 31,509 | 1 | 152 |
+| 2027 effective window | WARN notices | Employers | States | Workers stated | Site closures | Public ticker matches |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| January 1 to 15, 2027 | 119 | 89 | 25 | 10,905 | 38 | 42 |
+| Full January 2027 | 191 | 153 | 31 | 18,877 | 75 | 72 |
+| Full Q1 2027 (Jan to Mar) | 328 | 260 | 33 | 32,422 | 137 | 145 |
+| Full Year 2027 scheduled | 343 | 272 | 33 | 34,006 | 145 | 156 |
 
-[January calendar](https://ailayoffs.org/layoffs/january-2027?utm_source=github&utm_medium=dataset&utm_campaign=jan27-revisions) · [January employer CSV with changes since December 19](https://huggingface.co/datasets/ailayoffs/january-2027-warn-revisions) · [Current first-quarter totals and sample](https://ailayoffs.org/api/sector-explorer?window=q1-2027&stream=warn)
+## Files refreshed in this repository (2027-01-02)
 
-## How to get daily employer records with stock tickers
+- [`data/us_warn_2027_by_state_and_month.csv`](us_warn_2027_by_state_and_month.csv): Non-overlapping 2027 WARN counts by state and month (as of 2027-01-02)
+- [`data/january_2027_top_employers_2027-01-02.csv`](january_2027_top_employers_2027-01-02.csv): Largest January 2027 US WARN filings with stock tickers, NAICS sector, site closure flag, and primary state filing URL
+- Live API (Markdown, JSON, or CSV): `https://ailayoffs.org/api/briefs/2027-warn-wave` (`?format=json` or `?format=csv`)
+- Fixed archival snapshots (immutable DOIs): January employer list [10.5281/zenodo.25677671](https://doi.org/10.5281/zenodo.25677671); December 27 sector and state summary [10.5281/zenodo.25677672](https://doi.org/10.5281/zenodo.25677672); Q1 occupation and AI exposure [10.5281/zenodo.25734985](https://doi.org/10.5281/zenodo.25734985)
 
-The [AI Layoffs CSV & API Data Pass](https://ailayoffs.org/pricing?from=gh-sector-27&utm_source=github&utm_medium=dataset&utm_campaign=jan27-revisions#pro-plans) costs **$99 per month for one person or $249 per month for five seats**. In the daily feed, use the state-listed effective date to select events and the employer name as filed to check parent company matches. One ticker can cover several subsidiaries or facilities. The free files here stay dated so you can reproduce a result.
+## Largest January 2027 US WARN filings (2027-01-02)
 
-## What the files cover
+| Employer as filed | Ticker | State | Workers stated | Effective date | Site closure |
+| --- | --- | --- | ---: | --- | --- |
+| Boeing | NYSE:BA | WA | 835 | 2027-01-22 | No |
+| Ojai Valley Inn | Private/Unmatched | CA | 751 | 2027-01-04 | Yes |
+| BEST Crowd Management Inc. | Private/Unmatched | AL | 716 | 2027-01-02 | No |
+| Pacifica Hospital of the Valley dba Pacifica Hospital | Private/Unmatched | CA | 714 | 2027-01-07 | Yes |
+| UNM Medical Group | Private/Unmatched | NM | 678 | 2027-01-01 | No |
+| Children's Place Distribution | OTC:PLCEQ | AL | 593 | 2027-01-05 | Yes |
+| Wellpath Corporate Office | Private/Unmatched | KY | 548 | 2027-01-13 | No |
+| Qualcomm Incorporated | Nasdaq:QCOM | CA | 442 | 2027-01-12 | No |
+| Conagra Brands, Inc. | NYSE:CAG | MO | 442 | 2027-01-15 | Yes |
+| WHC Payroll Company, dba The Westin Seattle | Private/Unmatched | WA | 423 | 2027-01-26 | No |
+| Owens & Minor (Avid Medical LLC) | Private/Unmatched | VA | 419 | 2027-01-29 | Yes |
+| Dole Packaged Foods LLC | TSE:8001 | CA | 404 | 2027-01-20 | Yes |
+| Catholic Charities of the Archdiocese of Galveston-Houston (Houston) | Private/Unmatched | TX | 380 | 2027-01-12 | No |
+| Keystone RV Company | NYSE:THO | OR | 353 | 2027-01-31 | Yes |
+| General Motors, LLC - Lansing Region | Nasdaq:GM | MI | 350 | 2027-01-14 | No |
 
-* The state and month CSV covers all 2027 effective dates we had on file on December 27. It includes 82 state-months. An absent row means we have no dated notice for that state and month. Add notice and job counts across months. A single employer may appear in several months or states.
-* The 150-row CSV is a sample by size. It contains the 60 largest January notices, the 40 largest February and March notices combined and the 50 largest dated 2026 notices in our current pool. Use the summary JSON or state-month file for totals.
-* The sector table and JSON use the full pool of 1,758 notices, covering 155,184 stated jobs. It combines recent filings from the past 180 days, upcoming notices and the 2027 file, with duplicates removed. Coverage for 2026 is partial. We assigned an industry code to 1,690 employers' notices using the North American Industry Classification System (NAICS). Industry classifications are our estimates.
-* Each WARN notice counts once. Jobs are summed where stated. A closure may be temporary. The filing or receipt date can precede the effective date by months. The state identifies the reporting jurisdiction. Notices cannot establish final job losses or an AI cause.
+## Direct B2B Buyer Access (Self-Serve Stripe, Instant Delivery)
 
-| Sector | Pool notices | Pool jobs stated | Pool closures | January notices |
-| --- | ---: | ---: | ---: | ---: |
-| Manufacturing, Aerospace & Auto | 435 | 40,170 | 208 | 35 |
-| Retail, E-Commerce & Hospitality | 200 | 21,528 | 106 | 34 |
-| Healthcare, Pharma & Biotech | 311 | 19,698 | 60 | 22 |
-| Consulting, Legal & IT Services | 209 | 16,678 | 46 | 17 |
-| Software, Cloud & AI | 113 | 9,799 | 24 | 19 |
-| Logistics, Warehousing & Travel | 113 | 9,612 | 53 | 14 |
-| Banking, Fintech & Insurance | 112 | 8,671 | 19 | 15 |
-| Media, Telecom & Gaming | 54 | 7,145 | 19 | 4 |
-| Education & Public Sector | 34 | 529 | 1 | 6 |
-| Other & Unclassified WARN | 177 | 21,354 | 32 | 12 |
+| Buyer role | Free live workbench & sample | Full daily export / alerts (self-serve Stripe) |
+| --- | --- | --- |
+| **Executive Recruiters & Outplacement** | [January 2027 WARN Workbench](https://ailayoffs.org/data/january-warn-feed?utm_source=github&utm_medium=brief&utm_campaign=jan2027-brief) · [Recruiting Feed](https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=brief&utm_campaign=jan2027-brief) (incl. 121 parsed CA job-title letters) | [CSV & API Data Pass ($99/mo or $249/mo 5-seat Team)](https://ailayoffs.org/pricing?from=gh-jan27-brief#pro-plans) |
+| **Labor & Business Journalists** | [Newsroom Republication & RSS/OPML](https://ailayoffs.org/layoff-news/how-we-report?utm_source=github&utm_medium=brief&utm_campaign=jan2027-brief) · [Zero-Cookie Embeds](https://ailayoffs.org/data/feeds-and-embeds?utm_source=github&utm_medium=brief&utm_campaign=jan2027-brief) | [$49 One-Time Full 2025+ WARN CSV](https://ailayoffs.org/warn-notices/download?from=gh-jan27-brief) · [$29/mo Pro Alerts](https://ailayoffs.org/layoff-alerts?from=gh-jan27-brief#start) |
+| **Workforce & HR/Comp Analysts** | [10-Sector Explorer](https://ailayoffs.org/data/sector-explorer?utm_source=github&utm_medium=brief&utm_campaign=jan2027-brief) · [SOC 2018 AI Exposure CSV](https://ailayoffs.org/data/warn-occupations?utm_source=github&utm_medium=brief&utm_campaign=jan2027-brief) | [CSV & API Data Pass ($99/mo)](https://ailayoffs.org/pricing?from=gh-jan27-brief#pro-plans) · [Academic Licence ($990/yr)](https://ailayoffs.org/data/research-licence?from=gh-jan27-brief) |
+| **Equity, Credit & Vendor-Risk Researchers** | [Earnings & S&P 500 Watch](https://ailayoffs.org/data/earnings-watch?utm_source=github&utm_medium=brief&utm_campaign=jan2027-brief) · [Portfolio Watch](https://ailayoffs.org/data/portfolio-watch?utm_source=github&utm_medium=brief&utm_campaign=jan2027-brief) | [Data Pass ($99/mo, 2019+ Ticker CSV)](https://ailayoffs.org/pricing?from=gh-jan27-brief#pro-plans) · [Company Watch ($49/mo, 30d free)](https://ailayoffs.org/customer-watch?from=gh-jan27-brief) |
 
-**Correction, December 27.** The previous sample shifted dates during export. For example, Boeing's Washington notice lists January 22. The old file showed January 21. We now use state calendar dates directly. The previous sector summary also used a different pool. The January and quarterly figures here include only US WARN notices with effective dates in those periods. The earlier web brief included 58 December company announcements.
+### Methodology
 
-Source and citation. AI Layoffs, [US WARN notices by sector](https://ailayoffs.org/data/sector-explorer), December 27, 2026. CC BY 4.0.
+Each US WARN notice counts once by its state-listed effective date. Amendments replace earlier versions. Workers are summed only where stated. Closures include temporary closures where reported by the state. An employer can appear in several states or months. WARN notices do not establish final job losses or an AI cause; AI-attributed corporate announcements are tracked separately in the AI Layoffs Register (`https://ailayoffs.org/api/register.csv`).
