@@ -29,20 +29,13 @@ Primary-source US WARN audit distinguishing permanent supplier site closures (3,
 <!-- january-2027-warn-start -->
 ## January 2027 US WARN Restructuring Wave (2027-01-02)
 
-As of **2027-01-02**, **191 US WARN notices** from **153 employers** across **31 states** take effect in January 2027 covering **18,877 workers** (**119 notices / 10,905 workers** in Jan 1 to 15; **75 site closures**; **72 public-company ticker matches**). Full Q1 2027 totals **328 notices** and **32,422 workers** (**145 ticker matches**), alongside **121 parsed California WARN employer letters** with role-level job titles.
+Live sample of **191 US WARN notices** (**18,877 workers** across **31 states**, **72 public tickers**, **37 S&P 500**, **75 permanent closures**) scheduled for January 2027, plus **161 newly filed 30-day notices**:
 
-- [`data/2027-warn-wave-brief.md`](data/2027-warn-wave-brief.md): Verifiable 2027-01-02 restructuring wave brief and buyer routing table
-- [`data/us_warn_2027_by_state_and_month.csv`](data/us_warn_2027_by_state_and_month.csv): Complete 2027 WARN counts by state and month (2027-01-02)
-- [`data/january_2027_top_employers_2027-01-02.csv`](data/january_2027_top_employers_2027-01-02.csv): Largest January 2027 filings with tickers, NAICS sector, closure flag, and primary state filing links
-- [`data/january_2027_warn_sample.csv`](data/january_2027_warn_sample.csv) & [`data/recent_30d_warn_filings_sample.csv`](data/recent_30d_warn_filings_sample.csv): Production-schema sample CSVs
-- [`data/january_2027_state_coverage.csv`](data/january_2027_state_coverage.csv) & [`data/verify_january_2027_warn.py`](data/verify_january_2027_warn.py): State coverage matrix and live API verifier
-
-| Team tracking January 2027 layoffs | Free live workbench & sample | Full daily export / alerts (self-serve Stripe) |
-| --- | --- | --- |
-| **Executive Recruiters & Outplacement** | [January WARN Workbench](https://ailayoffs.org/data/january-warn-feed?utm_source=github&utm_medium=readme&utm_campaign=jan2027-wave) · [Recruiting Feed](https://ailayoffs.org/data/recruiters?utm_source=github&utm_medium=readme&utm_campaign=jan2027-wave) | [CSV & API Data Pass ($99/mo or $249/mo 5-seat Team)](https://ailayoffs.org/pricing?from=gh-jan27#pro-plans) |
-| **Labor & Business Journalists** | [Newsroom Feeds & Free Embeds](https://ailayoffs.org/layoff-news/how-we-report?utm_source=github&utm_medium=readme&utm_campaign=jan2027-wave) · [2027 Wave Brief API](https://ailayoffs.org/api/briefs/2027-warn-wave) | [$49 One-Time Full 2025+ WARN CSV](https://ailayoffs.org/warn-notices/download?from=gh-jan27) · [$29/mo Pro Alerts](https://ailayoffs.org/layoff-alerts?from=gh-jan27#start) |
-| **Workforce & HR/Comp Analysts** | [10-Sector Explorer](https://ailayoffs.org/data/sector-explorer?utm_source=github&utm_medium=readme&utm_campaign=jan2027-wave) · [SOC 2018 AI Exposure](https://ailayoffs.org/data/warn-occupations?utm_source=github&utm_medium=readme&utm_campaign=jan2027-wave) | [CSV & API Data Pass ($99/mo)](https://ailayoffs.org/pricing?from=gh-jan27#pro-plans) · [Academic Licence ($990/yr)](https://ailayoffs.org/data/research-licence?from=gh-jan27) |
-| **Equity, Credit & Vendor-Risk Researchers** | [Earnings & S&P 500 Watch](https://ailayoffs.org/data/earnings-watch?utm_source=github&utm_medium=readme&utm_campaign=jan2027-wave) · [Portfolio Watch](https://ailayoffs.org/data/portfolio-watch?utm_source=github&utm_medium=readme&utm_campaign=jan2027-wave) | [Data Pass ($99/mo, 2019+ Ticker CSV)](https://ailayoffs.org/pricing?from=gh-jan27#pro-plans) · [Company Watch ($49/mo, 30d free)](https://ailayoffs.org/customer-watch?from=gh-jan27) |
+- [`data/january_2027_warn_sample.csv`](data/january_2027_warn_sample.csv): 25-row production-schema sample of scheduled January 2027 US WARN filings
+- [`data/recent_30d_warn_filings_sample.csv`](data/recent_30d_warn_filings_sample.csv): 25-row sample of newly filed 30-day US WARN notices
+- [`data/january_2027_state_coverage.csv`](data/january_2027_state_coverage.csv): State-by-state freshness, ticker, domain, job-title, and HR-contact coverage matrix
+- [`data/verify_january_2027_warn.py`](data/verify_january_2027_warn.py): Python script verifying live counts via `/api/fresh-warn`
+- **Interactive workbench & $99/mo CSV & API Data Pass:** https://ailayoffs.org/data/january-warn-feed?utm_source=github&utm_medium=dataset&utm_campaign=january-2027-warn-wave | [Pricing ($99/mo & $249/mo Team Pass)](https://ailayoffs.org/pricing?utm_source=github&utm_medium=dataset&utm_campaign=january-2027-warn-wave#pro-plans)
 <!-- january-2027-warn-end -->
 
 ## The same notices, by kind of work
