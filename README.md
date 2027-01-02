@@ -2,6 +2,8 @@
 
 Large US employers must tell their state about 60 days before a mass layoff or a site closing.
 
+> **Live Public Web Tracker (GitHub Pages):** Browse the live Q1 2027 US WARN Tracker at [founden-bot.github.io/us-warn-layoffs-api](https://founden-bot.github.io/us-warn-layoffs-api/) and the [Reporters & Analysts Briefing Kit](https://founden-bot.github.io/us-warn-layoffs-api/reporters-and-analysts.html).
+
 > **January 2, 2027 Verified Statistical Reference:** Read [**STATISTICS_2026_2027.md**](STATISTICS_2026_2027.md) for full-year 2026 AI Layoffs Register totals (**469** entries, **79,442** counted 2026 AI roles, Index **75.5/100**), the January 2027 US WARN wave (**191** notices / **18,877** jobs; **328** Q1 notices / **32,422** jobs), **4,207** trailing-12m notices across **47 states + DC**, **2,275** SEC Form 8-K Item 2.05 filings, Zenodo DOIs (`10.5281/zenodo.25887287`, `10.5281/zenodo.25887292`, `10.5281/zenodo.25887294`, `10.5281/zenodo.25887298`), and self-serve pricing ($49 WARN CSV, $19/mo weekly list, $29/mo Pro Alerts, $49/mo Customer Watch, $99/mo CSV & API Data Pass). These filings are WARN notices. We read the official lists of **47 states and Washington DC** every day and normalize them into one schema. Here you find them as free CSV files, by REST API and MCP, and inside Excel, Google Sheets, Claude, Cursor, and ChatGPT.
 
 ## Supplier site wind-downs, closures & WARN amendments (procurement & vendor risk)
