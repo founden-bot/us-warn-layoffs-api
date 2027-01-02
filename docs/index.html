@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Q1 2027 US WARN Act Layoffs &amp; AI Restructuring Tracker | AI Layoffs</title>
+  <meta name="description" content="Live Q1 2027 US WARN Act layoff notices across 47 states and Washington DC (191 January notices, 18,877 jobs, 328 Q1 notices, 32,422 jobs, 145 tickers) plus the source-cited AI Layoffs Register. Free CSV, JSON API, RSS/OPML, and MCP server." />
+  <link rel="canonical" href="https://founden-bot.github.io/us-warn-layoffs-api/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Q1 2027 US WARN Act Layoff Notices & AI Layoffs Register",
+    "description": "Daily primary-source US WARN Act layoff and facility closure filings across 47 US states and Washington DC, matched to stock tickers and corporate domains, paired with the source-cited AI Layoffs Register.",
+    "url": "https://ailayoffs.org/warn-notices",
+    "sameAs": [
+      "https://ailayoffs.org/layoffs/january-2027",
+      "https://ailayoffs.org/data/january-warn-feed",
+      "https://github.com/founden-bot/us-warn-layoffs-api"
+    ],
+    "license": "https://ailayoffs.org/license",
+    "creator": {
+      "@type": "Organization",
+      "name": "AI Layoffs",
+      "url": "https://ailayoffs.org"
+    },
+    "temporalCoverage": "2025-01-01/2027-06-30",
+    "spatialCoverage": "United States",
+    "dateModified": "2027-01-02",
+    "distribution": [
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://ailayoffs.org/api/briefs/2027-warn-wave?format=csv",
+        "name": "2027 US WARN Notices by State and Month (CSV)"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://ailayoffs.org/api/briefs/2027-warn-wave?format=employers-csv",
+        "name": "January 2027 Top US WARN Employers (CSV)"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://ailayoffs.org/api/briefs/2027-warn-wave?format=json",
+        "name": "Live 2027 US WARN Wave Brief (JSON)"
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg: #f5f8fd; --card: #ffffff; --ink: #0f172a; --muted: #475569; --border: #e2e8f0; --primary: #2563eb; --accent: #0ea5e9; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Hanken Grotesk', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.55; }
+    h1, h2, h3 { font-family: 'Bricolage Grotesque', system-ui, sans-serif; letter-spacing: -0.02em; margin: 0; }
+    a { color: var(--ink); text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 3px; }
+    a:hover { text-decoration-style: solid; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 28px 20px 64px; }
+    .topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
+    .brand { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 1.1rem; text-decoration: none; }
+    .nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.92rem; }
+    .hero { margin-top: 28px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
+    .kicker { font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+    .hero h1 { font-size: clamp(1.75rem, 3.6vw, 2.5rem); margin-top: 8px; }
+    .hero p { color: var(--muted); max-width: 72ch; margin: 12px 0 0; font-size: 1.02rem; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+    .btn { display: inline-block; padding: 10px 16px; border-radius: 10px; font-weight: 600; font-size: 0.92rem; text-decoration: none; border: 1px solid var(--border); background: var(--card); color: var(--ink); }
+    .btn-primary { background: var(--primary); color: #ffffff; border-color: var(--primary); }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin-top: 22px; }
+    .stat { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+    .stat-val { font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.65rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .stat-lbl { font-size: 0.86rem; font-weight: 600; margin-top: 4px; }
+    .stat-note { font-size: 0.78rem; color: var(--muted); margin-top: 2px; }
+    section { margin-top: 32px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; }
+    section h2 { font-size: 1.35rem; margin-bottom: 10px; }
+    .sub { color: var(--muted); font-size: 0.94rem; margin: 0 0 16px; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+    th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); background: #f8fafc; }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .links-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .card { border: 1px solid var(--border); border-radius: 12px; padding: 16px; background: #fbfdff; }
+    .card h3 { font-size: 1.02rem; margin-bottom: 6px; }
+    .card p { margin: 0 0 10px; font-size: 0.88rem; color: var(--muted); }
+    .pill { display: inline-block; font-size: 0.75rem; font-family: ui-monospace, SFMono-Regular, monospace; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted); background: #fff; }
+    footer { margin-top: 36px; font-size: 0.84rem; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="https://ailayoffs.org/">AI Layoffs Open Data Hub</a>
+      <nav class="nav" aria-label="Primary links">
+        <a href="https://ailayoffs.org/warn-notices">WARN Database</a>
+        <a href="https://ailayoffs.org/layoffs/january-2027">January 2027</a>
+        <a href="https://ailayoffs.org/data/january-warn-feed">Live Workbench</a>
+        <a href="https://ailayoffs.org/methodology">Methodology</a>
+        <a href="https://ailayoffs.org/faq">FAQ</a>
+        <a href="./reporters-and-analysts.html">Reporters &amp; Analysts Kit</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero">
+        <span class="kicker">Primary-Source Public Mirror · Updated <span id="as-of">2027-01-02</span></span>
+        <h1>Q1 2027 US WARN Act Layoffs &amp; AI Restructuring Tracker</h1>
+        <p>
+          Open, source-cited mirror of US Worker Adjustment and Retraining Notification (WARN) filings across 47 states and Washington DC,
+          paired with the <a href="https://ailayoffs.org/methodology">AI Layoffs Index &amp; Register</a>. Every row links back to the state portal or SEC filing
+          that published it. Built for journalists, HR and recruiting teams, equity/credit analysts, and labor researchers.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://ailayoffs.org/pricing?from=gh-pages#pro-plans">Get CSV &amp; API Data Pass ($99/mo)</a>
+          <a class="btn" href="https://ailayoffs.org/warn-notices/download?from=gh-pages">One-Time US WARN CSV ($49)</a>
+          <a class="btn" href="https://ailayoffs.org/layoffs/january-2027?from=gh-pages">Open Full January 2027 Schedule</a>
+          <a class="btn" href="https://ailayoffs.org/api/briefs/2027-warn-wave?format=csv">Free 2027 State-Month CSV</a>
+        </div>
+      </div>
+
+      <div class="stats" aria-label="Verified Q1 2027 counts">
+        <div class="stat">
+          <div class="stat-val" id="jan-notices">191</div>
+          <div class="stat-lbl">January 2027 WARN notices</div>
+          <div class="stat-note"><span id="jan-jobs">18,877</span> stated jobs across <span id="jan-states">31</span> states</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val" id="q1-notices">328</div>
+          <div class="stat-lbl">Full Q1 2027 WARN notices</div>
+          <div class="stat-note"><span id="q1-jobs">32,422</span> stated jobs (<span id="q1-tickers">145</span> stock-ticker matches)</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val">469</div>
+          <div class="stat-lbl">AI-linked register entries</div>
+          <div class="stat-note">79,442 verified AI-attributed roles (vs 220,576 press-linked)</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val">2,275</div>
+          <div class="stat-lbl">SEC Form 8-K Item 2.05 filings</div>
+          <div class="stat-note">76 in 100 public restructuring filings have no matching state WARN</div>
+        </div>
+      </div>
+
+      <section>
+        <h2>Largest Scheduled January 2027 US WARN Layoffs</h2>
+        <p class="sub">
+          Live snapshot from <a href="https://ailayoffs.org/api/briefs/2027-warn-wave?format=json">/api/briefs/2027-warn-wave</a>.
+          Inspect every employer, site closure flag, and job title on <a href="https://ailayoffs.org/layoffs/january-2027">ailayoffs.org/layoffs/january-2027</a>
+          or filter newly filed notices in the <a href="https://ailayoffs.org/data/january-warn-feed">January WARN Workbench</a>.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Employer</th>
+                <th>Ticker</th>
+                <th>State</th>
+                <th class="num">Workers</th>
+                <th>Effective</th>
+                <th>Sector</th>
+              </tr>
+            </thead>
+            <tbody id="employers-body">
+              <tr><td>Boeing</td><td>NYSE:BA</td><td>WA</td><td class="num">835</td><td>2027-01-22</td><td>Manufacturing, Aerospace &amp; Auto</td></tr>
+              <tr><td>Ojai Valley Inn</td><td>Private</td><td>CA</td><td class="num">751</td><td>2027-01-04</td><td>Retail, E-Commerce &amp; Hospitality</td></tr>
+              <tr><td>BEST Crowd Management Inc.</td><td>Private</td><td>AL</td><td class="num">716</td><td>2027-01-02</td><td>Consulting, Legal &amp; IT Services</td></tr>
+              <tr><td>Pacifica Hospital of the Valley</td><td>Private</td><td>CA</td><td class="num">714</td><td>2027-01-07</td><td>Healthcare, Pharma &amp; Biotech</td></tr>
+              <tr><td>UNM Medical Group</td><td>Private</td><td>NM</td><td class="num">678</td><td>2027-01-01</td><td>Healthcare, Pharma &amp; Biotech</td></tr>
+              <tr><td>The Children's Place Distribution</td><td>OTC:PLCEQ</td><td>AL</td><td class="num">593</td><td>2027-01-05</td><td>Retail, E-Commerce &amp; Hospitality</td></tr>
+              <tr><td>Wellpath Corporate Office</td><td>Private</td><td>KY</td><td class="num">548</td><td>2027-01-13</td><td>Healthcare, Pharma &amp; Biotech</td></tr>
+              <tr><td>Qualcomm Incorporated</td><td>Nasdaq:QCOM</td><td>CA</td><td class="num">442</td><td>2027-01-12</td><td>Software, Cloud &amp; AI</td></tr>
+              <tr><td>Conagra Brands, Inc.</td><td>NYSE:CAG</td><td>MO</td><td class="num">442</td><td>2027-01-15</td><td>Manufacturing, Aerospace &amp; Auto</td></tr>
+              <tr><td>The Westin Seattle</td><td>Private</td><td>WA</td><td class="num">423</td><td>2027-01-26</td><td>Retail, E-Commerce &amp; Hospitality</td></tr>
+              <tr><td>Owens &amp; Minor (Avid Medical LLC)</td><td>Private</td><td>VA</td><td class="num">419</td><td>2027-01-29</td><td>Retail, E-Commerce &amp; Hospitality</td></tr>
+              <tr><td>Dole Packaged Foods LLC</td><td>TSE:8001</td><td>CA</td><td class="num">404</td><td>2027-01-20</td><td>Manufacturing, Aerospace &amp; Auto</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2>Core Research Hubs, Feeds &amp; Displaced-Worker Tools</h2>
+        <p class="sub">Direct links to the live pages, machine-readable feeds, and tools maintained on ailayoffs.org.</p>
+        <div class="links-grid">
+          <div class="card">
+            <h3>47-State + DC WARN Database</h3>
+            <p>Search every notice by employer, city, county, or state, updated daily from state workforce agencies.</p>
+            <a href="https://ailayoffs.org/warn-notices">Open /warn-notices</a>
+          </div>
+          <div class="card">
+            <h3>Healthcare Layoffs Hub</h3>
+            <p>Hospital, clinic, and health-system restructuring events paired with state WARN filings (including Pacifica, UNM Medical, Wellpath).</p>
+            <a href="https://ailayoffs.org/industries/healthcare">Open /industries/healthcare</a>
+          </div>
+          <div class="card">
+            <h3>Methodology &amp; FAQ</h3>
+            <p>Evidence-tier weights, source provenance audit, SEC 8-K reconciliation, and straight answers on AI job cuts.</p>
+            <a href="https://ailayoffs.org/methodology">Methodology</a> · <a href="https://ailayoffs.org/faq">FAQ</a>
+          </div>
+          <div class="card">
+            <h3>RSS, Atom, OPML &amp; MCP Server</h3>
+            <p>Subscribe in Slack, Feedly, or Teams, or connect Claude/ChatGPT via keyless Streamable HTTP MCP.</p>
+            <a href="https://ailayoffs.org/data/feeds-and-embeds">Feeds &amp; Embeds</a> · <a href="https://ailayoffs.org/warn-notices/feeds.opml">48-State OPML</a>
+          </div>
+          <div class="card">
+            <h3>Commercial Data Pass &amp; Exports</h3>
+            <p>Full 2025+ WARN CSV ($49 one-time) or $99/mo CSV &amp; API Data Pass with ticker matches, corporate domains, and daily alerts.</p>
+            <a href="https://ailayoffs.org/pricing?from=gh-pages#pro-plans">Compare Plans</a> · <a href="https://ailayoffs.org/data/earnings-watch">Earnings Watch</a>
+          </div>
+          <div class="card">
+            <h3>Affected by a Layoff?</h3>
+            <p>Check your severance package against 50-state WARN rights, estimate runway, or match your role to remote hourly AI-training work.</p>
+            <a href="https://ailayoffs.org/severance-check?from=gh-pages">Severance Check</a> · <a href="https://ailayoffs.org/laid-off/ai-training-work?from=gh-pages">AI-Training Roles</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Published by <a href="https://ailayoffs.org/">AI Layoffs</a> (O-mega Enterprise, Inc.) · CC BY 4.0 for open aggregates</span>
+      <span class="pill">Live API: https://ailayoffs.org/api/briefs/2027-warn-wave</span>
+    </footer>
+  </div>
+
+  <script>
+    fetch('https://ailayoffs.org/api/briefs/2027-warn-wave?format=json')
+      .then(function(r) { return r.ok ? r.json() : null; })
+      .then(function(d) {
+        if (!d) return;
+        var fmt = function(n) { return typeof n === 'number' ? n.toLocaleString('en-US') : ''; };
+        if (d.as_of) document.getElementById('as-of').textContent = d.as_of;
+        var j = d.january_2027_wave;
+        if (j) {
+          if (j.warn_notices) document.getElementById('jan-notices').textContent = fmt(j.warn_notices);
+          if (j.workers_stated) document.getElementById('jan-jobs').textContent = fmt(j.workers_stated);
+          if (j.states) document.getElementById('jan-states').textContent = fmt(j.states);
+          if (Array.isArray(j.top_employers) && j.top_employers.length) {
+            var tb = document.getElementById('employers-body');
+            tb.innerHTML = '';
+            j.top_employers.slice(0, 15).forEach(function(e) {
+              var tr = document.createElement('tr');
+              [e.company || e.employer_as_filed || '', e.ticker || 'Private', e.state || '', fmt(e.workers), e.effective_date || '', e.sector || ''].forEach(function(val, idx) {
+                var td = document.createElement('td');
+                if (idx === 3) td.className = 'num';
+                td.textContent = val;
+                tr.appendChild(td);
+              });
+              tb.appendChild(tr);
+            });
+          }
+        }
+      })
+      .catch(function() {});
+  </script>
+</body>
+</html>
