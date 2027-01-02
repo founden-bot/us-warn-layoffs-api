@@ -1,0 +1,27 @@
+notice_id,state,state_name,employer,location,notice_date,layoff_date,workers,site_closes,temporary,amended,more
+direct-nv-62a98e0178d03617bb78803bfad98aa618d4bd4e,NV,Nevada,"Family Endeavors, Inc. (Endeavors)",,2026-10-29,2026-12-31,2,no,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-f5c86c018e571bf41268b91997968521b4312144,NV,Nevada,"Grunt Style, LLC",Las Vegas,2026-10-01,2026-11-30,13,yes,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-ff6fa6eda30d6eab861630cd16dc57634baa765f,NV,Nevada,Carry On Trailer Inc. (American Trailer World Corp.),Winnemucca,2026-09-30,2026-11-29,85,yes,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-522fe9fec7835647d07be9b7e69a15d88850c8e9,NV,Nevada,Salterra at Carson Valley,Gardnerville,2026-09-29,2026-12-01,51,no,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-ad894e4bf5a116786073e1592ac21cf12ca46836,NV,Nevada,Maverick NV LLC (Gold Country Inn and Casino),Elko,2026-09-28,2026-11-30,41,yes,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-9fe3e9249e6f377c1e0dca862485edc61e73d9c1,NV,Nevada,Maverick NV LLC (Maverick Casino Hotel),Elko,2026-09-28,2026-11-30,198,yes,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-d15c29490c60a3fafc575e6edc5907838d77f2ba,NV,Nevada,GEODIS,Sparks,2026-09-23,2026-11-22,99,yes,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-7333a3baa21b2a707ad64d4f788168880b231afa,NV,Nevada,Mariella of Reno,Reno,2026-09-15,2026-11-16,66,no,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-243c1b7e3aeb1b9edeed8053bcae75ca002c70c5,NV,Nevada,Ironbound Projects LLC,Las Vegas,2026-08-31,2026-10-29,5,yes,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-ac7c0877a73977bc782e16c0bbc8a5fa3808c9fa,NV,Nevada,Lotus of Siam,Las Vegas,2026-08-31,2026-10-29,81,yes,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-ec098f1a0d7495d4bcc4e31d69381a9ac5f820a6,NV,Nevada,Naxos Taverna & Kallisto Oyster Bar,Las Vegas,2026-08-31,2026-10-29,67,yes,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-6b0808a5341c1180d263d8535af1670d3ab48aac,NV,Nevada,"Wynn Las Vegas, LLC (Awakening)",Las Vegas,2026-08-19,2026-10-21,178,no,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-66c9e3ff4663b9b19065ae2898136fd4bf7078e4,NV,Nevada,Henderson Hospital,Henderson,2026-08-12,2026-10-12,93,no,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-234e12c8fd606ae59c48a0c07a6ee7a9c1472003,NV,Nevada,Conduent,Remote,2026-06-29,2026-08-28,5,no,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-cf22f3de165b311699cd4cd806a749f65b2f68a1,NV,Nevada,"Powered by FTGU, LLC",Las Vegas,2026-06-26,2026-08-25,61,yes,no,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-5b9fe4c1beceb04d5b89962ef345404c132ca475,NV,Nevada,Intuit Inc,Reno,2026-05-20,2026-07-31,162,no,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-722f66aa8b23c4280717902fa1aa01d4ee5840e4,NV,Nevada,"The Primadonna Company, LLC (Primm Valley Resorts)",Primm,2026-05-05,2026-07-04,344,yes,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-db81edcb7394915bb56f52124c7997c383d7c9fd,NV,Nevada,Spirit Airlines,Las Vegas,2026-05-02,2026-05-02,999,yes,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-ab75f91817e26ac98b1e53dd6d7733598698447b,NV,Nevada,Saks & Company,Las Vegas,2026-03-06,2026-05-31,70,yes,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-b49e85cc25d54d60f252e82cdd59e6e7825dbddd,NV,Nevada,"C2 Technologies, Inc.",Las Vegas,2026-03-02,2026-03-06,1,no,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-5299847bebdc135d7cdec9ba440d588e2fe89230,NV,Nevada,"Vitacost.com, Inc. (iHerb)",Las Vegas,2026-03-02,2026-05-01,113,yes,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-a4c50f82e55f4d01a3f28eb550bc685dd8664bde,NV,Nevada,"SK Food Group, Inc.",Reno,2026-02-27,2026-04-30,209,no,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-cb194689e899265aea05ecc397af264c90502cf9,NV,Nevada,Boulder City Hospital,Boulder City,2026-02-26,2026-04-30,70,no,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-20713377cf061adcce6a6da06e5bf03c62078995,NV,Nevada,Liberty Dental Plan Corporation,Las Vegas,2026-02-05,2026-05-04,22,no,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-4697ad1ebd53bb2cac5531b6bbbf4a14cd0fdea8,NV,Nevada,"Zeco Systems, Inc. (Shell Recharge Solutions)",Remote,2026-01-29,2026-03-31,1,no,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv
+direct-nv-fb2fc14ead9a94b86783984902d3cef15d5e96a4,NV,Nevada,Spirit Airlines,Las Vegas,2026-01-22,2026-03-15,1,no,,no,https://ailayoffs.org/warn-notices/nevada?utm_source=csv

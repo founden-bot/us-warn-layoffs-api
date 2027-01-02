@@ -1,4 +1,8 @@
 notice_id,state,state_name,employer,location,notice_date,layoff_date,workers,site_closes,temporary,amended,more
+direct-nc-375e1df553b10bc6e6a0fbe33597239fbf348361,NC,North Carolina,"ACTS Airport Services, Inc.",Charlotte,2026-12-30,2027-03-01,48,no,no,no,https://ailayoffs.org/warn-notices/north-carolina?utm_source=csv
+direct-nc-77c057d2c52ef423077c6f6fbee6689c232aaff5,NC,North Carolina,EnergySolutions Nuclear Services,Southport,2026-12-30,2027-01-05,53,no,no,no,https://ailayoffs.org/warn-notices/north-carolina?utm_source=csv
+direct-nc-990307e08bea80207013442ab3ca223c57f6551e,NC,North Carolina,EnergySolutions Nuclear Services,New Hill (Wake County),2026-12-30,2027-01-05,22,no,no,no,https://ailayoffs.org/warn-notices/north-carolina?utm_source=csv
+direct-nc-bd8cffb9960493d90ccbb0b87c14e8baabfa651f,NC,North Carolina,EnergySolutions Nuclear Services,Huntersville,2026-12-30,2027-01-05,34,no,no,no,https://ailayoffs.org/warn-notices/north-carolina?utm_source=csv
 direct-nc-a93c961ac4f9908b1f999f0270a3a3d580a14816,NC,North Carolina,"Greene Resources, Inc.",Durham,2026-12-22,2027-02-19,19,no,no,no,https://ailayoffs.org/warn-notices/north-carolina?utm_source=csv
 direct-nc-a6c070905b68efd51755116329858bfed89615b6,NC,North Carolina,American Roller Bearing,Morganton,2026-12-18,2027-08-01,85,yes,no,no,https://ailayoffs.org/warn-notices/north-carolina?utm_source=csv
 direct-nc-4c3d13244e59ca67f2d55ce0698a9734feabf7be,NC,North Carolina,Foxconn Assembly LLC,Durham,2026-12-18,2027-06-30,268,yes,no,no,https://ailayoffs.org/warn-notices/north-carolina?utm_source=csv
@@ -72,7 +76,6 @@ direct-nc-b65e1916390d7022167846bce7fd97e77c6c734d,NC,North Carolina,Access East
 direct-nc-1b19bf18b6235cefa8f69b816fe38f067f17b925,NC,North Carolina,Parkdale Mills,Walnut Cove,2026-01-13,2026-01-13,72,yes,no,no,https://ailayoffs.org/warn-notices/north-carolina?utm_source=csv
 direct-nc-6c7309b104e7786fb9d0fb76a6a4160b581e47f7,NC,North Carolina,Fortrex,Siler City,2026-01-12,2026-02-06,170,no,no,no,https://ailayoffs.org/warn-notices/north-carolina?utm_source=csv
 direct-nc-ebd71d351c7ad2db8e8cb117fe381f0f304ead72,NC,North Carolina,SMBC MANUBANK,"New York, NY",2026-01-08,2026-10-09,28,no,no,no,https://ailayoffs.org/warn-notices/north-carolina?utm_source=csv
-direct-nc-92ee6c0fd28d221bdac5665618262eb5b79f4554,NC,North Carolina,Thermo Fisher Scientific,Asheville,2026-01-08,2026-12-31,423,yes,no,no,https://ailayoffs.org/warn-notices/north-carolina?utm_source=csv
+direct-nc-92ee6c0fd28d221bdac5665618262eb5b79f4554,NC,North Carolina,Thermo Fisher Scientific,Asheville,2026-01-08,2028-03-31,423,yes,no,no,https://ailayoffs.org/warn-notices/north-carolina?utm_source=csv
 direct-nc-07a153b225fe7a0a5d87c8a42559941bf8e7429c,NC,North Carolina,"Avelo Airlines, Inc.",Wilmington,2026-01-07,2026-03-06,82,yes,no,no,https://ailayoffs.org/warn-notices/north-carolina?utm_source=csv
 direct-nc-6bdb2903b6eacac1a21041cc0694d65123fec074,NC,North Carolina,"Avelo Airlines, Inc.",Morrisville,2026-01-07,2026-03-06,78,yes,no,no,https://ailayoffs.org/warn-notices/north-carolina?utm_source=csv
-direct-nc-987260aa91baad21f246281c08098f191ba08076,NC,North Carolina,Kroehler Furniture Co.,Conover,2025-12-29,2025-12-31,275,yes,no,no,https://ailayoffs.org/warn-notices/north-carolina?utm_source=csv

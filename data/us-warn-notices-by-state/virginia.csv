@@ -1,4 +1,5 @@
 notice_id,state,state_name,employer,location,notice_date,layoff_date,workers,site_closes,temporary,amended,more
+direct-va-94d9daa1563ef568be1f6f5d35c4c4174de8e436,VA,Virginia,"T&H Services, LLC","Blackstone, VA",2026-12-28,2027-02-28,77,no,,yes,https://ailayoffs.org/warn-notices/virginia?utm_source=csv
 1ee459513ba071a1c047da9694e3b4b87f7cd2985f20ac38f834e68c,VA,Virginia,Wellmore Energy Company LLC,Buchanan County VA,2026-12-15,2027-02-13,23,yes,,no,https://ailayoffs.org/warn-notices/virginia?utm_source=csv
 b629dd7546cd913112ae47ca484c217bacaafd2c7794f5e4f40cd345,VA,Virginia,Williamburg Resorts Inc.,Williamsburg VA,2026-12-14,2027-02-07,59,no,,no,https://ailayoffs.org/warn-notices/virginia?utm_source=csv
 833f015d2493c57ba4b94e9b7979ab0d1f0490e1ce119a342b670297,VA,Virginia,Karsun Solutions,Herndon VA,2026-12-11,2027-08-14,235,no,,no,https://ailayoffs.org/warn-notices/virginia?utm_source=csv

@@ -1,5 +1,8 @@
 notice_id,state,state_name,employer,location,notice_date,layoff_date,workers,site_closes,temporary,amended,more
 a7f1bf0d15287653c4a3e7d63bf529e64bad16c2917e8db5e13a9ead,SC,South Carolina,Dillard's,Charleston,,2027-02-09,49,yes,no,no,https://ailayoffs.org/warn-notices/south-carolina?utm_source=csv
+2a36f899273ae75a40b7c36ee3c3df43fc4c5f2ed89432028a7deddb,SC,South Carolina,EnergySolutions Nuclear Services,York,,2027-01-05,40,,,no,https://ailayoffs.org/warn-notices/south-carolina?utm_source=csv
+746ebd2b0cc18e0548a69b41c7b4e4c324f97fd698488c3aa2f6b6e7,SC,South Carolina,EnergySolutions Nuclear Services,Darlington,,2027-01-05,14,,,no,https://ailayoffs.org/warn-notices/south-carolina?utm_source=csv
+879fd56d761a2023ee42eae5d49bb8b12c07faf86d98e73e117854c5,SC,South Carolina,EnergySolutions Nuclear Services,Oconee,,2027-01-05,75,,,no,https://ailayoffs.org/warn-notices/south-carolina?utm_source=csv
 bc579e954c3d3933db8d35c884f0ee685cf983c481b368c5681e6f47,SC,South Carolina,"Family Endeavors, Inc.",Statewide - Mu,,2026-12-31,16,,,no,https://ailayoffs.org/warn-notices/south-carolina?utm_source=csv
 85179c02a7610a9309846dcf9ae939f95be6def26342f1a2b5c6c1a9,SC,South Carolina,KPR US LLC,Kershaw,,2026-12-31,3,,,no,https://ailayoffs.org/warn-notices/south-carolina?utm_source=csv
 1b1ae4f2786c8edd632347380345e9beca693fb2943d91fc2b2aacdf,SC,South Carolina,"Electrolux Consumer Products, Inc.",Anderson,,2026-12-22,10,,,no,https://ailayoffs.org/warn-notices/south-carolina?utm_source=csv

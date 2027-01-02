@@ -1,0 +1,14 @@
+notice_id,state,state_name,employer,location,notice_date,layoff_date,workers,site_closes,temporary,amended,more
+direct-wv-18b350b4348f9dacc573a81da59921b250178acb,WV,West Virginia,"Pocahontas Coal Company, LLC d/b/a Affinity Coal Company",Midway,2026-12-15,2027-02-13,271,yes,no,no,https://ailayoffs.org/warn-notices/west-virginia?utm_source=csv
+direct-wv-c4903874bb41d745e68ff0ea7855e2113d76daf0,WV,West Virginia,"Marfork Coal Company, LLC",Whitesville,2026-12-01,2027-01-30,79,yes,no,no,https://ailayoffs.org/warn-notices/west-virginia?utm_source=csv
+direct-wv-cdbc6c0d9db72f7b697d3468767c60d9a55fa466,WV,West Virginia,"Marfork Coal Company, LLC",Naoma,2026-12-01,2027-01-30,17,yes,no,no,https://ailayoffs.org/warn-notices/west-virginia?utm_source=csv
+direct-wv-491401f460f4a8248351c3d8b5c0bb6a7feada16,WV,West Virginia,"Panther Creek Mining, LLC",Eskdale,2026-10-07,2026-12-05,109,,no,no,https://ailayoffs.org/warn-notices/west-virginia?utm_source=csv
+direct-wv-bb0556316ace047b827f39227a5dec6e7310c5bd,WV,West Virginia,"Mullican Flooring, L.P. (Mullican Hardwood Flooring)",Ronceverte,2026-09-21,2026-11-20,61,yes,no,no,https://ailayoffs.org/warn-notices/west-virginia?utm_source=csv
+direct-wv-6b1ea47f3ebb5c02893f76b423dbdf5de7103439,WV,West Virginia,ECM Energy Services,Bridgeport,2026-08-19,2026-10-18,200,no,,no,https://ailayoffs.org/warn-notices/west-virginia?utm_source=csv
+direct-wv-abd818333f467150e5cb0db103016e35e7146e14,WV,West Virginia,"Eagle Horizon Resources, LLC",Ashford,2026-08-11,2026-10-11,71,yes,no,no,https://ailayoffs.org/warn-notices/west-virginia?utm_source=csv
+direct-wv-82ab96f6328b35d7ee9eab34fc1b799791d03b79,WV,West Virginia,"Felman Production, LLC",Letart,2026-07-13,2026-09-13,98,no,,no,https://ailayoffs.org/warn-notices/west-virginia?utm_source=csv
+direct-wv-f47bad4a0ad876b8d7446542e15a83c7f5d615b6,WV,West Virginia,"Conduent Commercial Solutions, LLC",Remote,2026-06-26,2026-08-28,6,no,,no,https://ailayoffs.org/warn-notices/west-virginia?utm_source=csv
+direct-wv-23eae8052cc3bed08a2a54c949b7e1716e2f1e95,WV,West Virginia,SMBC MANUBANK (JeniusBank),Remote,2026-06-04,2026-08-03,1,yes,no,no,https://ailayoffs.org/warn-notices/west-virginia?utm_source=csv
+direct-wv-6782cc99c0a27827427ffc7e1478c1a4ff7e8a01,WV,West Virginia,"Greenbrier Minerals, LLC (Coronado Global Resources)",Lorado; Cyclone; Lyburn; Davin,2026-05-29,2026-07-28,71,,no,no,https://ailayoffs.org/warn-notices/west-virginia?utm_source=csv
+direct-wv-d0bf4cc691672c9cafab66c0cf09407b87eff7cd,WV,West Virginia,"Greenbrier Minerals, LLC",Lorado; Cyclone; Davin; Lyburn,2026-02-13,2026-04-14,530,,no,no,https://ailayoffs.org/warn-notices/west-virginia?utm_source=csv
+direct-wv-67c700c205ee433c9bde57fd19986cd130a3dbd1,WV,West Virginia,"Mettiki Coal (WV), LLC",Davis,2026-01-29,2026-04-01,199,yes,no,yes,https://ailayoffs.org/warn-notices/west-virginia?utm_source=csv

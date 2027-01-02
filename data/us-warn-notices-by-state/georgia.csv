@@ -1,4 +1,5 @@
 notice_id,state,state_name,employer,location,notice_date,layoff_date,workers,site_closes,temporary,amended,more
+direct-ga-9beab4512f55825fb9554012e7b379c2a09bd1d7,GA,Georgia,Milhouse Forestry,"31 Oak Grove Rd, McDonough, Georgia",2026-12-29,2026-12-30,53,no,yes,no,https://ailayoffs.org/warn-notices/georgia?utm_source=csv
 direct-ga-271b8fe53165065052f97d5295c4f0914bd78e91,GA,Georgia,The Catalight Foundation,"2730 Shadelands Dr, Walnut Creek, California",2026-12-16,2026-12-04,1,no,no,no,https://ailayoffs.org/warn-notices/georgia?utm_source=csv
 direct-ga-5212ad888dcc3038f17b30603e1a4b0ba9bb377d,GA,Georgia,"Caraustar Mill Group, Inc.","3500 Joe Jerkins Blvd, Austell, Georgia",,2026-12-04,95,yes,no,yes,https://ailayoffs.org/warn-notices/georgia?utm_source=csv
 direct-ga-099b544b9d9a354363a0230b69f91b39067e67aa,GA,Georgia,Flock,"3284 Northside Pkwy NW, Atlanta, Georgia",2026-12-02,2026-12-02,391,no,no,no,https://ailayoffs.org/warn-notices/georgia?utm_source=csv
@@ -87,8 +88,3 @@ d3b283123f497170d184561babebf1444142236f1545844487119a77,GA,Georgia,Gainesville 
 8f00189169fbd936582020ab0266af3b54253188472b949bf5aead17,GA,Georgia,Saddle Creek Logistics Services,"590 Coweta Industrial Pkwy, Newnan, Georgia",,2026-01-10,128,no,no,no,https://ailayoffs.org/warn-notices/georgia?utm_source=csv
 c37cc84b3ebb01cd6622bc914f8f6fca4b0418da5e56c23323c30f49,GA,Georgia,Smurfit Westrock,"6090 Purdue Dr SW, Atlanta, Georgia",,2026-01-05,55,no,no,no,https://ailayoffs.org/warn-notices/georgia?utm_source=csv
 4611a99307d3c0f77c8c97943c533000a7a9228eda27abc9027c3a5e,GA,Georgia,"West Fraser, Inc.","2474 Doug Barnard Pkwy, Augusta, Georgia",,2026-01-05,130,yes,no,no,https://ailayoffs.org/warn-notices/georgia?utm_source=csv
-9fc5e08f5e1ae384974cefa0b352cb62f2566f6c18f65f06e05a3112,GA,Georgia,Aludyne Inc,"1600 Northside Industrial Blvd, Columbus, Georgia",,2026-01-01,341,yes,no,no,https://ailayoffs.org/warn-notices/georgia?utm_source=csv
-e8578ea1d4aafe2ccdd0dd3bed890db93f3c45e49309548fd7baab30,GA,Georgia,Comcast,"2605 Circle 75 Pkwy, Atlanta, Georgia (Cobb County)",,2025-12-31,240,no,no,no,https://ailayoffs.org/warn-notices/georgia?utm_source=csv
-eb4df6bdb382f4e7d84d8b02da323a4dbdab62f9c77d3a113ad1e144,GA,Georgia,"Integrated Health Resources, LLC","1201 Peachtree St NE, Atlanta, Georgia",,2025-12-31,107,yes,no,no,https://ailayoffs.org/warn-notices/georgia?utm_source=csv
-5aef0027ebd7c8fbda258e9897206825efe52f7f184138d0bdc4804b,GA,Georgia,RATP Dev USA Inc,"2844 Regency Drive, Augusta, Georgia",,2025-12-31,80,yes,no,no,https://ailayoffs.org/warn-notices/georgia?utm_source=csv
-0ad13c4afe2c49c9819e88c01650de0dc9b565bac7ef1d08cb8cb669,GA,Georgia,The William Carter Company,"3438 Peachtree Rd NE, Suite 1800, Atlanta, Georgia",,2025-12-31,189,no,no,no,https://ailayoffs.org/warn-notices/georgia?utm_source=csv

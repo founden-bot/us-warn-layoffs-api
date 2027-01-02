@@ -1,4 +1,5 @@
 notice_id,state,state_name,employer,location,notice_date,layoff_date,workers,site_closes,temporary,amended,more
+548fb3e7ef64f97c7dfe3392c68176f99058fcf6c56893805d40eb26,MD,Maryland,"Nexion Health Managment, Inc.","6937 Warfield Avenue Sykesville, MD 21784",2026-12-30,2027-03-01,163,yes,,no,https://ailayoffs.org/warn-notices/maryland?utm_source=csv
 d0cd170fe6abc442e87929e739d91784067b9627e9efe83749019961,MD,Maryland,Toby’s Dinner Theatre,"5900 Symphony Woods Road Columbia, MD 21044",2026-12-21,2027-02-15,25,yes,yes,no,https://ailayoffs.org/warn-notices/maryland?utm_source=csv
 2a7321e0eabf3da3041b8e2c141d844ad32b04f826b696504d4a65c1,MD,Maryland,"Enterprise Community Partners, Inc.","20 Hollins Street, Suite 202 Baltimore, MD 21201",2026-12-03,2027-02-01,292,no,no,no,https://ailayoffs.org/warn-notices/maryland?utm_source=csv
 6f0164bce7e016b74740a0e1ee3bfac144bd265833fa7395c5606ab2,MD,Maryland,The Catalight Foundation,"2730 Shadelands Drive Walnut Creek, CA 94598",2026-12-01,2026-12-04,1,no,no,no,https://ailayoffs.org/warn-notices/maryland?utm_source=csv
@@ -126,4 +127,3 @@ d55ec007eadf1e572dab944815b99b4fe668cdd327ad712464e7d09f,MD,Maryland,Amazon - MA
 d9e4ae15e6c9cb186c3de1e5802c085d566ef82e24b4197887575879,MD,Maryland,Home Depot Design Center,"12087 Rockville Pike Rockville, MD 20852",2026-01-14,2026-03-14,85,yes,,no,https://ailayoffs.org/warn-notices/maryland?utm_source=csv
 fd655ead5aafc0e9b9a438b2adaca3914ee26c705dfb272e8c72fe93,MD,Maryland,Peraton,"6201 Security Blvd Woodlawn, MD 21207",2026-01-14,2026-02-28,35,no,no,no,https://ailayoffs.org/warn-notices/maryland?utm_source=csv
 804313de7689886e2beb66fdadc3b740c6fec01504e12bc1e00563c2,MD,Maryland,"BAE Systems, Inc.","306 Sentinel Drive, Suite 500, Annapolis Junction, MD 20701",2026-01-02,2026-03-02,55,no,no,no,https://ailayoffs.org/warn-notices/maryland?utm_source=csv
-bfc466261520883f3f9cd55cd74cb250aa8a3227158082b01c4edf94,MD,Maryland,"Crockett & Sons Concrete, Inc.","61 Marian Drive Port Deposit, MD 21904",2025-12-29,2025-12-26,4,no,yes,no,https://ailayoffs.org/warn-notices/maryland?utm_source=csv

@@ -1,4 +1,5 @@
 notice_id,state,state_name,employer,location,notice_date,layoff_date,workers,site_closes,temporary,amended,more
+direct-il-5a2394b5297f313b1159e58b27db1bb6d351d702,IL,Illinois,"Hyster-Yale Materials Handling, Inc.",Danville,2026-12-31,2026-09-21,90,no,,yes,https://ailayoffs.org/warn-notices/illinois?utm_source=csv
 direct-il-5ea6e5ad2f6aceb62de1c97eca033a331a87a5c5,IL,Illinois,MAT HOLDINGS INC.,Romeoville,2026-12-21,2027-01-29,83,yes,,yes,https://ailayoffs.org/warn-notices/illinois?utm_source=csv
 direct-il-8a8828bd2f04fe47863acf6e8820fc11c0c7a9b1,IL,Illinois,"Vonachen Group, Inc. (at Continental Tire the Americas, LLC)",Mount Vernon,2026-12-16,2027-02-15,215,no,,no,https://ailayoffs.org/warn-notices/illinois?utm_source=csv
 direct-il-53a6965a9163209e8c50ab2d2307acbbbce57e7f,IL,Illinois,SCIS Air Security Corp. (at O'Hare Airport),Schiller Park,2026-12-15,2027-02-16,49,no,,no,https://ailayoffs.org/warn-notices/illinois?utm_source=csv
@@ -32,7 +33,6 @@ direct-il-e8fb50c409d8d88657438768796b7687763c1a61,IL,Illinois,INEOS Styrolution
 direct-il-4983c817663ad6d398db758d72b492f40f27856e,IL,Illinois,"Success Lending, LLC",Schaumburg,2026-10-02,2026-11-02,121,yes,,no,https://ailayoffs.org/warn-notices/illinois?utm_source=csv
 direct-il-f59729f819683842f0cee324975e9968a5d49c7b,IL,Illinois,"DSV Contract Logistics, LLC (at 3PL Logistics)",Edwardsville,2026-09-30,2026-12-05,175,no,,no,https://ailayoffs.org/warn-notices/illinois?utm_source=csv
 direct-il-3c25b90b36bf39ad9c8dd72879c930b7eb428d70,IL,Illinois,"Republic National Distributing Company, LLC",Romeoville,2026-09-25,2026-08-14,100,yes,,yes,https://ailayoffs.org/warn-notices/illinois?utm_source=csv
-direct-il-5a2394b5297f313b1159e58b27db1bb6d351d702,IL,Illinois,"Hyster-Yale Materials Handling, Inc.",Danville,2026-09-23,2026-09-21,90,no,,yes,https://ailayoffs.org/warn-notices/illinois?utm_source=csv
 direct-il-15d267efde13ff1b431d088da6f0a97792b61791,IL,Illinois,"Charles Industries, LLC",Rantoul,2026-09-16,2026-12-11,75,yes,,no,https://ailayoffs.org/warn-notices/illinois?utm_source=csv
 direct-il-13831ac576066cb260295cd58c8134d0d908d54d,IL,Illinois,"Continental Web Press, Inc.",Itasca,2026-09-16,2026-11-20,92,yes,,no,https://ailayoffs.org/warn-notices/illinois?utm_source=csv
 direct-il-1a994807156c1e7ef06a1ceb67bac31d9e6b77cc,IL,Illinois,"Fulton Troika, LLC",Chicago,2026-09-02,2026-10-25,109,yes,,no,https://ailayoffs.org/warn-notices/illinois?utm_source=csv
@@ -120,4 +120,3 @@ direct-il-f0aff2dfb84d1a06bbb66f5ed756c8b3ea4a8460,IL,Illinois,Amazonfresh LLC,A
 direct-il-fbfcecd43c09ef084a22fff0b62ff9a114706ce4,IL,Illinois,"Alton Steel, Inc.",Alton,2026-01-27,2026-01-31,253,yes,,no,https://ailayoffs.org/warn-notices/illinois?utm_source=csv
 direct-il-8a7edb8e747cb873a42dd90fb9b1c30d82c84e48,IL,Illinois,"GXO Logistics Supply Chain, Inc.",Romeoville,2026-01-21,2026-04-04,32,yes,,no,https://ailayoffs.org/warn-notices/illinois?utm_source=csv
 direct-il-2bb9d380f8da7fa0419abe1e0d6c5650d9dc42e8,IL,Illinois,Founders Insurance Company,Des Plaines,2026-01-05,2026-03-06,43,no,,no,https://ailayoffs.org/warn-notices/illinois?utm_source=csv
-direct-il-249626bbbc8fcc754a8a1dde19b104cb1cfa4993,IL,Illinois,"Ryder Integrated Logistics, Inc.",Saint Elmo,2025-12-30,2026-02-28,59,yes,,no,https://ailayoffs.org/warn-notices/illinois?utm_source=csv

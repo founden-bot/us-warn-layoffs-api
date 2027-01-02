@@ -1,2 +1,6 @@
 notice_id,state,state_name,employer,location,notice_date,layoff_date,workers,site_closes,temporary,amended,more
-e9dcc8ea7a69303ce8bfabe3c2a92827cba3073c661f2a3002d2251b,NM,New Mexico,"Atkore HDPE, LLC",Albuquerque,2026-04-27,2026-06-30,51,,,no,https://ailayoffs.org/warn-notices/new-mexico?utm_source=csv
+direct-nm-618152c708a7a6e013f87d79d96423394ebdc334,NM,New Mexico,UNM Medical Group,Albuquerque,2026-10-30,2027-01-01,678,,,no,https://ailayoffs.org/warn-notices/new-mexico?utm_source=csv
+direct-nm-7a3598a256d2c173637b5cd952fbc8e11662c0eb,NM,New Mexico,Endeavors,,2026-10-29,2026-12-31,3,,,no,https://ailayoffs.org/warn-notices/new-mexico?utm_source=csv
+direct-nm-17c31c6c660cf19b54af8c2b4005cb988d953011,NM,New Mexico,Sierra Lobo,Alamogordo,2026-09-15,2026-11-29,242,,,no,https://ailayoffs.org/warn-notices/new-mexico?utm_source=csv
+direct-nm-2e7195c3837e4a8f9d3f39ef2b3a5ba134b296c7,NM,New Mexico,Conduent,Albuquerque,2026-06-29,,11,,,no,https://ailayoffs.org/warn-notices/new-mexico?utm_source=csv
+direct-nm-05d8a3f21f9d34518c7390182cef23a869a75250,NM,New Mexico,"Atkore HDPE, LLC",Albuquerque,2026-04-27,2026-06-30,51,,,no,https://ailayoffs.org/warn-notices/new-mexico?utm_source=csv

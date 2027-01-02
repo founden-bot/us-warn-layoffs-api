@@ -1,7 +1,13 @@
 notice_id,state,state_name,employer,location,notice_date,layoff_date,workers,site_closes,temporary,amended,more
 8398be899e0380a1fb40c3c6cf7f5e176de0a6968b61b86132feb2f6,NY,New York,"AdoreMe, LLC",New York,2026-12-03,2027-03-06,57,yes,no,no,https://ailayoffs.org/warn-notices/new-york?utm_source=csv
+084f50fef43c609dfc677d07c2433fa71db6296f5aa39b1076bae285,NY,New York,Empire Merchants North LLC,Wayne,2026-11-30,2026-12-31,109,yes,no,no,https://ailayoffs.org/warn-notices/new-york?utm_source=csv
+0ce7895b13cd06d797add8556f73d5723a7b373c9dd980e2970a93b0,NY,New York,Empire Merchants North LLC,Onondaga,2026-11-30,2026-12-31,63,yes,no,no,https://ailayoffs.org/warn-notices/new-york?utm_source=csv
+25e4d8c72dbbd65e73f9a6af7551397762884fc405b0071d207c6ac9,NY,New York,Empire Merchants North LLC,Erie,2026-11-30,2026-12-31,65,yes,no,no,https://ailayoffs.org/warn-notices/new-york?utm_source=csv
+cfc3a3f49438e872a6ae5c025e2a4ef02b6474ea58fafd08605bfc38,NY,New York,Empire Merchants North LLC,Greene,2026-11-30,2026-12-31,246,yes,no,no,https://ailayoffs.org/warn-notices/new-york?utm_source=csv
 f6e1df627e6bfff390351b8abfc5d7a01bce520e91357c78692478eb,NY,New York,FAC Management Group LLC,Bronx,2026-11-30,2027-02-28,35,yes,no,no,https://ailayoffs.org/warn-notices/new-york?utm_source=csv
 dbf1aa7c0c0521880d8f7c3117ca3032d465e716c1ef9af1c79c6df4,NY,New York,San Vincente de Paul Skilled Nursing and Rehabilitation Center,Bronx,2026-11-30,2027-03-05,64,yes,no,no,https://ailayoffs.org/warn-notices/new-york?utm_source=csv
+d0982fcc15f48220e8642393c329d3c42f20c606980661d20b5aec15,NY,New York,Hudson Valley Chicken LLC,Sullivan,2026-11-20,2026-11-20,1,no,no,no,https://ailayoffs.org/warn-notices/new-york?utm_source=csv
+69457b8546037cd393ddedfd875a37d33d11c793880cfb28e4db241a,NY,New York,HVFG LLC,Sullivan,2026-11-20,2026-11-20,32,no,no,no,https://ailayoffs.org/warn-notices/new-york?utm_source=csv
 82cdce828261684edc83ca50c87b3886742e1f4da1db465f24507e8e,NY,New York,"Sodexo, SDH Services West, LLC",New York,2026-11-18,2026-12-31,41,no,no,no,https://ailayoffs.org/warn-notices/new-york?utm_source=csv
 c805533b6bd2cc8ece4e19441a08e794fb79c2337719ac23a93def81,NY,New York,"Weil, Gotshal & Manges, LLP",New York,2026-11-06,2027-02-04,731,yes,no,no,https://ailayoffs.org/warn-notices/new-york?utm_source=csv
 cb830d891d0b2fc6eaf6241bb0694b3bf424877d5c70c4fcb4716099,NY,New York,"Weil, Gotshal & Manges, LLP",New York,2026-11-06,2027-02-04,157,yes,no,no,https://ailayoffs.org/warn-notices/new-york?utm_source=csv
@@ -206,5 +212,3 @@ f498e80bd57a1efae5484efbb163880b9f704906cbf45090594ca101,NY,New York,Federal Exp
 1626eedb95d96cc1da8c6385c1262cccadf6c95b943f2b45d25513c0,NY,New York,Nespresso,New York City,2026-01-13,2026-04-13,46,no,no,no,https://ailayoffs.org/warn-notices/new-york?utm_source=csv
 7740eee233bbdd6157acea32809640d7b804f2cef6d7c9250545e3b4,NY,New York,TL Cannon Management Corp. - Applebee's (Capital),Schenectady,2026-01-12,2026-04-12,15,yes,no,no,https://ailayoffs.org/warn-notices/new-york?utm_source=csv
 971ca3af71fb4f6423c57756f281650f9ce0b32a8f93c6a2713f2d48,NY,New York,Lincoln Hall,Westchester,2026-01-06,2026-04-06,123,yes,no,no,https://ailayoffs.org/warn-notices/new-york?utm_source=csv
-2d9b5acf5894a64b7180004bff7f5c7bb5bdc201bfbd34c2506ad858,NY,New York,"Jones Lang LaSalle, Inc.",Onondaga,2025-12-31,2025-12-31,20,no,no,no,https://ailayoffs.org/warn-notices/new-york?utm_source=csv
-425195ef2c9bfbdc3b170c52471ff52a79c412b1572cfbabd100afdc,NY,New York,"St. Vincent's Services, Inc. d/b/a HeartShare St. Vincent's Services",Kings,2025-12-29,2026-03-31,34,yes,no,no,https://ailayoffs.org/warn-notices/new-york?utm_source=csv

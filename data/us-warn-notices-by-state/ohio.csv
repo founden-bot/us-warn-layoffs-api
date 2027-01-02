@@ -1,4 +1,5 @@
 notice_id,state,state_name,employer,location,notice_date,layoff_date,workers,site_closes,temporary,amended,more
+b757fffab61c3caa4bb1b36d74760066391eb299a6acffd3eded59dc,OH,Ohio,"InfoCision, Inc.",Akron/Summit,2026-12-24,2026-12-14,,no,,no,https://ailayoffs.org/warn-notices/ohio?utm_source=csv
 939bd344a092964e644af9f97f578f2010c661c45280e5ec08a6c8dd,OH,Ohio,Havens of Ohio LLC,Dayton/Montgomery,2026-12-23,2026-12-23,199,no,,no,https://ailayoffs.org/warn-notices/ohio?utm_source=csv
 83cbaa6ca86ca444b838c445cd554125d82d8fa020d690bd364f1f39,OH,Ohio,Lisinski Law Firm,Dublin/Franklin,2026-12-23,2027-02-22,119,yes,,no,https://ailayoffs.org/warn-notices/ohio?utm_source=csv
 f4ba6e3368b5b1cb5abbe734d338a97aefe2aed979eafa87e9b85e3f,OH,Ohio,Wyandot USA,Marion/Marion,2026-12-21,2026-12-31,150,no,,no,https://ailayoffs.org/warn-notices/ohio?utm_source=csv
@@ -88,4 +89,3 @@ bdbebd3e7c49c8d25f01f812a88da90c80e447fe2791ca995a77167a,OH,Ohio,"Tessera Therap
 b40a52656e19ba70209c393d5650f28078684122fdc9986ab56de76b,OH,Ohio,JeniusBank SMBC Manubank,,2026-01-08,2026-03-10,2,yes,,no,https://ailayoffs.org/warn-notices/ohio?utm_source=csv
 3f187df0f083eff48c16d98bcf23f3fd056db46bfb191358d90b45d9,OH,Ohio,Taikisha USA,Columbus/Franklin,2026-01-07,2026-03-07,81,yes,,yes,https://ailayoffs.org/warn-notices/ohio?utm_source=csv
 7749683dc6e2d370a5a49a88ccceb356596b8369420ac9fb1283e9f1,OH,Ohio,Double Tree Cleveland Crescent Hotels & Resorts,Cleveland/Cuyahoga,2026-01-06,2026-01-28,66,,,no,https://ailayoffs.org/warn-notices/ohio?utm_source=csv
-f2f93ed5ce134ecac2bc93ea45d28f396ee1d86270810501402f3473,OH,Ohio,"Eagle Machining - First Brands Group, LLC",Fayette/Fulton,2025-12-29,2026-02-27,251,,,no,https://ailayoffs.org/warn-notices/ohio?utm_source=csv
