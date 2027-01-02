@@ -310,7 +310,7 @@ US-listed companies filed **2,274 layoff and closing reports** with the SEC (For
 <!-- weekly series: written by integrations/huggingface/weekly.mjs -->
 ## Weekly time series since 2016
 
-Employers in 21 US states have given notice of layoffs that reach **26,572 workers in the next eight weeks**, 14% fewer than the 30,762 on file on the same day a year ago (as of December 28, 2026).
+Employers in 21 US states have given notice of layoffs that reach **18,422 workers in the next eight weeks**, 26% fewer than the 25,049 on file on the same day a year ago (as of January 2, 2027).
 
 - [Total by week](https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-weekly-layoff-notices-total.csv) and [every state by week](https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-weekly-layoff-notices-by-state.csv): notices filed, workers in them, workers whose layoff starts, and workers scheduled for the next eight weeks
 - In Google Sheets: `=IMPORTDATA("https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-weekly-layoff-notices-total.csv")`
