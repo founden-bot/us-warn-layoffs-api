@@ -26,6 +26,30 @@ Primary-source US WARN audit distinguishing permanent supplier site closures (3,
 | Maintain a live portfolio watchlist with traceable WARN, SEC 8-K, and PDF letter updates | [Portfolio watchlist update kit](examples/portfolio-watchlist-update) and [interactive portfolio workbench](https://ailayoffs.org/data/portfolio-watch?utm_source=github&utm_medium=readme) |
 | The job titles being cut and whom to contact | [The Data Pass](https://ailayoffs.org/pricing?utm_source=github&utm_medium=readme#pro-plans), $99 a month |
 
+<!-- ai-vs-broader:start -->
+## AI-Attributed vs. Broader Layoffs at the Same Employer
+
+Workforce briefings often conflate an employer's total layoffs with AI displacement. Across **60 employers** in our live register (scanned through 2027-01-01), headlines tied **120,449 roles** to AI (**19,791** counted as primary-source AI-attributed) while those same employers also announced **99 separate non-AI rounds** covering **82,974 roles**.
+
+- **Interactive workbench & Markdown citation memos:** [ailayoffs.org/data/ai-vs-broader-layoffs](https://ailayoffs.org/data/ai-vs-broader-layoffs?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader)
+- **Free files in `data/`:** [`employer_ai_vs_broader_summary.csv`](data/employer_ai_vs_broader_summary.csv) (384 employers), [`employer_ai_vs_broader_sources.csv`](data/employer_ai_vs_broader_sources.csv) (per-disclosure `source_url` verification), and [`verify_ai_vs_broader.py`](data/verify_ai_vs_broader.py) (zero-dependency Python 3 verifier)
+- **Follow the next disclosure:** [Free email alerts](https://ailayoffs.org/data/ai-vs-broader-layoffs?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader#follow) or RSS feed (`https://ailayoffs.org/data/ai-vs-broader-layoffs/feed.xml`)
+
+| Employer | Explicit AI | Mixed AI | Press/Denied | Counted AI | Separate Non-AI |
+|---|---:|---:|---:|---:|---:|
+| [Amazon](https://ailayoffs.org/companies/amazon?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader) | 0 (0) | 2 (14,000) | 2 (16,000) | 0 | 3 (250) |
+| [UPS](https://ailayoffs.org/companies/ups?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader) | 0 (0) | 0 (0) | 1 (0) | 0 | 1 (30,000) |
+| [Intesa Sanpaolo](https://ailayoffs.org/companies/intesa-sanpaolo?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader) | 0 (0) | 2 (21,400) | 0 (0) | 0 | 1 (6,800) |
+| [Volkswagen](https://ailayoffs.org/companies/volkswagen?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader) | 0 (0) | 1 (1,000) | 0 (0) | 0 | 2 (19,500) |
+| [Verizon](https://ailayoffs.org/companies/verizon?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader) | 0 (0) | 0 (0) | 2 (13,000) | 0 | 1 (500) |
+| [Accenture](https://ailayoffs.org/companies/accenture?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader) | 0 (0) | 1 (11,000) | 0 (0) | 0 | 1 (950) |
+| [Dow Inc.](https://ailayoffs.org/companies/dow-inc?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader) | 0 (0) | 1 (4,500) | 0 (0) | 4,500 | 3 (4,300) |
+| [T-Mobile](https://ailayoffs.org/companies/t-mobile?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader) | 0 (0) | 1 (5,000) | 0 (0) | 5,000 | 2 (77) |
+| [Intel](https://ailayoffs.org/companies/intel?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader) | 0 (0) | 1 (0) | 0 (0) | 0 | 3 (0) |
+| [Block (Square)](https://ailayoffs.org/companies/block-square?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader) | 0 (0) | 2 (4,000) | 0 (0) | 4,000 | 2 (931) |
+
+<!-- ai-vs-broader:end -->
+
 <!-- january-2027-warn-start -->
 ## January 2027 US WARN Restructuring Wave (2027-01-02)
 
