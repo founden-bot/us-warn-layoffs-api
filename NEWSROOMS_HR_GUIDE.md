@@ -1,6 +1,6 @@
 # AI Layoffs & US WARN Data Guide for Newsrooms, HR & Recruiting Teams
 
-Structured, source-cited US WARN Act layoff notices (45+ states + DC, updated daily) and AI-attributed corporate job cuts (2023 to present) from [AI Layoffs](https://ailayoffs.org).
+Structured, source-cited US WARN Act layoff notices (47 states + DC, updated daily) and AI-attributed corporate job cuts (2023 to present) from [AI Layoffs](https://ailayoffs.org).
 
 ## 1. Free Newsroom Republication, RSS/Atom & OPML Feeds (No Key Required)
 
@@ -12,6 +12,8 @@ Newsrooms, trade reporters, and local outlets may republish stories, tables, and
 - **One-Click All-States OPML Bundle (Feedly, Slack, Teams, Zapier):** https://ailayoffs.org/warn-notices/feeds.opml
 - **Zero-Script Embeddable 2027 WARN Tracker:** https://ailayoffs.org/embed/warn-2027 (builder: https://ailayoffs.org/data/feeds-and-embeds)
 - **Live 2027 WARN Wave Brief (Markdown & JSON):** https://ailayoffs.org/api/briefs/2027-warn-wave
+- **January 2027 Worked Teardown Report (RPubs HTML, as of Jan 2, 2027):** https://rpubs.com/ailayoffs/january-2027-us-warn-ai-layoffs-teardown
+- **Runnable January 2027 Teardown Notebook (Google Colab):** https://colab.research.google.com/github/founden-bot/us-warn-layoffs-api/blob/main/notebooks/january-2027-warn-ai-layoffs-teardown.ipynb
 - **January 2027 US WARN Layoff Wave Report:** https://ailayoffs.org/blog/january-2027-us-warn-layoff-wave-report
 
 ## 2. Recruiting, Outplacement & HR Teams (Role Family, Metro & Employer HR Contacts)
@@ -42,6 +44,7 @@ Or use the web form: https://ailayoffs.org/data/key
 
 ### Self-Serve Production Plans (Instant Stripe Activation)
 
+- **Instant Full 2025+ US WARN CSV (One-Time, 9,687 notices / 798,032 workers across 47 states + DC, 50-row free sample):** $49 once - https://ailayoffs.org/warn-notices/download?utm_source=github&utm_medium=guide&utm_campaign=jan2027-teardown
 - **Pro Live Layoff & WARN Alerts:** $29/mo (14-day free trial) - https://ailayoffs.org/layoff-alerts
 - **Company & Vendor Watch (up to 1,000 companies):** $49/mo (30-day free trial) - https://ailayoffs.org/customer-watch
 - **CSV & API Data Pass:** $99/mo individual or $249/mo for 5 team seats (all 2025+ WARN CSVs, 2019+ ticker WARN CSV, full `/api/v1/*` REST API, keyed MCP, and daily alerts) - https://ailayoffs.org/pricing#pro-plans
