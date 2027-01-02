@@ -299,7 +299,7 @@ Takes a county (its five-digit FIPS code, up to 18 at once) or a state. Returns 
 <!-- SEC filings: written by integrations/huggingface/sec-layoffs.mjs -->
 ## Layoffs companies report to the SEC
 
-US-listed companies filed **2,274 layoff and closing reports** with the SEC (Form 8-K, Item 2.05) from January 2019 to December 26, 2026. Of the 2,043 first reports old enough to judge, **76 in 100** have no layoff notice (WARN) of the same company on any US state's list near that day.
+US-listed companies filed **2,275 layoff and closing reports** with the SEC (Form 8-K, Item 2.05) from January 2019 to January 1, 2027. Of the 2,051 first reports old enough to judge, **76 in 100** have no layoff notice (WARN) of the same company on any US state's list near that day.
 
 - [Every filing since 2019](https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/sec-8k-layoff-filings-since-2019.csv) and [2024 with people, share of staff, cost and reason](https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/sec-8k-layoffs-with-figures-2024.csv), as CSV
 - [The 48 companies that went bankrupt within a year of their report](https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/sec-8k-layoffs-then-bankrupt.csv)
