@@ -5,29 +5,36 @@ type: dataset
 authors:
   - name: "AI Layoffs Research Team"
     website: "https://ailayoffs.org"
-doi: 10.5281/zenodo.25504014
+doi: 10.5281/zenodo.25887287
 identifiers:
   - type: doi
     value: 10.5281/zenodo.22759361
     description: "Concept DOI for all versions of the AI Layoffs Register"
   - type: doi
-    value: 10.5281/zenodo.25677671
-    description: "January 2027 US WARN notices by employer with weekly changes"
+    value: 10.5281/zenodo.25887292
+    description: "January 2027 & Q1 2027 US WARN Wave + All 47 States + DC (Jan 2, 2027 edition)"
   - type: doi
-    value: 10.5281/zenodo.25677672
-    description: "US WARN state, month and sector benchmark as of December 27, 2026"
+    value: 10.5281/zenodo.25887294
+    description: "SEC Form 8-K Item 2.05 Layoff & Restructuring Filings, 2019-2026 Full-Year (2,275 filings)"
+  - type: doi
+    value: 10.5281/zenodo.25887298
+    description: "AI-Attributed Job Cuts vs. Broader Layoffs at the Same Employer (384 employers)"
+  - type: doi
+    value: 10.5281/zenodo.25677671
+    description: "January 2027 US WARN notices by employer with weekly changes (Dec 26 benchmark)"
   - type: doi
     value: 10.5281/zenodo.25612050
     description: "Working paper: Do Mass-Layoff Notices Move Stock Prices?"
 repository-code: "https://github.com/founden-bot/us-warn-layoffs-api"
 url: "https://ailayoffs.org"
-abstract: "Daily normalized US WARN Act layoff filings across 44 states plus Washington, D.C. (17,007+ non-superseded notices) and the source-cited AI Layoffs Register (432 events across 349 employers, v1.37), accessible via CSV, JSON API, RSS 2.0, CLI, and Streamable HTTP MCP."
+abstract: "Daily normalized US WARN Act layoff filings across 47 states plus Washington, D.C. (4,207 trailing-12m notices / 74,900+ since 1988), 2,275 SEC Form 8-K Item 2.05 filings (2019-2026), and the source-cited AI Layoffs Register (469 entries across 384 employers, 79,442 counted 2026 AI-attributed roles, Index 75.5, v1.38), accessible via CSV, JSON API, RSS 2.0, CLI, and Streamable HTTP MCP."
 keywords:
   - warn-act
   - layoffs
   - ai-layoffs
+  - sec-8k
   - labor-market
   - alternative-data
   - mcp-server
-version: "1.37"
-date-released: "2026-12-21"
+version: "1.38"
+date-released: "2027-01-02"

@@ -1,16 +1,12 @@
-# US WARN notices
+# US WARN notices & AI Layoffs Open Data
+
+Large US employers must tell their state about 60 days before a mass layoff or a site closing.
+
+> **January 2, 2027 Verified Statistical Reference:** Read [**STATISTICS_2026_2027.md**](STATISTICS_2026_2027.md) for full-year 2026 AI Layoffs Register totals (**469** entries, **79,442** counted 2026 AI roles, Index **75.5/100**), the January 2027 US WARN wave (**191** notices / **18,877** jobs; **328** Q1 notices / **32,422** jobs), **4,207** trailing-12m notices across **47 states + DC**, **2,275** SEC Form 8-K Item 2.05 filings, Zenodo DOIs (`10.5281/zenodo.25887287`, `10.5281/zenodo.25887292`, `10.5281/zenodo.25887294`, `10.5281/zenodo.25887298`), and self-serve pricing ($49 WARN CSV, $19/mo weekly list, $29/mo Pro Alerts, $49/mo Customer Watch, $99/mo CSV & API Data Pass). These filings are WARN notices. We read the official lists of **47 states and Washington DC** every day and normalize them into one schema. Here you find them as free CSV files, by REST API and MCP, and inside Excel, Google Sheets, Claude, Cursor, and ChatGPT.
+
 ## Supplier site wind-downs, closures & WARN amendments (procurement & vendor risk)
 
 Primary-source US WARN audit distinguishing permanent supplier site closures (3,035 active 2025-2026 closures) from temporary shutdowns (61), verified stays-open transfers (27), partial layoffs (3,923), later amendments (22.4%), and closure-blind US states (27.3% across 18 states).
-
-- **Interactive supplier checker (up to 12 suppliers free):** [ailayoffs.org/data/supplier-risk](https://ailayoffs.org/data/supplier-risk?utm_source=github&utm_medium=readme&utm_campaign=supplier-risk)
-- **Morning supplier alerts ($49/mo, 30 days free):** [Customer & Supplier Watch](https://ailayoffs.org/customer-watch?utm_source=github&utm_medium=readme&utm_campaign=supplier-risk)
-- **Files in `data/`:** `supplier_site_wind_downs.csv`, `supplier_amendments_and_rescissions.csv`, `supplier_closure_vs_reduction_summary.csv`, and `verify_supplier_sites.py`
-ust tell their state about 60 days before a mass layoff or a site closing. These filings are WARN notices. We read the official lists of **47 states and Washington DC** every day and normalize them into one schema. Here you find them as free CSV files, by REST API and MCP, and inside Excel, Google Sheets, Claude, Cursor, and ChatGPT.
-
-## Supplier site wind-downs, closures & WARN amendments (procurement & vendor risk)
-
-Primary-source US WARN audit distinguishing permanent supplier site closures (3,032 active 2025-2026 closures) from temporary shutdowns (61), verified stays-open transfers (22), partial layoffs (3,917), later amendments (22.4%), and closure-blind US states (27.3% across 18 states).
 
 - **Interactive supplier checker (up to 12 suppliers free):** [ailayoffs.org/data/supplier-risk](https://ailayoffs.org/data/supplier-risk?utm_source=github&utm_medium=readme&utm_campaign=supplier-risk)
 - **Morning supplier alerts ($49/mo, 30 days free):** [Customer & Supplier Watch](https://ailayoffs.org/customer-watch?utm_source=github&utm_medium=readme&utm_campaign=supplier-risk)

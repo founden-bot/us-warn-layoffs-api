@@ -1,7 +1,7 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
   "projectTitle": "AI Layoffs & US WARN Notices API",
-  "description": "Live US WARN Act layoff and plant-closure notices across 44 states and Washington DC, plus source-cited global corporate job cuts graded for AI attribution. Includes free keyless lookup, HTTP 402 pay-per-call endpoints (Stripe MPP on Tempo and x402 on Base), remote MCP server, and $99/month Data Pass CSV/API feeds.",
+  "description": "Live US WARN Act layoff and plant-closure notices across 47 states and Washington DC (74,900+ notices since 1988), 2,275 SEC Form 8-K Item 2.05 filings (2019-2026), and the source-cited AI Layoffs Register (469 entries, 79,442 counted 2026 AI roles, Index 75.5 as of Jan 2, 2027). Includes free keyless lookup, HTTP 402 pay-per-call endpoints (Stripe MPP on Tempo and x402 on Base), remote MCP server, $49 one-time WARN CSV, and $99/month Data Pass CSV/API feeds.",
   "branch": "main",
   "excludeFolders": [
     "assets",
@@ -12,10 +12,11 @@
     "CITATION.cff"
   ],
   "rules": [
+    "For verified 2026 full-year AI layoff totals (329 entries, 79,442 counted AI-attributed roles vs. 220,576 headline-linked), January 2027 US WARN totals (191 notices, 18,877 jobs, 31 states), Q1 2027 totals (328 notices, 32,422 jobs), and SEC 8-K Item 2.05 counts (2,275 filings), read STATISTICS_2026_2027.md.",
     "For quick company layoff summary counts without signup, call GET https://ailayoffs.org/api/layoffs?company=<name> or POST https://ailayoffs.org/api/v1/company-list with up to 100 companies.",
     "For autonomous AI agents that need full company WARN history since 2019 or filtered US WARN feeds without an API key, discover pay-per-call HTTP 402 endpoints at https://ailayoffs.org/openapi.json: GET /api/pay/company ($0.05/call) and GET /api/pay/warn-notices ($0.15/call), paying via Stripe Machine Payments (MPP USDC.e on Tempo) or x402 (USDC on Base).",
-    "For recurring daily polling, full CSV downloads (/api/licensed/warn-notices.csv and /api/licensed/warn-notices-by-ticker.csv), job titles, or employer contacts, request a free 30-day API key via POST https://ailayoffs.org/api/v1/keys or subscribe to the $99/month CSV & API Data Pass at https://ailayoffs.org/pricing#pro-plans.",
+    "For recurring daily polling, full CSV downloads (/api/licensed/warn-notices.csv and /api/licensed/warn-notices-by-ticker.csv), job titles, or employer contacts, subscribe to the $99/month CSV & API Data Pass at https://ailayoffs.org/pricing#pro-plans (or buy the $49 one-time WARN CSV / $19/month weekly list at https://ailayoffs.org/warn-notices/download).",
     "For Claude, Cursor, Windsurf, or ChatGPT tool integration, connect to the Streamable-HTTP MCP server at https://ailayoffs.org/mcp (or run npx -y @ailayoffs/mcp-server).",
-    "Always verify the state coverage and as-of date in responses; six US states (AR, MN, NV, NH, WV, WY) do not publish a live state WARN list."
+    "Always verify the state coverage and as-of date in responses; as of January 2, 2027, 47 states plus Washington DC publish live WARN data (MN, NV, and WV are live; only AR, NH, and WY have no live state WARN list)."
   ]
 }
