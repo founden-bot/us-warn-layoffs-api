@@ -2,15 +2,16 @@
 
 [The last twelve months, and every filing since 2019 by email](https://ailayoffs.org/data/sec-layoff-filings?utm_source=github&utm_medium=guide), free for 30 days. To hear when a customer files one: [Customer Watch](https://ailayoffs.org/customer-watch?utm_source=github&utm_medium=guide).
 
-206 reports in the last twelve months. A company listed in the US has four business days to tell the stock market regulator about a layoff or closing with a material cost. Of 2,048 such filings from January 2019 to September 2026, 76 in 100 had no layoff notice of the same company on any state’s list near that day. So a list of WARN notices alone misses most of them.
+206 reports in the last twelve months. A company listed in the US has four business days to tell the stock market regulator about a layoff or closing with a material cost. Of 2,051 such filings from January 2019 to October 2026, 76 in 100 had no layoff notice of the same company on any state’s list near that day. So a list of WARN notices alone misses most of them.
 
 - **Page to cite:** https://ailayoffs.org/data/sec-layoff-filings
-- **By industry, last twelve months:** Software and internet 48, Drugs and biotech 39, Business services 11, Medical devices 10, Electronics 7, Lab and measuring instruments 7, Cars and car parts 6, Cosmetics and cleaning products 6
+- **By industry, last twelve months:** Software and internet 49, Drugs and biotech 39, Business services 11, Medical devices 10, Electronics 7, Lab and measuring instruments 7, Cosmetics and cleaning products 6, Cars and car parts 5
 
 ## The newest 40
 
 | Filed | Company | Ticker | Industry | People | Share of staff | Cost to the company | Reason it gives | Filing |
 |---|---|---|---|---|---|---|---|---|
+| Dec 31, 2026 | zSpace | ZSPC | Software and internet | not stated | 100% all employees, unpaid furlough | not stated | Unpaid furlough of all employees to reduce operating expenses and preserve cash | https://www.sec.gov/Archives/edgar/data/1637147/000110465926142007/tm2632987d1_8k.htm |
 | Dec 18, 2026 | Vistagen Therapeutics | VTGN | Drugs and biotech | not stated | 36% | $0.67 million | Lowering costs and keeping cash for its late-stage trials | https://www.sec.gov/Archives/edgar/data/1411685/000162828026080400/vtgn-20261217.htm |
 | Dec 18, 2026 | Beyond Meat | BYND | Food and drinks | 38 | 7% | $1.2 to $1.6 million | Lowering production and running costs | https://www.sec.gov/Archives/edgar/data/1655210/000119312526502211/d32028d8k.htm |
 | Dec 16, 2026 | Adicet Bio | ACET | Drugs and biotech | 40 | 43% | $3.3 million | Moving its research to a newer kind of cell therapy and lowering costs | https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-20261211.htm |
@@ -50,7 +51,6 @@
 | Nov 3, 2026 | Ultragenyx Pharmaceutical | RARE | Drugs and biotech | not stated | 20% | $25 million | Reducing expenses | https://www.sec.gov/Archives/edgar/data/1515673/000119312526445342/rare-20261030.htm |
 | Nov 2, 2026 | Kimberly-Clark | KMB | Paper and packaging | not stated | not stated | $3.1 billion | Capturing operating profit synergies by 2030 after the Kenvue mergers | https://www.sec.gov/Archives/edgar/data/55785/000110465926120990/tm2628636d1_8k.htm |
 | Oct 30, 2026 | Vistagen Therapeutics | VTGN | Drugs and biotech | not stated | 31% | $1 million | Reducing operating expenses, preserving capital, aligning workforce with late clinical-stage priorities | https://www.sec.gov/Archives/edgar/data/1411685/000162828026068627/vtgn-20261026.htm |
-| Oct 30, 2026 | FTI Consulting | FCN | Engineering, research and consulting | not stated | 4% | $53 million | Aligning staffing with demand | https://www.sec.gov/Archives/edgar/data/887936/000119312526441751/fcn-20261029.htm |
 
 "Not stated" is what the filing leaves out.
 
@@ -60,7 +60,7 @@ Reports that say people lose their jobs. The typical cut is the middle one of th
 
 | Year | Reports | Companies | Typical cut | Cut half of staff or more |
 |---|---|---|---|---|
-| 2026 so far | 205 | 183 | 20% | 22 of 114 that give a share |
+| 2026 | 206 | 184 | 20% | 22 of 114 that give a share |
 | 2025 | 244 | 210 | 29% | 32 of 123 that give a share |
 | 2024 | 320 | 282 | 21% | 33 of 189 that give a share |
 | 2023 | 422 | 362 | 20% | 43 of 257 that give a share |
@@ -92,7 +92,7 @@ curl "https://ailayoffs.org/api/v1/sec-layoff-filings?sic=283&min_share=25" -H "
 
 **What is an 8-K Item 2.05?** Form 8-K is the report a US-listed company files when something important happens between its regular reports. Item 2.05 is the part for a plan to lay people off, close a site or end a business when that costs the company a material sum. It is due within four business days of the decision.
 
-**Is this earlier than a WARN notice?** Not as a rule. Where we found both, the first state notice came before the filing in 161 of 500 cases, on the same day in 157 and later in 182. The use of the filings is the other layoffs: the ones that no state’s list shows.
+**Is this earlier than a WARN notice?** Not as a rule. Where we found both, the first state notice came before the filing in 161 of 501 cases, on the same day in 158 and later in 182. The use of the filings is the other layoffs: the ones that no state’s list shows.
 
 **Why is there no state notice for so many?** A state notice is needed only above a certain size and at one place, usually 50 people or more. A company of 90 people can let a third of its staff go without one, and so can a company whose staff work from home or abroad. Some notices are also filed under the name of a subsidiary, which we may not have matched.
 

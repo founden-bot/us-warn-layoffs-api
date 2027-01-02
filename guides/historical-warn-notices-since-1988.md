@@ -2,7 +2,7 @@
 
 For researchers, analysts and reporters. [The counts by year and state, and the whole file](https://ailayoffs.org/warn-notices/by-year?utm_source=github&utm_medium=guide). The same counts are [a free dataset on Hugging Face](https://huggingface.co/datasets/ailayoffs/us-warn-notices-by-year-and-state).
 
-74,898 notices for 7,739,404 workers from 48 states (Washington DC included), 1988 to today. A notice a state lists twice counts once, and one the employer took back is left out.
+74,927 notices for 7,742,321 workers from 48 states (Washington DC included), 1988 to today. A notice a state lists twice counts once, and one the employer took back is left out.
 
 - **Every notice, one CSV, one row each: $149 once, by card, no account.** The link opens the newest file for 30 days: https://ailayoffs.org/warn-notices/by-year?from=assistant#buy
 - **Free, the counts by year and state (CSV):** https://ailayoffs.org/api/downloads/warn-by-year.csv
@@ -25,8 +25,9 @@ Columns of the file: Notice ID, State, Employer, Location, Notice date, Layoff d
 | 2022 | 2,304 | 164,415 |
 | 2023 | 4,392 | 320,151 |
 | 2024 | 4,129 | 301,409 |
-| 2025 | 4,939 | 366,182 |
-| 2026 so far | 3,716 | 318,342 |
+| 2025 | 4,937 | 366,045 |
+| 2026 | 3,708 | 317,610 |
+| 2027 so far | 34 | 3,576 |
 
 ## Every notice on file, by year
 
@@ -34,8 +35,9 @@ The totals grow partly because more states publish, so use the table above to co
 
 | Year | Notices | Workers | States |
 |---|---|---|---|
-| 2026 so far | 4,180 | 368,252 | 48 |
-| 2025 | 5,478 | 426,863 | 48 |
+| 2027 so far | 42 | 3,994 | 5 |
+| 2026 | 4,169 | 367,312 | 48 |
+| 2025 | 5,476 | 426,726 | 48 |
 | 2024 | 4,412 | 330,016 | 43 |
 | 2023 | 4,653 | 345,471 | 44 |
 | 2022 | 2,477 | 182,576 | 42 |
@@ -81,12 +83,12 @@ The totals grow partly because more states publish, so use the table above to co
 | Alabama | 1998 | 1,065 | 182,868 |
 | Alaska | 2015 | 66 | 9,609 |
 | Arizona | 2010 | 988 | 95,699 |
-| California | 2014 | 18,708 | 1,483,290 |
+| California | 2014 | 18,718 | 1,484,315 |
 | Colorado | 2014 | 897 | 89,536 |
 | Connecticut | 2015 | 548 | 70,525 |
 | Delaware | 2025 | 108 | 18,826 |
 | Florida | 2015 | 3,126 | 338,529 |
-| Georgia | 1989 | 4,751 | 607,852 |
+| Georgia | 1989 | 4,752 | 607,905 |
 | Hawaii | 2019 | 480 | not stated |
 | Idaho | 2009 | 220 | 23,950 |
 | Illinois | 1988 | 5,730 | 783,475 |
@@ -96,7 +98,7 @@ The totals grow partly because more states publish, so use the table above to co
 | Kentucky | 1998 | 1,421 | 231,791 |
 | Louisiana | 2007 | 638 | 87,551 |
 | Maine | 2012 | 596 | 14,756 |
-| Maryland | 2010 | 1,462 | 122,847 |
+| Maryland | 2010 | 1,463 | 123,010 |
 | Massachusetts | 2021 | 388 | 34,379 |
 | Michigan | 2016 | 1,154 | 187,903 |
 | Minnesota | 2025 | 87 | 6,835 |
@@ -106,22 +108,22 @@ The totals grow partly because more states publish, so use the table above to co
 | Nebraska | 2010 | 1,012 | 47,522 |
 | Nevada | 2025 | 54 | 6,613 |
 | New Jersey | 2004 | 2,397 | 359,148 |
-| New Mexico | 2016 | 116 | 14,970 |
-| New York | 2016 | 5,615 | 383,402 |
-| North Carolina | 2025 | 165 | 15,288 |
+| New Mexico | 2016 | 120 | 15,904 |
+| New York | 2016 | 5,621 | 383,918 |
+| North Carolina | 2025 | 169 | 15,445 |
 | North Dakota | 2022 | 54 | 6,137 |
-| Ohio | 2015 | 1,301 | 180,786 |
+| Ohio | 2015 | 1,302 | 180,786 |
 | Oklahoma | 1999 | 938 | 82,440 |
 | Oregon | 1988 | 1,381 | 187,719 |
 | Pennsylvania | 2023 | 329 | 47,358 |
 | Rhode Island | 2009 | 128 | 15,384 |
-| South Carolina | 2012 | 650 | 84,703 |
+| South Carolina | 2012 | 653 | 84,832 |
 | South Dakota | 2007 | 80 | 8,760 |
 | Tennessee | 2012 | 1,130 | 129,932 |
 | Texas | 1999 | 7,463 | 708,085 |
-| Utah | 2009 | 284 | 36,980 |
+| Utah | 2009 | 282 | 36,843 |
 | Vermont | 2003 | 345 | 14,900 |
-| Virginia | 2010 | 1,149 | 133,966 |
+| Virginia | 2010 | 1,150 | 134,043 |
 | Washington | 2004 | 1,566 | 254,935 |
 | Washington DC | 2015 | 178 | 29,047 |
 | West Virginia | 2025 | 37 | 3,861 |

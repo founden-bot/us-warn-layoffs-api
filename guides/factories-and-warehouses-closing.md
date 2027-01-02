@@ -6,46 +6,46 @@ US sites whose layoff notice says they close, with the street address where the 
 
 | Employer | Place | Workers | First layoffs | Notice dated | Site closes |
 |---|---|---|---|---|---|
-| Akebono Brake Corporation | Hardin, Kentucky | 450 | Dec 31, 2026 | Oct 3, 2025 | yes |
 | Conagra Brands, Inc. | Macon, Missouri | 442 | Jan 15, 2027 | Nov 9, 2026 | yes |
-| Thermo Fisher Scientific | Asheville, North Carolina | 423 | Dec 31, 2026 | Jan 8, 2026 | yes |
 | Dole Packaged Foods LLC | 7916 Bellevue Rd., Atwater CA 95301 | 404 | Jan 20, 2027 | Nov 17, 2026 | yes |
-| Dakkota Integrated Systems, LLC | 5905 Van Dyke St., Detroit, MI 48312 | 397 | Dec 31, 2026 | not stated | yes |
 | Keystone RV Company | Pendleton Oregon Operations, Oregon | 353 | Jan 31, 2027 | Dec 1, 2026 | yes |
+| Hydro Extrusion USA LLC | 142 Hydro Way Delhi, LA 71232 | 226 | Mar 31, 2027 | Jun 17, 2026 | yes |
+| Thyssenkrupp Presta North America | Terre Haute, Indiana | 207 | Mar 31, 2027 | Jun 30, 2026 | yes |
 | Faurecia Clean Mobility | Franklin/Warren, Ohio | 180 | Jan 8, 2027 | Nov 6, 2026 | yes |
-| Dr. Praeger's Sensible Foods LLC | Elmwood Park, New Jersey | 168 | Dec 30, 2026 | not stated | yes |
-| Rise Baking Company, LLC | Minneapolis, Minnesota | 166 | Dec 29, 2026 | Oct 30, 2026 | yes |
-| Elevate Textiles, Inc. | Burlington, North Carolina | 150 | Dec 31, 2026 | Jul 22, 2026 | yes |
-| PMG Indiana | Columbus, Indiana | 150 | Dec 31, 2026 | Sep 2, 2026 | yes |
-| Mars Petcare US, Inc. | Henderson, North Carolina | 149 | Dec 31, 2026 | Apr 20, 2026 | yes |
 | New Dairy Texas, LLC | 1308 Bertrand Drive Lafayette, LA 70506 | 149 | Jan 9, 2027 | Nov 10, 2026 | yes |
 | AUTOKINITON (Euclid Manufacturing Co.) | 1500 Euclid Ave., Detroit, MI 48211 | 136 | Jan 18, 2027 | not stated | yes |
-| Danone USA PBC | 9201 Owensmouth Avenue, Chatsworth CA 91311 | 135 | Dec 29, 2026 | Oct 30, 2026 | yes |
 | Pella Corporation | Reidsville, North Carolina | 133 | Jan 31, 2027 | Oct 15, 2026 | yes |
-| Servatron, Inc. | Spokane Valley, Washington | 124 | Dec 31, 2026 | May 26, 2026 | yes |
-| The Washington Post | Springfield VA | 118 | Dec 31, 2026 | Oct 7, 2026 | yes |
 | Morgan Truck Body, LLC | 7888 Lincoln Avenue, Riverside CA 92504 | 116 | Jan 18, 2027 | Nov 18, 2026 | yes |
-| Sealy Mattress Manufacturing Company | Trinity, North Carolina | 114 | Dec 31, 2026 | Oct 23, 2026 | yes |
-| ARaymond Tinnerman Manufacturing | Fleming, Kentucky | 112 | Dec 31, 2026 | Oct 23, 2025 | yes |
-| Pepsi Bottling Group | Knox County, Tennessee | 112 | Jan 1, 2027 | Oct 20, 2026 | yes |
-| Ice Cream Specialties, Inc. | Brentwood, Missouri | 107 | Dec 31, 2026 | Oct 27, 2026 | yes |
 | NIC Global Manufacturing Solutions | Woodinville, Washington | 103 | Jan 18, 2027 | Oct 28, 2026 | yes |
 | WCP West Coast Glass LLC | 17730 Crusader Ave., Cerritos CA 90703 | 101 | Jan 29, 2027 | Nov 30, 2026 | yes |
-| Leprino Foods Company | Kings County, California | 100 | Dec 30, 2026 | Dec 15, 2025 | yes |
 | Matthew Warren, LLC | Logansport, Indiana | 99 | Jan 15, 2027 | Nov 12, 2026 | yes |
+| Qualicaps, Inc. | Whitsett, North Carolina | 91 | Mar 31, 2027 | Dec 2, 2025 | yes |
 | Silgan Unicep Packaging LLC | Spokane, Washington | 90 | Feb 6, 2027 | Dec 8, 2026 | yes |
 | Everidge Inc. | 8886 White Oak Ave, Rancho Cucamonga CA 91730 | 90 | Feb 26, 2027 | Oct 25, 2026 | yes |
 | Rugged Liner | Shiawassee County, Michigan | 90 | Mar 19, 2027 | not stated | yes |
-| International Automotive Components Group North America Inc. | Cottondale, Alabama | 83 | Dec 31, 2026 | Nov 2, 2026 | yes |
 | KPS Global LLC | 1005 Sigman Rd NE, Conyers, Georgia | 82 | Jan 18, 2027 | Nov 17, 2026 | yes |
 | Assembly Components Group/FRS. | Ocala, Florida | 80 | Jan 25, 2027 | Nov 20, 2026 | yes |
 | ZOLL Medical Corporation | 1100 Bird Center Drive, Palm Springs CA 92262 | 78 | Feb 1, 2027 | Aug 11, 2026 | yes |
-| Akzo Nobel | Davidson County, Tennessee | 76 | Dec 31, 2026 | Oct 20, 2026 | yes |
 | J. L. Clark, LLC | Lancaster, Pennsylvania | 75 | Feb 15, 2027 | not stated | yes |
 | Morgan Truck Body, LLC | Orrville/Wayne, Ohio | 73 | Mar 12, 2027 | Nov 18, 2026 | yes |
 | Heibar | Sumner County, Tennessee | 71 | Feb 16, 2027 | Dec 18, 2026 | yes |
-| Asama Coldwater Manufacturing Georgia | 975 Thomson Hwy, Warrenton, Georgia | 67 | Dec 31, 2026 | Oct 30, 2026 | yes |
-| Dakkota Integrated Systems, LLC | 16130 Grove Road, Lansing, MI 48906 | 67 | Dec 31, 2026 | not stated | yes |
+| Mueller Systems, LLC | Cleveland, North Carolina | 70 | Mar 31, 2027 | Nov 4, 2026 | yes |
+| Teva Pharmaceuticals USA, Inc | Fairfield, New Jersey | 61 | Feb 1, 2027 | not stated | yes |
+| Schneider Electric | Tualatin, Oregon | 60 | Feb 28, 2027 | Sep 1, 2026 | yes |
+| H.B. Fuller | 2333 Fuller Way, Tucker, Georgia | 57 | Feb 1, 2027 | Nov 6, 2026 | yes |
+| Charter Next Generation | Grand Prairie (Dallas County), Texas | 56 | Apr 2, 2027 | Sep 30, 2026 | yes |
+| ITG Cigars, Inc | Schuylkill, Pennsylvania | 53 | Feb 1, 2027 | not stated | yes |
+| Pinnpack Capital Holdings, LLC | 1151 Pacific Ave., Oxnard CA 93033 | 51 | Jan 18, 2027 | Nov 19, 2026 | yes |
+| Novanta Corporation | Onondaga, New York | 49 | Mar 31, 2027 | Jul 21, 2026 | yes |
+| Associated Spring US, LLC | Milwaukee, Wisconsin | 42 | Jan 9, 2027 | Nov 13, 2026 | yes |
+| J. L. Clark LLC | Lancaster, Pennsylvania | 34 | Jan 18, 2027 | not stated | yes |
+| W.E. Hoban Company | Aurora (Kane County), Illinois | 32 | Feb 5, 2027 | Dec 9, 2026 | yes |
+| Silgan Unicep Packaging LLC | Sandpoint, Idaho | 31 | Feb 6, 2027 | Dec 8, 2026 | yes |
+| Lion Brothers Company, Inc. | 11 Easter Court, Ste A-E Owings Mills, MD 21117 | 30 | Feb 5, 2027 | Nov 3, 2026 | yes |
+| DesigneRx Pharmaceuticals, Inc. | 4941 Allison Parkway, Suite B, Vacaville CA 95688 | 15 | Jan 26, 2027 | Nov 25, 2026 | yes |
+| Newark Group, Inc. (Greif) | 800B W Church St, Stockton CA 95203 | 15 | Feb 4, 2027 | Dec 3, 2026 | yes |
+| Blue Diamond Growers | 1802 C Street, Sacramento CA 95811 | 10 | Jan 29, 2027 | Nov 20, 2026 | yes |
+| Schneider Electric | Tualatin, Oregon | 9 | Mar 31, 2027 | Sep 1, 2026 | yes |
 
 ## Warehouses and depots
 
@@ -67,17 +67,13 @@ US sites whose layoff notice says they close, with the street address where the 
 | Federal Express Corporation | 2451 Palm D., Signal Hill CA 90755 | 89 | Mar 1, 2027 | Nov 30, 2026 | yes |
 | MAT HOLDINGS INC. | Romeoville, Illinois | 83 | Jan 29, 2027 | Dec 21, 2026 | yes |
 | National Distribution Centers, LLC | 1000 W. 190th Street, Torrance CA 90502 | 83 | Jan 30, 2027 | Dec 1, 2026 | yes |
-| DHL Supply Chain | Rural Hall, North Carolina | 81 | Dec 31, 2026 | Jun 5, 2026 | yes |
 | Federal Express Corporation - Gardena | 18115 S. Main St., Gardena CA 90248 | 78 | Mar 1, 2027 | Nov 30, 2026 | yes |
-| Jamrose Logistics | Davidson County, Tennessee | 75 | Dec 31, 2026 | Dec 18, 2026 | yes |
 | Federal Express Corporation | 3150 N. Paseo Mercado, Oxnard CA 93036 | 74 | Feb 1, 2027 | Nov 30, 2026 | yes |
 | Kontoor Brands_Helly Hansen (U.S.) Inc | Sumner, Washington | 61 | Mar 1, 2027 | Dec 7, 2026 | yes |
-| Hollister Distribution Center | 2395 Bert Drive, Hollister CA 95023 | 59 | Jan 1, 2027 | Oct 23, 2026 | yes |
 | Federal Express Corporation | 705 Fiero Lane, San Luis Obispo CA 93401 | 37 | Feb 1, 2027 | Nov 30, 2026 | yes |
 | Federal Express Corporation | 3070 Skyway Dr, Santa Maria CA 93455 | 36 | Feb 1, 2027 | Nov 30, 2026 | yes |
 | Eclipse Advantage, LLC | 3700 Indian Avenue, Perris CA 92571 | 35 | Jan 4, 2027 | Nov 4, 2026 | yes |
 | HD Supply | 1110 E Mill Street, San Bernardino CA 92408 | 25 | Jan 15, 2027 | Nov 13, 2026 | yes |
-| Americold Logistics, LLC | 300 Belvidere Road Perryville, MD 21903 | 20 | Jan 1, 2027 | Nov 2, 2026 | yes |
 | Foster | Greenville, North Carolina | 12 | Mar 5, 2027 | Oct 21, 2026 | yes |
 | Federal Express Corporation - Ridgecrest | 737 W. Ridgecrest Blvd., Ridgecrest CA 93555 | 5 | Feb 1, 2027 | Nov 30, 2026 | yes |
 

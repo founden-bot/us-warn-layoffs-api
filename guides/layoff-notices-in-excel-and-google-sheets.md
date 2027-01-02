@@ -41,7 +41,7 @@ That is every notice of the last 12 months in one state, renewed every week. For
 
 **Which Excel does it need?** Excel on the web, or Excel 2019 and later or Microsoft 365 on Windows and Mac.
 
-**Does no notice mean no layoff?** No. Employers must send a notice before a large layoff, and 44 states and Washington DC publish them. Small layoffs need none, and an employer can file under another name.
+**Does no notice mean no layoff?** No. Employers must send a notice before a large layoff, and 47 states and Washington DC publish them. Small layoffs need none, and an employer can file under another name.
 
 Page to cite: https://ailayoffs.org/data/excel
 

@@ -2,7 +2,7 @@
 
 [Samples and a free 30-day trial](https://ailayoffs.org/data/investors?utm_source=github&utm_medium=guide). [The test against share prices](https://ailayoffs.org/data/warn-stock-returns?utm_source=github&utm_medium=guide), with what it did not find. This season's list, free: [WARN notices by stock ticker](warn-notices-by-stock-ticker.md).
 
-13,705 US WARN notices for 1,510,097 jobs at 1,654 listed companies since January 2019, 340 of them in the S&P 500, each with the ticker of the company that owned the employer on that day. Beside them, 880 job cuts announced worldwide since January 2023, 571 with a ticker, each marked for what the employer said about AI. Updated every day.
+13,710 US WARN notices for 1,510,226 jobs at 1,654 listed companies since January 2019, 340 of them in the S&P 500, each with the ticker of the company that owned the employer on that day. Beside them, 910 job cuts announced worldwide since January 2023, 582 with a ticker, each marked for what the employer said about AI. Updated every day.
 
 - **Page to cite:** https://ailayoffs.org/data/investors
 - **Price of a licence for investment research:** From $20,000 a year per firm, after the free 30-day trial. Ask for a quote: https://ailayoffs.org/data/investors#quote
@@ -40,7 +40,7 @@
 | 2023 | 18 | 12 | 12 |
 | 2024 | 34 | 29 | 26 |
 | 2025 | 113 | 86 | 71 |
-| 2026 | 715 | 297 | 462 |
+| 2026 | 745 | 300 | 473 |
 
 Not for investment research? The same notices for sales, recruiting, risk or journalism are in the CSV & API Data Pass, $99 a month, or $990 a year: https://ailayoffs.org/pricing?from=assistant-investors#pro-plans
 

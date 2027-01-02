@@ -2,7 +2,7 @@
 
 For outplacement firms, recruiters and suppliers who hear of a layoff too late. [The whole list](https://ailayoffs.org/data/likely-to-lay-off-again?utm_source=github&utm_medium=guide), free by email for 30 days.
 
-199 employers today have a record of WARN notices after which at least 40 in 100 employers filed again within a year (all employers with a recent notice: 16 in 100). Counted from every US WARN notice on record, 2022 to 2025, and updated daily.
+200 employers today have a record of WARN notices after which at least 40 in 100 employers filed again within a year (all employers with a recent notice: 17 in 100). Counted from every US WARN notice on record, 2022 to 2026, and updated daily.
 
 The share is what all employers with the same record did. It is not a forecast about one company, and it should not be quoted as one.
 
@@ -26,7 +26,7 @@ The share is what all employers with the same record did. It is not a forecast a
 | Vons | Oct 30, 2026 | 78 | 4 | 2021, 2022, 2023, 2024, 2025, 2026 | 84 in 100 |
 | Blue Shield of California | Nov 6, 2026 | 54 | 4 | 2022, 2023, 2024, 2025, 2026 | 84 in 100 |
 
-## All 199 as a spreadsheet or JSON
+## All 200 as a spreadsheet or JSON
 
 With website, industry, states and, where the state publishes the letter, the job of the company official it names. Free for 30 days, no card, then part of the CSV & API Data Pass at $99 a month. Ask with the address of the person who will use it: a button comes to their inbox, and the list follows once they press it.
 
