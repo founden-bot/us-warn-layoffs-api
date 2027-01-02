@@ -62,42 +62,16 @@ Each list is free by email for 30 days, without a card.
 | A researcher or reporter who needs the past | [WARN notices since 1988: counts by year and state, and the whole file](guides/historical-warn-notices-since-1988.md) |
 
 <!-- all states in one file: written by integrations/huggingface/all-states.mjs -->
-[Did Meta give a reason for cutting 1,395 jobs in Washington?](examples/layoff-reasons/) Compare seven original state letters with company statements and reporting. Includes a free spreadsheet and a Python example.
-
-<!-- ai-vs-broader:start -->
-## AI-Attributed vs. Broader Layoffs at the Same Employer
-
-Workforce briefings often conflate an employer's total layoffs with AI displacement. Across **60 employers** in our live register (scanned through 2026-12-29), headlines tied **120,449 roles** to AI (**19,791** counted as primary-source AI-attributed) while those same employers also announced **99 separate non-AI rounds** covering **82,974 roles**.
-
-- **Interactive workbench & Markdown citation memos:** [ailayoffs.org/data/ai-vs-broader-layoffs](https://ailayoffs.org/data/ai-vs-broader-layoffs?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader)
-- **Free files in `data/`:** [`employer_ai_vs_broader_summary.csv`](data/employer_ai_vs_broader_summary.csv) (382 employers), [`employer_ai_vs_broader_sources.csv`](data/employer_ai_vs_broader_sources.csv) (per-disclosure `source_url` verification), and [`verify_ai_vs_broader.py`](data/verify_ai_vs_broader.py) (zero-dependency Python 3 verifier)
-- **Follow the next disclosure:** [Free email alerts](https://ailayoffs.org/data/ai-vs-broader-layoffs?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader#follow) or RSS feed (`https://ailayoffs.org/data/ai-vs-broader-layoffs/feed.xml`)
-
-| Employer | Explicit AI | Mixed AI | Press/Denied | Counted AI | Separate Non-AI |
-|---|---:|---:|---:|---:|---:|
-| [Amazon](https://ailayoffs.org/companies/amazon?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader) | 0 (0) | 2 (14,000) | 2 (16,000) | 0 | 3 (250) |
-| [UPS](https://ailayoffs.org/companies/ups?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader) | 0 (0) | 0 (0) | 1 (0) | 0 | 1 (30,000) |
-| [Intesa Sanpaolo](https://ailayoffs.org/companies/intesa-sanpaolo?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader) | 0 (0) | 2 (21,400) | 0 (0) | 0 | 1 (6,800) |
-| [Volkswagen](https://ailayoffs.org/companies/volkswagen?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader) | 0 (0) | 1 (1,000) | 0 (0) | 0 | 2 (19,500) |
-| [Verizon](https://ailayoffs.org/companies/verizon?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader) | 0 (0) | 0 (0) | 2 (13,000) | 0 | 1 (500) |
-| [Accenture](https://ailayoffs.org/companies/accenture?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader) | 0 (0) | 1 (11,000) | 0 (0) | 0 | 1 (950) |
-| [Dow Inc.](https://ailayoffs.org/companies/dow-inc?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader) | 0 (0) | 1 (4,500) | 0 (0) | 4,500 | 3 (4,300) |
-| [T-Mobile](https://ailayoffs.org/companies/t-mobile?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader) | 0 (0) | 1 (5,000) | 0 (0) | 5,000 | 2 (77) |
-| [Intel](https://ailayoffs.org/companies/intel?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader) | 0 (0) | 1 (0) | 0 (0) | 0 | 3 (0) |
-| [Block (Square)](https://ailayoffs.org/companies/block-square?utm_source=github&utm_medium=readme&utm_campaign=ai-vs-broader) | 0 (0) | 2 (4,000) | 0 (0) | 4,000 | 2 (931) |
-
-<!-- ai-vs-broader:end -->
-
 ## All states in one free spreadsheet
 
-**4,140 US layoff notices (WARN notices) from 44 states and Washington DC in one CSV file**, covering 365,819 workers where the state gives a number: every notice of the 12 months to December 29, 2026. 468 of these layoffs have not started yet, and 1,353 close the whole site. Free, no sign-up, renewed every week.
+**4,207 US layoff notices (WARN notices) from 47 states and Washington DC in one CSV file**, covering 370,217 workers where the state gives a number: every notice of the 12 months to January 2, 2027. 336 of these layoffs have not started yet, and 1,382 close the whole site. Free, no sign-up, renewed every week.
 
 - **Download the CSV:** https://github.com/founden-bot/us-warn-layoffs-api/releases/download/all-states/us-warn-notices-last-12-months.csv
 - **For a program or an assistant,** as plain text: https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-warn-notices-last-12-months.csv
 - **One state only,** in Google Sheets: `=IMPORTDATA("https://raw.githubusercontent.com/founden-bot/us-warn-layoffs-api/main/data/us-warn-notices-by-state/texas.csv")`, or [any other state's file](https://github.com/founden-bot/us-warn-layoffs-api/tree/main/data/us-warn-notices-by-state)
 - **What the columns mean, and the count for every state:** [dataset card](https://huggingface.co/datasets/ailayoffs/us-warn-notices-all-states)
 
-Each row has the employer, place, state, notice date, first day of the layoff, workers and whether the site closes. Not in it: Arkansas, Minnesota, Nevada, New Hampshire, West Virginia and Wyoming. Free for your own work, research and reporting with the credit "AI Layoffs (ailayoffs.org)"; in a product you sell it is a licence.
+Each row has the employer, place, state, notice date, first day of the layoff, workers and whether the site closes. Not in it: Arkansas, New Hampshire and Wyoming. Free for your own work, research and reporting with the credit "AI Layoffs (ailayoffs.org)"; in a product you sell it is a licence.
 <!-- end of the all-states file -->
 
 ## Hiring by state and date in Excel
